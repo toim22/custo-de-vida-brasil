@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-11-28T22:13",
+ "atualizado": "2026-11-29T13:57",
  "ativos": {
   "USD": {
    "nome": "Dólar",
    "preco": 5.5582,
-   "anterior": 5.8219,
-   "hora": "2026-11-27T19:09"
+   "anterior": 5.6503,
+   "hora": "2026-11-29T11:47"
   },
   "IBOV": {
    "nome": "Ibovespa",
