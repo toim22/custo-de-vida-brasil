@@ -110,7 +110,7 @@ jobs:
 
   publicar:
     needs: montar
-    if: needs.montar.result == 'success'
+    if: always() && needs.montar.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
