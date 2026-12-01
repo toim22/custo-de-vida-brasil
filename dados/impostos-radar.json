@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T21:08Z",
+ "atualizado": "2026-12-01T19:27Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -149,6 +149,24 @@
  ],
  "noticias": [
   {
+   "id": "n-que-imposto-e-esse-governo-do-rio-propoe-tributar-herancas-e-doacoes-no-exterior",
+   "titulo": "Que imposto é esse: Governo do Rio propõe tributar heranças e doações no exterior",
+   "fonte": "Folha de S.Paulo",
+   "data": "2026-12-01",
+   "hora": "09:00",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVNZLTF5eEkxZ0NOZXVVc0s0OXc3eFhTa1J6RUlsZlZnUF9zdTUwLUZtdV9yaUdLMDNNOFpsLTZTU0VWQ0Q0UUJVd2JJZ1BaX2NsbDFBWE5kMEUtTUh6VElIdndHVFJNYnhLZjhWTlJmSE1sQjJaenlhQmRIN0RhUjhDSEN0N3hKTzZRYUN3dkhyNXVrVVFzX0JpNkFZbU9VU1lhNTViMG9kSURTeldxMXNYaERMMWI3dXRmRXFDNzhWdTczdzE3R0dn?oc=5",
+   "visto_em": "2026-12-01"
+  },
+  {
+   "id": "n-reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc",
+   "titulo": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
+   "fonte": "Estadão",
+   "data": "2026-12-01",
+   "hora": "05:30",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0pHSUd6QXlNLTR0ZUJDUngtQzhIY0dHOHV0ZTduVklqS0t3MERVVTdHbDBhTkdhTkpEbm9MeERTNHVMZlJrX0VEX0tSLVg4RkNJSUxERmpjR0NHVXc0ZnRES1dNUlM3MFNDckM1MkFqbTd2YVhxc1NCTE5nbVZYbUdUWkgzdWlNWGJsTG5lSnpFclBsZDJBNmdIeXhtWDdkUVV0S0hNSlVfeFh4eXNzOEdTWHFHOEdGZWg5amx5UHVEaUlSM19iSjRWdHhxY3Nha2fSAdcBQVVfeXFMTzdremFRME5IUlVXUGt3RnVLeENuWk9GWGFTWUdaVTk4RUc1aUp6LTBWRWtoT0ZTZ1FDZFVaVHEyaTlycGxKaUN3TUpLMHZPZ2xxcGQ0Zkxxb1Q5ZzVZWTVLV1VhOFJSZlQyNWk0cDFoRmZqMXFsVDEzQ3dUbm9GWi1UU0ZKNl9Bcm8zaGZOYlprYl9QS05DMnd4MUlhT3lhYmhvSjJBVVpPV2hSRnQ5M0RpNENnLWJUYlFsd3RqelhhU1p2UmlLemI0c3dxU3M5ZENZbEZaVDg?oc=5",
+   "visto_em": "2026-12-01"
+  },
+  {
    "id": "n-o-estado-no-seu-caixa-a-reforma-tributaria-que-o-brasil-ainda-pode-corrigir",
    "titulo": "O Estado no seu caixa: a reforma tributária que o Brasil ainda pode corrigir",
    "fonte": "Gazeta do Povo",
@@ -264,24 +282,6 @@
    "hora": "22:35",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQjA1cXFfa3hqQ2FjTUZhdDRoZ1hKb2xIenBWb0I0UE1UNjBLR3poY3VabTdjMHBWend3YmJTOHZsSzQzalBwMFhzcW5sYVBwM1BwYk1QRGUzekRKM2xJOFFfdzFfbUpzVmRScnZWVVZlWEZLdE9FSnVWUU9YUW16OEZEdjdoN29Xc004UmhmcGFEbWhTdVB5dlF3REdLaFh4RkI5TndQbC1EMmctX3VJV1QyckpYWDkxclMxZVQ2ZzlkQ3RvQ0ZNQ0JGSHdjWmtqeDU1R29MLTN4clJDS0dnbGFyZHl6bGNUX3psVDFOMlVaczYtSzdZNXpNYmhKTWJ1eEHSAZACQVVfeXFMUGZlVkVFdVc2WGRQOV9jSTlJYVRoS2V1cURwdVZqVGFkNlRpZ2o1c0x3REQzbXA4U3J0VTVVaVY4OVVlOEZCVGZjWmhaU0o4bElFV1A3b2ZSc0tEYW0tSmIzb0lfSTBmVkk0blZjVGd6UWpEZjU2WGpBNjFHTkZWYlR1TWtKUURLNHpHTWIxQmRnQWx1ajFHeG1wYkNwOU5UeXZIbVNDWUU3Tm9Tc0NpeE1nNXhKUTlmakNQLUFrLWZWT2hCc0hscWJFVkZBYW0zZExJSHdBa1R4Yl90YzBTMldwVThzWGsydnpVWU4wY0x5S2I3UWg0eHdlLUMyaldGSzEzWUVVYzYxQUdUdDBXNmw?oc=5",
    "visto_em": "2026-11-24"
-  },
-  {
-   "id": "n-o-projeto-do-pt-que-pretende-criar-o-controverso-imposto-sobre-grandes-fortunas",
-   "titulo": "O projeto do PT que pretende criar o controverso imposto sobre grandes fortunas",
-   "fonte": "VEJA",
-   "data": "2026-11-23",
-   "hora": "16:44",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLVZzS1hnNkF1TlJ0U1lGdDBLV2c3UG16aWExMkZIdFBhUFRtQUZZOENFRWtQbERYenZGOHlnV1lmaFNWU0dCVFFfbHRtYWVxdDBZNVctUm1XT3hFSEkxRnY3WS1faHg3cmZ3dXVtc21ZRFU5THlwenpJckhyRU9xS1lpV0JHNnBhaUV2VHR6THB4RTNCQXhzWl9iS3JYZW1BWG40SHI2SjhyMi0tTjhvMXdHemU4UQ?oc=5",
-   "visto_em": "2026-11-24"
-  },
-  {
-   "id": "n-13o-salario-2026-novo-imposto-de-renda-pode-aumentar-valor-liquido",
-   "titulo": "13º salário 2026: novo Imposto de Renda pode aumentar valor líquido",
-   "fonte": "ISTOÉ DINHEIRO",
-   "data": "2026-11-23",
-   "hora": "12:18",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNZ0hnZE9LWUpZdTBEY0twUGVfR3NIamJqaWJXcldESC1HbVp3bHAwWG5sdGFQQm9TTENIdzVaa043MWd5T0RVR0p3eGFRcGhTWEJQdm1HYWVDd3JDc2c?oc=5",
-   "visto_em": "2026-11-23"
   }
  ]
 }
