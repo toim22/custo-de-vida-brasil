@@ -43,8 +43,22 @@ RE_NOTICIA_SOBE = re.compile(
     r"\b(novo imposto|aumento d\w* imposto|aumenta\w* (o |a )?(imposto|aliquota|tribut)|eleva\w* (o |a )?(imposto|aliquota)|"
     r"taxa\w*|taxacao|tributa\w*|aliquota\w* sobe|sobe (o |a )?(imposto|aliquota)|mais imposto|imposto sobre|"
     r"cria\w* (o |um |novo )?(imposto|tributo|taxa)|fim da isencao|acaba com isencao)")
-RE_NOTICIA_TRIBUTO = re.compile(r"\b(imposto|tribut|aliquota|taxa|taxar|taxacao|cbs|ibs|iof|ipi|icms|ir |dividendo|fortuna)")
+RE_NOTICIA_TRIBUTO = re.compile(
+    r"\b(imposto|tribut|aliquota|taxa|taxar|taxacao|cbs|ibs|iof|ipi|ir |irpf|irpj|csll|cofins|pis|cide|"
+    r"imposto de importacao|dividendo|fortuna)")
 RE_NOTICIA_DESCE = re.compile(r"\b(reduz|reducao|isencao do ir|isento|zera|corta imposto|cashback|devolucao|restituicao)")
+RE_NOTICIA_FORA = re.compile(
+    r"\b(eua|estados unidos|trump|china|uniao europeia|europa|argentina|chile|mexico|canada|reino unido|franca|alemanha|japao|tarifaco|"
+    r"icms|ipva|iptu|iss|issqn|itcmd|itbi|prefeitura|prefeito|governador|assembleia legislativa|camara municipal|vereador|secretaria estadual|"
+    r"governo d[oae] (rio|sp|sao paulo|minas|bahia|parana|ceara|pernambuco|goias|santa catarina|rio grande|para|maranhao|amazonas|"
+    r"espirito santo|paraiba|mato grosso|alagoas|piaui|sergipe|rondonia|tocantins|acre|amapa|roraima|df|distrito federal)|"
+    r"post enganoso|e falso que|fake news|boato|checamos|fato ou fake|nao e verdade que|desmente)\b"
+)
+
+
+def noticia_federal_valida(titulo):
+    t = norm(titulo)
+    return bool(RE_NOTICIA_TRIBUTO.search(t) and RE_NOTICIA_SOBE.search(t)) and not RE_NOTICIA_DESCE.search(t) and not RE_NOTICIA_FORA.search(t)
 
 
 def parece_aumento(ementa):
@@ -155,9 +169,9 @@ def noticias(cfg):
             titulo = re.sub(r"(\s#\w+)+$", "", titulo).strip()  # tira hashtags do fim (#shorts)
             if norm(fonte) not in confiaveis:
                 continue
-            t = norm(titulo)
-            if not (RE_NOTICIA_TRIBUTO.search(t) and RE_NOTICIA_SOBE.search(t)) or RE_NOTICIA_DESCE.search(t):
+            if not noticia_federal_valida(titulo):
                 continue
+            t = norm(titulo)
             try:
                 quando = parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone(timedelta(hours=-3)))
             except Exception:  # noqa: BLE001
@@ -222,7 +236,10 @@ def main():
         p["ja_nos_cartoes"] = bool(chave_instrumento(p["numero"]) & ja_listados)
 
     limite_n = (HOJE - timedelta(days=cfg.get("guardar_noticias_dias", 10))).isoformat()
-    lista_n = [n for n in antigo.get("noticias", []) if n.get("data", "") >= limite_n] + nots
+    lista_n = [
+        n for n in antigo.get("noticias", [])
+        if n.get("data", "") >= limite_n and noticia_federal_valida(n.get("titulo", ""))
+    ] + nots
     lista_n.sort(key=lambda n: (n["data"], n.get("hora", "")), reverse=True)
     unicas = []
     for n in lista_n:
