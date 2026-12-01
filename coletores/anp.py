@@ -5,18 +5,20 @@ grava dados/combustiveis.json com séries por Brasil, região e estado.
 """
 import io
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 import pandas as pd
 
 from comum import INICIO, UF_REGIAO, baixar, ler_json, norm, salvar_json, uf_por_nome
 
-PAGINAS = [
+PAGINA_ULTIMAS = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas"
+PAGINAS_HISTORICO = [
+    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/serie-historica-do-levantamento-de-precos",
     "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/precos-revenda-e-de-distribuicao-combustiveis/serie-historica-do-levantamento-de-precos",
-    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas",
 ]
 # Planilhas que interessam: séries semanais (Brasil, regiões, estados) e resumos semanais recentes.
 PADRAO_LINK = re.compile(r"(semanal[-_](brasil|regioes|estados)|resumo[-_]semanal|semanal[-_]estados)[^\"']*\.xlsx?", re.I)
+PADRAO_HISTORICA = re.compile(r"semanal[-_](brasil|regioes|estados)", re.I)
 
 PRODUTOS = {
     "gasolina": {"nome": "Gasolina comum", "unidade": "litro", "anp": ["gasolina comum"]},
@@ -37,21 +39,37 @@ def produto_chave(txt):
     return None
 
 
-def links_planilhas():
+def _extrair_links(html, achados):
+    for m in re.finditer(r'href="([^"]+\.xlsx?)"', html, re.I):
+        url = m.group(1)
+        if url.startswith("/"):
+            url = "https://www.gov.br" + url
+        if PADRAO_LINK.search(url) and url not in achados:
+            achados.append(url)
+
+
+def links_planilhas(incluir_historico=True):
     achados = []
-    for pagina in PAGINAS:
-        try:
-            html = baixar(pagina).text
-        except Exception as e:  # noqa: BLE001
-            print("  aviso:", e)
-            continue
-        for m in re.finditer(r'href="([^"]+\.xlsx?)"', html, re.I):
-            url = m.group(1)
-            if url.startswith("/"):
-                url = "https://www.gov.br" + url
-            if PADRAO_LINK.search(url) and url not in achados:
-                achados.append(url)
+    try:
+        _extrair_links(baixar(PAGINA_ULTIMAS).text, achados)
+    except Exception as e:  # noqa: BLE001
+        print("  aviso:", e)
+    if incluir_historico:
+        for pagina in PAGINAS_HISTORICO:
+            try:
+                _extrair_links(baixar(pagina).text, achados)
+                break
+            except Exception as e:  # noqa: BLE001
+                print("  aviso:", e)
     return achados
+
+
+def data_fim_link(url):
+    datas = re.findall(r"(\d{4})[-_](\d{2})[-_](\d{2})", url.rsplit("/", 1)[-1])
+    if not datas:
+        return None
+    y, m, d = datas[-1]
+    return f"{y}-{m}-{d}"
 
 
 def achar_cabecalho(bruto):
@@ -142,23 +160,43 @@ def coletar():
         for prod, pontos in prods.items():
             series.setdefault(local, {})[prod] = {d: v for d, v in pontos}
 
-    links = links_planilhas()
+    ult_ant = max((d for prods in series.values() for pts in prods.values() for d in pts), default=None)
+    precisa_historica = len((series.get("BR") or {}).get("gasolina") or {}) < 100
+    corte = (date.fromisoformat(ult_ant) - timedelta(days=14)).isoformat() if ult_ant else None
+
+    links = links_planilhas(incluir_historico=precisa_historica)
     print(f"  {len(links)} planilhas encontradas")
-    total = 0
+    if not links:
+        raise RuntimeError("ANP inacessível: nenhuma planilha encontrada")
+
+    a_baixar = []
     for url in links:
+        if not precisa_historica and PADRAO_HISTORICA.search(url):
+            continue
+        dfim = data_fim_link(url)
+        if corte and dfim and dfim < corte:
+            continue
+        a_baixar.append(url)
+    print(f"  {len(a_baixar)} planilhas a baixar (corte: {corte or 'completo'})")
+
+    total, baixadas = 0, 0
+    for url in a_baixar:
         try:
             n = ler_planilha(baixar(url).content, series)
             print(f"  {n:6d} linhas  {url.rsplit('/', 1)[-1]}")
             total += n
+            baixadas += 1
         except Exception as e:  # noqa: BLE001
             print("  aviso:", url, e)
+    if a_baixar and baixadas == 0:
+        raise RuntimeError("ANP inacessível: falha ao baixar planilhas")
     if total == 0 and not anterior:
         raise RuntimeError("nenhum preço da ANP foi lido")
 
     completar_agregados(series)
     saida = {
         "fonte": "ANP — Levantamento de Preços de Combustíveis",
-        "fonte_url": PAGINAS[1],
+        "fonte_url": PAGINA_ULTIMAS,
         "produtos": {k: {"nome": v["nome"], "unidade": v["unidade"]} for k, v in PRODUTOS.items()},
         "series": {loc: {p: sorted([[d, v] for d, v in pts.items()]) for p, pts in prods.items()} for loc, prods in sorted(series.items())},
     }

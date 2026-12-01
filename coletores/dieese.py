@@ -6,7 +6,7 @@ import pandas as pd
 
 import time
 
-from comum import DESCOBERTAS, INICIO, SESSAO, UF_REGIAO, baixar, ler_json, norm, salvar_json, serie_ordenada
+from comum import DESCOBERTAS, INICIO, SESSAO, UF_REGIAO, baixar, ler_json, norm, nova_sessao, salvar_json, serie_ordenada
 
 URL_SALARIO = "https://www.dieese.org.br/analisecestabasica/salarioMinimo.html"
 MESES = {m: i + 1 for i, m in enumerate(
@@ -166,30 +166,61 @@ def texto(r):
         return r.content.decode("latin-1")
 
 
+def _post_cesta(cod, uf, tipo, ini, fim):
+    dados = {"farinha": "true", "cidades": cod, "tipoDado": tipo, "produtos": "0", "dataInicial": ini, "dataFinal": fim}
+    headers = {"Referer": "https://www.dieese.org.br/cesta/"}
+    for tentativa in range(4):
+        try:
+            r = SESSAO.post(URL_CESTA, data=dados, headers=headers, timeout=(15, 60))
+            r.raise_for_status()
+            return texto(r)
+        except Exception as e:  # noqa: BLE001
+            print(f"    POST falhou {uf} tipo {tipo} (tentativa {tentativa + 1}): {e}", flush=True)
+            nova_sessao()
+            if tentativa < 3:
+                time.sleep(6 * (tentativa + 1))
+    return None
+
+
 def coletar_cesta():
     """Preço médio, gasto mensal e tempo de trabalho por produto e capital, desde jan/2023."""
     from datetime import date
     hoje = date.today()
     fim = f"{hoje.month:02d}{hoje.year}"
     ini = INICIO[5:7] + INICIO[:4]
+    anterior = (ler_json("cesta", {}) or {}).get("capitais", {})
     capitais = {}
     amostra_salva = False
+    sp_ja_lido = False
+
+    # Sonda SP (gasto) primeiro: o DIEESE é mensal; se o mês mais novo já estiver completo, evita 80 POSTs.
+    sp_html = _post_cesta("8", "SP", "5", ini, fim)
+    if sp_html:
+        DESCOBERTAS.mkdir(exist_ok=True)
+        (DESCOBERTAS / "dieese_resposta_exemplo.html").write_text(sp_html, encoding="utf-8")
+        amostra_salva = True
+        sp_tab = ler_tabela_cidade(sp_html)
+        sp_meses = sp_tab.get("total", {})
+        ult_sp = max(sp_meses) if sp_meses else None
+        if ult_sp and len(anterior) == len(CIDADES) and all(
+            anterior.get(uf, {}).get("total") and anterior[uf]["total"][-1][0] >= ult_sp
+            for uf in CIDADES.values()
+        ):
+            print(f"    DIEESE sem novidade (último mês {ult_sp} já salvo nas {len(anterior)} capitais)", flush=True)
+            return ult_sp
+        print(f"    SP gasto: {len(sp_tab)} produtos, {sum(len(v) for v in sp_tab.values())} valores", flush=True)
+        for prod, meses in sp_tab.items():
+            capitais.setdefault("SP", {}).setdefault(prod, {}).setdefault("gasto", {}).update(meses)
+        sp_ja_lido = True
+
     for cod, uf in CIDADES.items():
         for tipo, nome_tipo in TIPOS.items():
-            dados = {"farinha": "true", "cidades": cod, "tipoDado": tipo, "produtos": "0", "dataInicial": ini, "dataFinal": fim}
-            r = None
-            for tentativa in range(3):
-                try:
-                    r = SESSAO.post(URL_CESTA, data=dados, timeout=(15, 60))
-                    r.raise_for_status()
-                    break
-                except Exception as e:  # noqa: BLE001
-                    print(f"    POST falhou {uf} tipo {tipo} (tentativa {tentativa + 1}): {e}", flush=True)
-                    r = None
-                    time.sleep(5 * (tentativa + 1))
-            if r is None:
+            if sp_ja_lido and cod == "8" and tipo == "5":
                 continue
-            html = texto(r)
+            time.sleep(0.8)
+            html = _post_cesta(cod, uf, tipo, ini, fim)
+            if html is None:
+                continue
             if not amostra_salva:
                 DESCOBERTAS.mkdir(exist_ok=True)
                 (DESCOBERTAS / "dieese_resposta_exemplo.html").write_text(html, encoding="utf-8")
@@ -217,7 +248,6 @@ def coletar_cesta():
 
     # Capital que o DIEESE não respondeu nesta coleta: fica com o último dado bom,
     # para a lista do site não encolher (aconteceu em 17/11/2026: só 3 capitais vieram).
-    anterior = (ler_json("cesta", {}) or {}).get("capitais", {})
     faltando = [uf for uf in anterior if uf not in saida_cap or not saida_cap[uf]["total"]]
     for uf in faltando:
         saida_cap[uf] = anterior[uf]

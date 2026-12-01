@@ -70,7 +70,7 @@ def mes_atual():
 # ---------------------------------------------------------------- ANEEL (CKAN)
 
 def recursos(pacote):
-    j = baixar(f"{CKAN}/package_show?id={pacote}", tentativas=1, timeout=(20, 60)).json()
+    j = baixar(f"{CKAN}/package_show?id={pacote}", tentativas=1, timeout=(10, 45)).json()
     return j["result"]["resources"]
 
 

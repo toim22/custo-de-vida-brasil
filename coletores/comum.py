@@ -5,6 +5,7 @@ import unicodedata
 from pathlib import Path
 
 import requests
+from requests.adapters import HTTPAdapter
 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
@@ -37,11 +38,25 @@ CAPITAL_UF = {
     "vitoria": "ES",
 }
 
+HEADERS_NAVEGADOR = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.9,*/*;q=0.8",
+    "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+}
+
 SESSAO = requests.Session()
-SESSAO.headers.update({
-    "User-Agent": "Mozilla/5.0 (compatible; custo-de-vida-brasil/1.0; +https://github.com)",
-    "Accept-Language": "pt-BR,pt;q=0.9",
-})
+SESSAO.headers.update(HEADERS_NAVEGADOR)
+
+
+def nova_sessao():
+    """Fecha conexões antigas e remonta adaptadores mantendo a mesma referência SESSAO."""
+    SESSAO.close()
+    SESSAO.cookies.clear()
+    SESSAO.mount("https://", HTTPAdapter())
+    SESSAO.mount("http://", HTTPAdapter())
+    SESSAO.headers.clear()
+    SESSAO.headers.update(HEADERS_NAVEGADOR)
+    return SESSAO
 
 
 def norm(txt):
@@ -74,6 +89,9 @@ def baixar(url, tentativas=3, timeout=(15, 60), **kw):
         except Exception as e:  # noqa: BLE001
             erro = e
             print(f"    GET falhou ({type(e).__name__}) {time.time() - inicio:5.1f}s {url[:110]}", flush=True)
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            if isinstance(e, requests.exceptions.ConnectionError) or status == 403:
+                nova_sessao()
             if i < tentativas - 1:
                 time.sleep(3 * (i + 1))
     raise RuntimeError(f"falha ao baixar {url}: {erro}")

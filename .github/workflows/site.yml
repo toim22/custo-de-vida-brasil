@@ -2,9 +2,14 @@ name: Coletar dados e publicar o site
 
 on:
   schedule:
-    - cron: "0 8,20 * * *"   # todo dia, 5h e 17h de Brasília (UTC-3)
-    - cron: "30 13-21 * * 1-5"  # dias úteis, de hora em hora no pregão: só atualiza dólar e Bolsa e publica
+    - cron: "17 8,20 * * *"   # todo dia, 5h17 e 17h17 de Brasília (UTC-3), fora do pico :00
+    - cron: "43 13-21 * * 1-5"  # dias úteis, de hora em hora no pregão: só atualiza dólar e Bolsa e publica
   workflow_dispatch:
+    inputs:
+      diagnostico:
+        description: "Rodar diagnóstico das fontes (descobrir.py)"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -20,20 +25,21 @@ concurrency:
 jobs:
   coletar:
     # a coleta completa não roda no push nem na atualização de hora em hora da Bolsa
-    if: github.event_name != 'push' && github.event.schedule != '30 13-21 * * 1-5'
+    if: github.event_name != 'push' && github.event.schedule != '43 13-21 * * 1-5'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     outputs:
       falhou: ${{ steps.coleta.outcome == 'failure' || steps.luzagua.outcome == 'failure' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: coletores/requirements.txt
       - run: pip install -r coletores/requirements.txt
       - name: Diagnóstico das fontes
+        if: github.event_name == 'workflow_dispatch' && inputs.diagnostico
         working-directory: coletores
         continue-on-error: true
         timeout-minutes: 15
@@ -60,25 +66,25 @@ jobs:
         run: |
           git config user.name "robo-coleta"
           git config user.email "robo-coleta@users.noreply.github.com"
-          git add dados descobertas
+          git add dados config/aneel_base.json
+          if [ -n "$(git status --porcelain descobertas)" ]; then
+            git add descobertas
+          fi
           git diff --cached --quiet || git commit -m "Coleta automática $(date -u +%Y-%m-%d)"
           # se alguém mexeu no main durante a coleta (ex.: um merge), junta antes de enviar
           # em conflito nos arquivos de dados, fica a versão desta coleta (a mais nova)
           git pull --rebase -X theirs origin main
           git push
 
-  publicar:
+  montar:
     needs: coletar
     if: always() && needs.coletar.result != 'cancelled'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - name: Preço mais novo do dólar e da Bolsa (não grava no repositório; se falhar, fica o último dado salvo)
@@ -95,17 +101,27 @@ jobs:
           touch _site/.nojekyll
           # versão nos arquivos do site: o navegador baixa o CSS/JS/logo novos logo após cada publicação
           v=${GITHUB_SHA::8}
-          sed -i "s#assets/estilo.css\"#assets/estilo.css?v=$v\"#; s#assets/app.js\"#assets/app.js?v=$v\"#" _site/*.html
-          sed -i "s#assets/logo.png#assets/logo.png?v=$v#" _site/assets/app.js
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+          sed -i -E "s#assets/estilo\.css(\?v=[^\"]*)?\"#assets/estilo.css?v=$v\"#g; s#assets/app\.js(\?v=[^\"]*)?\"#assets/app.js?v=$v\"#g" _site/*.html
+          sed -i -E "s#assets/logo\.png(\?v=[^\"]*)?#assets/logo.png?v=$v#g" _site/assets/app.js
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+
+  publicar:
+    needs: montar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Aguardar indexação do artefato
+        run: sleep 3
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   avisar:
-    needs: [coletar, publicar]
+    needs: [coletar, montar, publicar]
     if: always() && needs.coletar.outputs.falhou == 'true'
     runs-on: ubuntu-latest
     steps:
