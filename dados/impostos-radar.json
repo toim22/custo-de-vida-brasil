@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T19:27Z",
+ "atualizado": "2026-12-01T19:58Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -149,15 +149,6 @@
  ],
  "noticias": [
   {
-   "id": "n-que-imposto-e-esse-governo-do-rio-propoe-tributar-herancas-e-doacoes-no-exterior",
-   "titulo": "Que imposto é esse: Governo do Rio propõe tributar heranças e doações no exterior",
-   "fonte": "Folha de S.Paulo",
-   "data": "2026-12-01",
-   "hora": "09:00",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLVNZLTF5eEkxZ0NOZXVVc0s0OXc3eFhTa1J6RUlsZlZnUF9zdTUwLUZtdV9yaUdLMDNNOFpsLTZTU0VWQ0Q0UUJVd2JJZ1BaX2NsbDFBWE5kMEUtTUh6VElIdndHVFJNYnhLZjhWTlJmSE1sQjJaenlhQmRIN0RhUjhDSEN0N3hKTzZRYUN3dkhyNXVrVVFzX0JpNkFZbU9VU1lhNTViMG9kSURTeldxMXNYaERMMWI3dXRmRXFDNzhWdTczdzE3R0dn?oc=5",
-   "visto_em": "2026-12-01"
-  },
-  {
    "id": "n-reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc",
    "titulo": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
    "fonte": "Estadão",
@@ -182,15 +173,6 @@
    "data": "2026-11-27",
    "hora": "15:35",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTRETzZTTW4zZWNDQUJfaXl5V1hscGduV3VkcXhDZFVNZF9vOGFxb3V5bkxMajBSaXFoQ20tbVRya0VSanJIQVRIUktBWGRjUkJvV05XUS1fbmQwZXRJaF9lam9MTmJjYjBBNU51bUxRRmptS1AxV2pXcG1Mc2g3bzVMd0MzWWJJSGpxdTlRMkdZdXJzNVZUQzVWRkdHTUlIem9WMWRueXJqMFA4U1lLSzhRZDc4VzJKZHNhY0tNU2tldUhSLXQtQ2V3dV9LZUxISE1JR3U4b0RXUdIB6AFBVV95cUxQZGZPMjc2S21XSXd0QWpsVkRxTHpQZzktQzFhTVJDWkZDOW1vaVZfOFZSZEV1a2d3Nl9HUVN2SmFNNVM4bnpoQmwtaVVqZTN1SV9qeUlFUGJ6REtCYW9tMllJS0laWFlNdTJEdF9ZYjV6MVF6OUVkWllmMi1NZlVHWGVZZ3VFLUdFVXdkTFZ6UFhJS1hERHVtSkQxc2g5TzRUX1RPRElhUTNfLXFaeXg5bExlN1VtTk5zbjhfZHFPUC1mNDBwUnpDMVR3Z3NGeEM4eUJ2Q29yR0FlczJtdUs5VnNFd0llSUdF?oc=5",
-   "visto_em": "2026-11-27"
-  },
-  {
-   "id": "n-estados-unidos-propoem-aumento-de-imposto-sobre-acucar-brasileiro",
-   "titulo": "Estados Unidos propõem aumento de imposto sobre açúcar brasileiro",
-   "fonte": "R7",
-   "data": "2026-11-27",
-   "hora": "15:09",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGJGRDFuRUlCalBWLS0zcHRYLUZiUmw3NlVYSURSdE5hQlRJNW54ZnlNNEhWdUZNVU9wRmpQUGI1bV9DemhMQ2JVbEpWQkZSV1I0cUFwRThGX2ZwY3NuYXRxR0pKbGN1X2NwMlp4SlpHY210SXZyb1hxbUo4ZlEyb29WQlV6YTdrNEhFbHJvZ1UxYWtaQjV6NjlhYUxDWFBIVmlxUFdYdk5HU0xHbnh4UTN2VVQwRWNhNkl1WGNpVDRRR05Ccm5ZM0hR?oc=5",
    "visto_em": "2026-11-27"
   },
   {
@@ -221,15 +203,6 @@
    "visto_em": "2026-11-26"
   },
   {
-   "id": "n-post-enganoso-diz-que-pt-apresentou-projeto-para-taxar-meis-em-15-",
-   "titulo": "Post enganoso diz que PT apresentou projeto para taxar MEIs em 15%",
-   "fonte": "Terra",
-   "data": "2026-11-26",
-   "hora": "13:35",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS0ljZTVGUDcxNUJoT24xdVF0Zjl5MkRJR21peFBWam1XU3ktTEI3NzFJZmRRa2xsclMzMzNXS2F4UlRNMS15elNYYy1IVmxhcWJSMFpDbUFOZ3J5M01EZ3RlQXB1TF9rRlJwczR5RjRpR0k5akJlX2NWcDZIQnF0M08zQjBvcF8tS1lSRnBXOHg0aEtkTm9jaFFheVIwcU5CamltcG41bTR5YWxXc2ZSRzZqTkZkZ1B5alVHbmVaa3JjMnY2alc2QS14Zld6Qk1wTlhFajd2eHFFdDNSZFFjbndDdGhSYXR1dkZIdHRXNXdHSDA?oc=5",
-   "visto_em": "2026-11-26"
-  },
-  {
    "id": "n-reforma-tributaria-sem-beneficios-a-produtos-e-setores-imposto-do-governo-cairia",
    "titulo": "Reforma tributária: sem benefícios a produtos e setores, imposto do governo cairia de 11,3% para 7% em 2027, estima órgão do Senado",
    "fonte": "G1",
@@ -237,24 +210,6 @@
    "hora": "13:00",
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNY2pocmV1a204b0RfQVBBQWRwaHdiSVlCcXI2eDBPcnpDcUZFMDRRcmhFckFGVkQ2WWhvU1VwNzJoR3VtOUFIS05nOXNEdzZMbWpCeVdaVHR5VDZzNnpSanZEd3JyVzNiYlFha1BBbWtlYU9kNHA1RlRwNFVuSHJLS0FpM1AzVUZrT1BoaUxtVDNzczBGT1FaYmZ0Uk9ab3RVUHhMVUZEeWFyTzZKdDVjSjAtb3BMUXRlWkkta0tuY2J2ZDhFazBWSy1GVzE0UTlUd3ByVmIyZGIxN3RJYkI5bnR3MzY5OWZBZk10WGxyN3ZDQUtTQk1LalAtVjlNREM3X0RPZWhfSWRoT2Z1WHZ5OTQySDViQzc5d2hJWFowY9IBrgJBVV95cUxQYkNPNWtQaXFEUEFHWW9XOFJiaGROWFVSSEZxNHR6VDc2dm1GR2xpMkNYZmE4WFotUGo4UEZ4VXRNOU5FZS10azRTMDBVcnNMZWMtTVh2UmJGTVVVZXQ1ZjgyTEE1YXd3Vkc3dWpLYTcwN21YdUUxYkFJd0lKVFNRWjNsOF9aTkV5NG54NkhUMXlIaWhldXpiVXQySjZFcVg3WkJ0RV96U0xac2dQOWhYaXk3akdPMG4xbFQ3TEJuNWJ5RF9oU1ZoYUFuWk1MRV81XzRDc1pkbWVKV2VNMzZ3eWNBVlEzNE8zWTg0dG04V1htSm4xb0IwWmFMQ1dwbHlvUURneFZudGZVTDlYV0VlaVdsaDFrRUFSaldqWnJkTDZFMGxiODhIU0QxVE84QQ?oc=5",
    "visto_em": "2026-11-27"
-  },
-  {
-   "id": "n-governo-lula-diz-que-proposta-de-trump-de-nova-taxacao-e-inaceitavel-e-que-o-bra",
-   "titulo": "Governo Lula diz que proposta de Trump de nova taxação é ‘inaceitável’ e que o Brasil não cederá às ameaças",
-   "fonte": "Jovem Pan",
-   "data": "2026-11-25",
-   "hora": "18:50",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVjZYZDVNYW1TM1pkWXFMV0w3OU5QaDZ3WHY3ODdkUjNmTHFBWUdydlZmSlJjQmVEN2oyaC1uMGF3d3BkOTVjMkZPTjYza1BxWHl3UTdVUGZfNnVSY29xbnFqb2k2elFKWGROeFZaY1ZPQzYzRlgxSWdYVFpJSVhvV3lVSFhMRjl1TmtFQVR1MjhPa2ktT1dnR2t6QTI1T2ZrRjNxdWxJMWRCMjV5aDhmNDlFN1BoQlg1VXctLWpicTBkbTl1MzNPNGUxZDk5NFU0NGc2TDZ3?oc=5",
-   "visto_em": "2026-11-25"
-  },
-  {
-   "id": "n-tarifaco-de-trump-eua-propoem-tarifa-de-10-sobre-avioes-brasileiros-e-aumento-de",
-   "titulo": "Tarifaço de Trump: EUA propõem tarifa de 10% sobre aviões brasileiros e aumento de imposto sobre o açúcar",
-   "fonte": "Terra",
-   "data": "2026-11-25",
-   "hora": "16:39",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZ3ROZTBmXzJQNXJUS0JDU0l1N0x6WjVUQnNOUkFQcXZOR29KRXhLdXpzOUxGdGtILWEtN2RaTjhUZEU3Rk1JOGJyalpzX2ZLeU9pMFB4TmJNQ3N6TXpUaGFBSFQzTGJxejg3ZWlqcjlHYjhqTnB0ZEtEZ2JjUDlSSG1hLW4yNDFqWDhnM2tqR3l2OXU1dmpBMHFXaElhano0QTNhLTlNMGpDZ2dEcGVIeHlrV1pYU3VzcG5mT0F3NFVJM2c0MVBHWTRHSHpsNVM0ekdJcjRjeUMtSXUwN3lrNHltaWZWdTROZTV2bnVkdFljY3pmTjd6MHV2Y0V2OVFHQzhOcHUwUUpjcHNwZjJLaURNaTBfZERj?oc=5",
-   "visto_em": "2026-11-25"
   },
   {
    "id": "n-reforma-tributaria-e-fim-da-escala-6x1-podem-pressionar-inflacao-em-2027-bc-e-eq",
