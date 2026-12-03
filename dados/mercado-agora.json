@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-02T13:09",
+ "atualizado": "2026-12-03T17:34",
  "ativos": {
   "USD": {
    "nome": "Dólar",
-   "preco": 5.58,
-   "anterior": 5.5674,
-   "hora": "2026-12-02T13:09"
+   "preco": 5.6648,
+   "anterior": 5.5907,
+   "hora": "2026-12-03T17:34"
   },
   "IBOV": {
    "nome": "Ibovespa",
-   "preco": 174090.89,
-   "anterior": 174631.0,
-   "hora": "2026-12-02T12:54"
+   "preco": 170765.23,
+   "anterior": 172625.0,
+   "hora": "2026-12-03T17:19"
   }
  }
 }

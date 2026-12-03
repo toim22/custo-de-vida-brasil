@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-02T16:10Z",
+ "atualizado": "2026-12-03T20:35Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "camara-2662080",
+   "casa": "Câmara",
+   "numero": "PLP 330/2026",
+   "data": "2026-12-03",
+   "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025 para manutenção do adequado tratamento tributário às cooperativas de crédito.",
+   "autor": "Arnaldo Jardim (CIDADANIA-SP) e mais 1",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662080",
+   "visto_em": "2026-12-03",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "camara-2660762",
    "casa": "Câmara",
@@ -148,6 +159,15 @@
   }
  ],
  "noticias": [
+  {
+   "id": "n-camara-de-codo-aprova-proposta-que-altera-impostos-e-taxas-municipais",
+   "titulo": "Câmara de Codó aprova proposta que altera impostos e taxas municipais",
+   "fonte": "G1",
+   "data": "2026-12-03",
+   "hora": "12:45",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObS1zazgwUzhnZ1VsMTZsNFJmckM4OUIzNVN4T0llOUN4YkJ6MGMzcjExZzdiVFpocllXdTJIT0c3QjNtTDIxVWwwV3RNSGVuYnVZRlAxczU4Q2FuN0FfNW54WmdYS29qS09yUW1hODNnVF9FaTZqT0Z3TkFYUmkzblF0TDdxSHE0YWp1SDg5R2gtYk9fUjdUTHI2OFR2UzJvRWdQZG9NckJwdWdoY2VsSTlVNjQwRGpNeHhBR2NaOEI2SFd6SXJmNjVldkR1eDY4czdWZGpGa1NrdXZ20gHrAUFVX3lxTE1FclpXTUhLblZuSkxrbzlIeVd3Zk5UYjlxdzUxd0NaQm1ROTZ0N2dDYWRVZ3M3aUtkaW5PRWhtT3R4NzFrcThsX05WTkNJYnA5NGJRMUdDVnA1OFZRejFUWnA0RkpEOHhhTE44UVZra2hUMExkUHVFd2VNZjBOcy1PcVE3THFPUFR4TXd2V3NZN3RudWZpM0twX1VyTWduUWp0T3ZkZ01oWjVobDdZZ2ZHcHVnWi0yRTBCTFZsaEhwYzRadFJtdW5CXzR2czdpT0VSN1pTTkNjUjNYUjJxTlVhM1dDQUY3RTdPcFE?oc=5",
+   "visto_em": "2026-12-03"
+  },
   {
    "id": "n-reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc",
    "titulo": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
