@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T20:35Z",
+ "atualizado": "2026-12-04T17:03Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -160,6 +160,24 @@
  ],
  "noticias": [
   {
+   "id": "n-colombia-propoe-ajuste-fiscal-que-preve-tributar-lucro-das-empresas-em-ate-40-",
+   "titulo": "Colômbia propõe ajuste fiscal que prevê tributar lucro das empresas em até 40%",
+   "fonte": "O GLOBO",
+   "data": "2026-12-04",
+   "hora": "12:20",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbGVDMU82ODNDYVpBUDhLOWVoZEdyelNDczRReXhZQ2k0eDVwYkRIaEREREFIQ09UZDFLVWxDdHlWQXI0RTlncTRqMTRHeGJ0aE8tb0VYa2hUdGp0Z3F3eHZ1OUpHYkxXMUpnb0o4d1IyT1M0UzhkQ2U3VEVBS3A2ZUNNdzUyR2NaQkNQVjYzY1E0RDdJektOZmF1dFlYTkt0RERYTUtQekpORmpKbUdBRWVMV05Rd2o0bjktaFdNTThLSGN0eFMtNFMycFBWRmZiVEYtZkhxZlhUd1nSAeoBQVVfeXFMTXZLcVhEaWNFX2s2RmJRRXlycUJWLUFYVy1GMlE2OEhwMWhweGZvWjY0RS1OSG5teWhGMFlsUUYwWGNSY20xbHNlVTdQTlBrdEZLYkE5azc5SmREaWZuWWpXWUxiN1JkQ0NEcEFUN1AxRHotUlRlZFRhMEtVVXAzYklPMjJxQmVubjhCODhXcXBQXzZLTlRXbW9lWG9VVUhPbnZic003blliVWw1Y2wtTkQybXVMUGFDV19EQld4Z0NnY1RQV3pLY2lySzZHdUtNb0JYalViUUhtTjFmNG5OUENvcGJSa2NENl93?oc=5",
+   "visto_em": "2026-12-04"
+  },
+  {
+   "id": "n-governo-avalia-incluir-taxacao-das-big-techs-no-novo-pacote-fiscal",
+   "titulo": "Governo avalia incluir taxação das big techs no novo pacote fiscal",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-03",
+   "hora": "17:31",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeG52ak4wTjQwNDAybXk2SDBVZ05mY1lZbzg2Qjh6Vy1PNFRXeHZKWG9FV0V3RUxtdEVNdEpMRWFZWk5yOXp4Zldsd2x0clUyTzg4dzN3Uk5oblJJdGxTTWNkNW9FS0ZPeHFTcWVEN2JOTHhJQ0t1QWx4MzIyclBSckhDYzlfdEVZZlRVdzhaNXcwNjVZSnBUTmdGMVFtaDFTR2hlRlNGbWp3NHBMbjBXRGZScXhfVm5RSnd4RkdqUdIBzgFBVV95cUxNSXV6alVJazVHTkNJMzhiODZIVGZ0LXB1OVk5bzFJVUhacVgtdzhnYXdQT016UVlndFdoYU9QV1dRQVFQNm5xTzNWczUyRUQyc1ZiMG50c21IN3V3WU9pZm5LNDBzWHgzZy1hUExtTE1hamVtREZpMDROVzMxeEtSN0dFRk9WX2hvQ051TlhOVHVkVkhTQmJMdmVycUVlRTZUVDZEWjBXTktlZWhLNDN5Tm1IUWJVaVE1aVYycGNGYWV6aG5hX1R2S25rdUZRZw?oc=5",
+   "visto_em": "2026-12-04"
+  },
+  {
    "id": "n-camara-de-codo-aprova-proposta-que-altera-impostos-e-taxas-municipais",
    "titulo": "Câmara de Codó aprova proposta que altera impostos e taxas municipais",
    "fonte": "G1",
@@ -248,15 +266,6 @@
    "hora": "11:08",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWJpNHBvM1V6MmVSMEVrNUtrcXJJdFVkeE80TXFMaWFEc1QxYWI0WHpQd0psdmNBUWJ6UGhCSXltRnRXOElYNUxfSlhJNzFqaVNyMFptMjZTd2ZtOEtiM1l5UldMV0h4N2w5QlQtdl82bUI0clkzWDB4bVM4cXl1aUJvSERRdDVEZTRia0toemhOaXdJRlJxVks4VjJuYS1QcFA4NG5NNWNfN3VmRzdyQ1RSSW9leDN5el91Q1psWnZBdkJfdHhwV2JPdUxsYXNiUHhKVdIB4wFBVV95cUxNT2tTSTBmREt5SkJ4ZFR3TlMzTXVBeEx1MFhnaDd0OGUxVUl3Q0ZCaVZzZmh1MzZZRlFaQ01DUHdqWkV5akQxSUNHNHd3QzdmUWZJdE5wWXk3WmNhYkY3dWNRTWxUem1MZWxieXhlVDd4MjlNOVJRVXBlY3FUMXFoZllETXFGN0FTeTZBZ1g2eV9KTGt3UE5kU1ZFLW02aG9NUFR5TzROSHNYckxnUU51Ylc3cXdnbDVobWQzeEh1RXQwbFNQZ1NPamVnZ2N1RjhfOGtWMGdfQW1HbTNBeFgydHkzUQ?oc=5",
    "visto_em": "2026-11-25"
-  },
-  {
-   "id": "n-ajuste-fiscal-de-lula-vai-de-supersalarios-a-incentivos-tributarios-entenda-o-pl",
-   "titulo": "Ajuste fiscal de Lula vai de supersalários a incentivos tributários: entenda o plano de R$ 56 bi aprovado na Câmara",
-   "fonte": "O GLOBO",
-   "data": "2026-11-23",
-   "hora": "22:35",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQjA1cXFfa3hqQ2FjTUZhdDRoZ1hKb2xIenBWb0I0UE1UNjBLR3poY3VabTdjMHBWend3YmJTOHZsSzQzalBwMFhzcW5sYVBwM1BwYk1QRGUzekRKM2xJOFFfdzFfbUpzVmRScnZWVVZlWEZLdE9FSnVWUU9YUW16OEZEdjdoN29Xc004UmhmcGFEbWhTdVB5dlF3REdLaFh4RkI5TndQbC1EMmctX3VJV1QyckpYWDkxclMxZVQ2ZzlkQ3RvQ0ZNQ0JGSHdjWmtqeDU1R29MLTN4clJDS0dnbGFyZHl6bGNUX3psVDFOMlVaczYtSzdZNXpNYmhKTWJ1eEHSAZACQVVfeXFMUGZlVkVFdVc2WGRQOV9jSTlJYVRoS2V1cURwdVZqVGFkNlRpZ2o1c0x3REQzbXA4U3J0VTVVaVY4OVVlOEZCVGZjWmhaU0o4bElFV1A3b2ZSc0tEYW0tSmIzb0lfSTBmVkk0blZjVGd6UWpEZjU2WGpBNjFHTkZWYlR1TWtKUURLNHpHTWIxQmRnQWx1ajFHeG1wYkNwOU5UeXZIbVNDWUU3Tm9Tc0NpeE1nNXhKUTlmakNQLUFrLWZWT2hCc0hscWJFVkZBYW0zZExJSHdBa1R4Yl90YzBTMldwVThzWGsydnpVWU4wY0x5S2I3UWg0eHdlLUMyaldGSzEzWUVVYzYxQUdUdDBXNmw?oc=5",
-   "visto_em": "2026-11-24"
   }
  ]
 }
