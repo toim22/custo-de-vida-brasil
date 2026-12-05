@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-04T17:03Z",
+ "atualizado": "2026-12-05T02:29Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "senado-176736",
+   "casa": "Senado",
+   "numero": "PL 6.123/2026",
+   "data": "2026-12-04",
+   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e a Lei nº 12.213, de 20 de janeiro de 2010, para permitir o pagamento em quotas das doações aos fundos nacional, distrital, estaduais e municipais dos direitos da criança e do adolescente, e aos fundos nacional, distrital, estaduais e municipais do idoso efetuadas diretamente na Declaração de Ajuste Anual do Imposto sobre a Renda da Pessoa Física e para disciplinar o prazo das doações a esses fundos efetuadas pelas pessoas jurídicas tributadas com base no lucro real.",
+   "autor": "Senador Jorge Seif (PL/SC)",
+   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176736",
+   "visto_em": "2026-12-04",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "camara-2662080",
    "casa": "Câmara",
