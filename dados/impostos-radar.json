@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T17:15Z",
+ "atualizado": "2026-12-06T01:43Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -170,6 +170,15 @@
   }
  ],
  "noticias": [
+  {
+   "id": "n-novo-imposto-pode-deixar-carros-mais-caros-no-brasil",
+   "titulo": "Novo imposto pode deixar carros mais caros no Brasil",
+   "fonte": "Terra",
+   "data": "2026-12-05",
+   "hora": "22:21",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZnFWdm8ybVdUVTNHSlBBbEhXdUZlQWpRTjZwOFZIT3huU1JHOEZzYjRWU0dVTHlLZ3pmQU94eUE1RDMxUi1Gek1rcHQ2aG4tRkNEYXpIby1qOU5HV2I1Ymp2YXd3djdqbUVCdUdhMDlqSXppeEFrUXNwUW5EeEFEcUZBSFhqRFNleHRMYWZZbmlFTjdnWFB5VzBxYlM4Mk5UQlNuMlVwYWJyN0VsTDFJQXJ4TFRyQkxaRXIycGc4Z1pkTkJQc2lRNWNaRkltYzFGMTJSaHhHUGo?oc=5",
+   "visto_em": "2026-12-05"
+  },
   {
    "id": "n-colombia-propoe-ajuste-fiscal-que-preve-tributar-lucro-das-empresas-em-ate-40-",
    "titulo": "Colômbia propõe ajuste fiscal que prevê tributar lucro das empresas em até 40%",
