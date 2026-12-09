@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-08T20:29Z",
+ "atualizado": "2026-12-09T23:31Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "senado-176820",
+   "casa": "Senado",
+   "numero": "PEC 26/2026",
+   "data": "2026-12-08",
+   "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências.",
+   "autor": "Senador Jaques Wagner (PT/BA), Senador Humberto Costa (PT/PE), Senador Camilo Santana (PT/CE), Senador Weverton (PDT/MA), Senador Veneziano Vital do Rêgo (MDB/PB), Senadora Eliziane Gama (PSD/MA), Senador Beto Faro (PT/PA), Senador Marcelo Castro (MDB/PI), Senadora Teresa Leitão (PT/PE), Senador Omar Aziz (PSD/AM), Senador Fabiano Contarato (PT/ES), Senador Sérgio Petecão (PSD/AC), Senadora Jussara Lima (PSD/PI), Senador Rogério Carvalho (PT/SE), Senadora Leany Lemos (PSB/DF), Senador Randolfe Rodrigues (PT/AP), Senador Paulo Paim (PT/RS), Senadora Zenaide Maia (PSD/RN), Senador Jorge Kajuru (PSB/GO), Senadora Ana Paula Lobato (PSB/MA), Senador Carlos Fávaro (PSD/MT), Senador Otto Alencar (PSD/BA), Senador Chico Rodrigues (PSB/RR), Senadora Dra. Eudócia (PSDB/AL), Senador Fernando Dueire (PSD/PE), Senador Renzo Braz (PP/MG), Senador Eduardo Braga (MDB/AM)",
+   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820",
+   "visto_em": "2026-12-09",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "camara-2662639",
    "casa": "Câmara",
@@ -182,139 +193,139 @@
  ],
  "noticias": [
   {
-   "id": "n-entidade-critica-inclusao-da-taxacao-das-big-techs-em-novo-ajuste-fiscal",
-   "titulo": "Entidade critica inclusão da taxação das big techs em novo ajuste fiscal",
-   "fonte": "Metrópoles",
-   "data": "2026-12-08",
-   "hora": "17:17",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdDBITFhrejVDb091QUdqNjEyVG1rUVU0MjJFQ3RpOGgxTzQ4dkZQVS1LQzAtX0N0Z0J6MGtKRE9YdTBOTHlVZm9rRzhJM3F4RjRXZUE3bHBkRkZQVFRRQklLMUpCSVhiYXdOM2tPSWJmS1BWR205TndqQ19hMTJzY1NXc0NQVkNOcVcxVHh2T2E2S1o1T2lkZGRPNFhnX1Rvcm1oLUpad0ZWUQ?oc=5",
-   "visto_em": "2026-12-08"
+   "id": "n-relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+   "titulo": "Relator exclui taxação de alta renda do agro de pacote fiscal",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-09",
+   "hora": "19:49",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGl4bjY4YVI4RTFiX3ZjQWJfYnZkRmRRUVpPZWpnTXZZUm43Mkg5NzV5d0w2MzhpUUV3VkpzMWZlMU13dTBtNE5PWExteVFVczh0NE5heHo0clZEMnRuVkdaa213aElaTlBRcS05RWEtcnJHZi1zVjdDd2ZrWWRDUGZIa0ZUbHF3Xzc0aWIyVzRMVUNtRHcwVEZ3UGF1R2pNTkVyRjI1Z1VQVDdKY1NaWmpSU215LUJ3bzRn?oc=5",
+   "visto_em": "2026-12-09"
   },
   {
-   "id": "n-motta-escolhe-claudio-cajado-como-relator-de-projeto-que-preve-taxacao-de-big-te",
-   "titulo": "Motta escolhe Cláudio Cajado como relator de projeto que prevê taxação de big techs",
-   "fonte": "Exame",
-   "data": "2026-12-08",
-   "hora": "16:37",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjlhbkNrcmxueGJWN1hMZGthZHRWTkpRanZhd24yNWJCdVZWU3dLN1hSa25xM2FENE9qN053MS1DNDBJeGd0cEQyU0lPelVVM0JNSkxna3dTSFdnMkpHSVQxR3VrOFpELWxDSW1kQ19zSGFCWTBlZmNLbVl3b0xLM2FpeDdpYW11Zm1WYXpWb1NOelFEd3lrMVgxMV9md2hIZFFUc096eFd4V3NVa1E?oc=5",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "id": "n-ajuste-fiscal-centrao-reage-mal-a-corte-de-emendas-e-taxacao-do-agro",
-   "titulo": "Ajuste fiscal: Centrão reage mal a corte de emendas e taxação do agro",
-   "fonte": "SBT News",
-   "data": "2026-12-08",
-   "hora": "11:58",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWl3aVVFT2l0REtGZl9HY2FWMVNzblBKSGdYTlVraTcyZmRWZks1ZGpRV0M1U3N1cnB6TFRBdllfTnR0VmRRc2tHckhfMjhDYlRKS0EzazY3LVI3YTJpQ3hLWjMwa05hVUVLQXdkODF3X3FSZzVXbGlQM3RSb3dpWHZrTGJqMVljYU85Z0cxUkxQQWJKTm92Sl9JcHNONXNzUm9NS0g0aHhLMzJnc0ZCQ1Jn?oc=5",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "id": "n-pacote-fiscal-de-lula-texto-com-taxa-as-big-techs-e-aumento-de-imposto-para-banc",
-   "titulo": "Pacote fiscal de Lula: texto com taxa às big techs e aumento de imposto para bancos chega à Câmara",
-   "fonte": "O Tempo",
-   "data": "2026-12-08",
-   "hora": "09:25",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaUxFalR6S0JZYmNGZ0M4T2ljdVYtNk56WjZBVjRpNEZ0UzlKUmZMUnNLY08tejMyY2ppNVhUdkRxMHh3aVAtMVlWMENxdlNSVGZpX1daN0d0RDNyYmdGOXBxT193Z1NkcDEtU2dpd3VLS0F5QWhKaHhDdlotQVNCcDZnYnJtLXJQN014Sm1pUk85Z2hsaTNqOVo1a1pNX1BzbEZwbndNYU5NTXd1VTMxM2puQndBb3hXR2ZicEplRzBUdkR3bklWdWlrZE9FZ1o2QXZ3QllQSDNWRVdmcFNRTE03UTRSakU?oc=5",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "id": "n-congresso-deve-resistir-a-corte-de-emendas-e-aumento-de-impostos-mas-governo-apo",
-   "titulo": "Congresso deve resistir a corte de emendas e aumento de impostos, mas governo aposta na montagem da Esplanada para aprovar pacote fiscal",
-   "fonte": "G1",
-   "data": "2026-12-08",
-   "hora": "07:51",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQak43VkQ1OEM4YThiTHNGT2xubThBb2tYWGpuaXR4M0w5S1FVRGQ0U3psdXFMNnpoRF9MYllyaGxoMGV4Q1BkY2xvRk05RzVFYWt3ZkNhekdsX0hWaGdPa3Npa3VocnFsLTB1aENDNUVhRWhxYmNyUUFxR000LUpNalJiTTBwdVdEcjZSbDR1T0R5TVMzeXVCUFB0RHpKUkQyaDlGNURvcmJadWtjdF9qWUh6aG5Tby1Ia3loZXNlUnF5Zy03V2VBZVE1LVV2TEg5MlFhQkRwSFpxQVpQcldhUXhGMmprSFZlcl9CLUxCNXM5b0FybEszejZJQnM1MmhuV09CMURvTHdHY2pfWC1pNjJvRHpSZ2tsQmliN1RKNDdueVpxa2JSMXhxTdIBugJBVV95cUxNb3JPZG9wRGk2eEI0MXVnUHA5N3dUVzhSWTNlSEN1bE9yLXhhanRDLXE4eldkVmZzX0xaalpJQkxKYU5KSjE5TDNqTVQ4UlVSMG14MG16YnMydHQzRnU0WVBLVE5PRkxHVGYwa3RzQkFCakRyZ1BVY2dLaC0tdEhjOFhPXzhyS05HckpZcmkxX2FYZkhXYWU2TVVNRmNnZ1hvTFAtZXA2OFZvajIxU3djdll5SHU4WDBTME5WSlA2aU9HRE1Eam1zN1RqQy1NN2xNOHBlR3ViTXV4RFNFSHJpc3Awem5iNmNzMTJUMWtqMENyWS1lb1RDdFlxOUtJQ0JZVWp2XzJaX2FydGlhOHlQekdxQVBCTFc2Skx5TzhEOWxnYm53ZmpELWE1dnRJdWRhWV9uUWFHRTZKUQ?oc=5",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "id": "n-produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-",
-   "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
-   "fonte": "G1",
-   "data": "2026-12-08",
-   "hora": "00:00",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOXzVhc2VlQTc2ZXVUdlA1OFZKenBQLV9MNzJyMzhraTlnSGVNQjRZS1NFRVc4cm1CNFNXTUlEdS1JMmVqX3RSa3NjSVZ6WHBOcDVTR29ZTTBQcWZsMXlTUWxLSmNaY20tQUU1OUNtZUlnS3FaV0FGbkhmZFpNRS0xeWlVamg1bXNJTHVhUzRQcmVnLVJORG5qdGpKYUI3b0hRcVlIZGJqdjlVdmFXeUk5VldNQW1UMDJnTW9KaU5icjRFa09YeVhFVnB2Vy1pZXdoWGU4LTZkWVRTeWlXUHNqczBwc2sxWnB6Y1o4M0hYWDE2aDRwSUNDMk1KZTU5aXQ1d0HSAZACQVVfeXFMT0dYcmZDU0xaTGU0Mmc2R2hURTh4TzFsQXA5VjE3ZDQ3RVJEUjY4N1o1anhKaWVrb1VtN1BSWUFlRzJ4X3VKRmFLZ0FKRjYtY3J1Sm9FRE5NTjFiYXVSaXlrN3BWUFdlMGItUFdTZ1lmVnphTVFWMmYxVlVUdWdHT1E3ZHhJY3RSRVo0UzBFclN1SFVnV1hpRlNqOWt0ZVg4MmxWS1NTUTVtMGMyMXV4WEZGY0Fid1dXampSQXZnRE5GdjBjX01MbGVrREFvZDRaRy01ME1sdV9uRVJEXy1iOW9aZksyblllcFliNy1OekNTSjRaTlF1aXloSlRZemZXSGhQV0pzY3p3ZVJLcHA3Vng?oc=5",
-   "visto_em": "2026-12-07"
-  },
-  {
-   "id": "n-governo-quer-taxar-renda-rural-e-setor-ve-risco-ao-reinvestimento",
-   "titulo": "Governo quer taxar renda rural e setor vê risco ao reinvestimento",
-   "fonte": "Poder360",
-   "data": "2026-12-07",
-   "hora": "22:49",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUxMVWZtVUQyNk53WDNGVzVSc1piVkp3dlRrR2llVG1icnFDaGtIazJYNkU1R2VEYkJFbzBqQng1QkxxN1dSX3BkcHpUbmt2blZRSmRzemFFdTY4UlA4bVl0M1ZZZVk0THdYMzJtZzVNZTVOQmxIWmVIaXZuR2RObnRYMV9fQXJiaUF3SzNXQVJDZDl4Z0ZzM1hIRDBkaWc2eXpOQ3BDbXhmc1p3M0E?oc=5",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "id": "n-com-taxacao-de-bancos-e-big-techs-lula-cumpre-compromisso-de-preservar-salario-m",
-   "titulo": "Com taxação de bancos e big techs, Lula cumpre compromisso de preservar salário mínimo e saúde, avalia cientista político",
-   "fonte": "Brasil de Fato",
-   "data": "2026-12-07",
-   "hora": "21:35",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMmpYb3djeVJWUlNfa2hjZVVHN3hPLVlOSk1SNnJGLWg1YnN5aXYzb01xLWxmTFF6MnNCWENVTl9DeVUtM3MyYkRWbFR4MWxhaVZwYzJpdnRCNm9WOGpQLVpzVHN1SU04TDZGMVY2V19LbjlRcFgzbFBEU25WN2s5NGY0enR6UW5qcW5XaEpZbUM4M3VUMlNBRFN3Z09nN2pZZ1hWaWhwaXZZa1RuX2hpeklnc0U4U0pNZnZWWXlEYWZ1WnNYZVhLd1VpWTNLSXhDYzRNLVd0NUFTcVI4MWFXNUFQZElHcGd3V2k0eGlSYzdJZzJ2Zmc?oc=5",
-   "visto_em": "2026-12-08"
-  },
-  {
-   "id": "n-taxacao-de-lci-e-lca-gera-reacoes-negativas-do-setor-imobiliario-e-do-agronegoci",
-   "titulo": "Taxação de LCI e LCA gera reações negativas do setor imobiliário e do agronegócio",
-   "fonte": "Terra",
-   "data": "2026-12-07",
-   "hora": "18:33",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLS1VemtUOWtlekxIcmp1bExSQ3dvcUtKcFhoTzVKcEJMY2lxdThsT0ZyQkVaRXZILU9aa29aSjNuS05mdE1Kc2lmNXp0R2wxbDVfWUUyVjRLc21iOW1vWUtBMDdLU2I5Nl9ZUzUzRDItR05Za3dKSnhPRzd3ZzIzR0xGVF9ubU80ZFZHaEktZVVoMC1NM2thejB4UTVxNTA4YXJFZkhxc1lTemxxdGtLUTRHNDdyQkI5Sk9qX3h0bm00ZHdEeEZNWmp4OGhEcXQ3V3ZHalZFSzBVLW1KLThfRlRndmtDWG01cTlTNTVLMGE0TzA?oc=5",
-   "visto_em": "2026-12-07"
-  },
-  {
-   "id": "n-teto-de-1-8-para-alta-do-gasto-taxacao-a-bancos-agro-e-big-tech-o-novo-pacote-fi",
-   "titulo": "Teto de 1,8% para alta do gasto, taxação a bancos, agro e big tech: o novo pacote fiscal do governo",
-   "fonte": "Estadão",
-   "data": "2026-12-07",
-   "hora": "18:27",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYkNRblpBSHhWM1Z6Q2hKQ2w4akcxXzdtd1VZeHFaR2N0cEJkOENhMno0aV9hb3ZsUVQ1bmpUWGdva3pzRzA2Z01jSjNfNEwweFdpVk56al9sbmFGcWFUcGQ4dEpOb0hTWDB6X3NiN1o2RV9LTTBZWFNsYlRiXzVOeVBxdno5bEFJckdWeGpEVmk5QzhIZ182Tk9WRjUydlVLeXBMY25mcXNtRlhkSVVqeVdtdHdNZDF1Nmh6blVnMlBRNUY1QUVF0gHMAUFVX3lxTFBnUDNxaDAzZnZkNzNnSE91WlktOVhtTUlZajJmeTBndjU1OWZkX1VqSm9DNzJfb3JPcVkzUjhfMzMwNzZjSDJ2MEhUX1NLRnNQUmpmMXRZei1CSzdFUldFbkdtZkpzSUhLM1JfcmNhSzgzMHI5ZUlydnpmbTJXV2Jwakowd0xRanZKZG1VOV9udHhmdE10aFhjUERFQXlKeW9lMnUtTTRwWnVDZ3Q1NHBUcGc4cW5oQWRSdGZMNUJDOGpkeTl6TjZfb0s3dQ?oc=5",
-   "visto_em": "2026-12-07"
-  },
-  {
-   "id": "n-governo-lula-propoe-taxacao-de-big-techs-no-brasil",
-   "titulo": "Governo Lula propõe taxação de big techs no Brasil",
-   "fonte": "Correio do Povo",
-   "data": "2026-12-07",
-   "hora": "17:56",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb05QR2MtODh1T1JsZ2tSMW00eFdJbVU0eEJFVER6VWFXRXFEWXNHUmdFbFlteVM1SnUwTm9sbnE0c1RRZDNLaTBkbFVJYUl2Wm1tYTkxaGVsRnpsdGFRdzMxZTBLX25ZNDM2MDhaTm5LSXRPYlF1dVNzWWluOGNKYjF5bnVldmh4NnFCX0RxTFBjMEJBWm96RWxybG8wYk1Ddlpva2c3cGxJQlRDdmZoMkw0b1ByeXc?oc=5",
-   "visto_em": "2026-12-07"
-  },
-  {
-   "id": "n-bbdc4-itub4-bbsa3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho",
-   "titulo": "BBDC4, ITUB4, BBSA3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda",
+   "id": "n-senado-aprova-relatorio-que-fixa-aliquota-de-10-5-para-cbs-o-imposto-sobre-consu",
+   "titulo": "Senado aprova relatório que fixa alíquota de 10,5% para CBS, o imposto sobre consumo",
    "fonte": "Money Times",
-   "data": "2026-12-07",
-   "hora": "17:36",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd01EQldhekZ0Rl82TzUyamJfcUxDUk1yRjh4dEl4WEV6aWJmT3hJMVl2SjJadjNLVWZsR1BxWnQtV3NySnZQbDdfM1lzMndvSE94RWxSX056bDhKbE1KYlJMVUcyb05EbUtSV0lYUC1DTTMwWkJlNWxyV1dxX3RxUXV0VTdicTVMR0ZLczZWS0tKdXMyWThSVlotTC1UVmtoSGNBN0ZDbnZFdkZCc082ZGhCX0RKb1YzMGpR?oc=5",
-   "visto_em": "2026-12-07"
+   "data": "2026-12-09",
+   "hora": "19:45",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ0Z4bER3YWlUdFpWcXNiVE5tQUI5YVdTdFdGZkFyRnpRbUxxaHpyNTBDYmdTYVpRQmJCa3J1N3JFWTR1OEc3ZU5YbklrTGpkWXVlemVmRzBRUE1sdWNWbGVlYThBQTB6SHlxa1NySE8zZVN1WDU5Tkx5MEdON2JmcU9Xb1RiTXB6RjBteGhhM3Y5U01kOTRsVQ?oc=5",
+   "visto_em": "2026-12-09"
   },
   {
-   "id": "n-governo-mira-tributacao-de-big-techs-e-bancos-em-pacote-de-ajuste-fiscal",
-   "titulo": "Governo mira tributação de big techs e bancos em pacote de ajuste fiscal",
-   "fonte": "VEJA",
-   "data": "2026-12-07",
-   "hora": "17:22",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTdONkVfbUJRckpabnVJTnFPdjNRZWRVc3c2TFJ6VnhpNFNQZnFURkNyMHMzSDIxQ2JLcXFpRUU5X2ItREVzMkY5MVFRU19IVk1VaWpqTmJGamtLazRWSkZ6QXJNOUpETEVHbVAyQ002Q0NZVmE1RDRLbVNiY09XR0NrVnR4Y3V0STQ2ZEtjakIwREpMQ3ZQQ3Q1VVQtb0hRSVptMlo4aUlscjNm?oc=5",
-   "visto_em": "2026-12-07"
+   "id": "n-reforma-tributaria-senado-aprova-aliquota-de-10-5-para-novo-tributo",
+   "titulo": "Reforma tributária: Senado aprova alíquota de 10,5% para novo tributo",
+   "fonte": "Metrópoles",
+   "data": "2026-12-09",
+   "hora": "19:18",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlVpaE9QaUdJc2VQaGE4NjJiRVFndHNpcmVLQlltREd4WWVuTHNrN3N6ejFRdVczalN0ZWNCZVI1LV9WSFFPRklOQTB2VUNOUkp5ajgyNUotMmktakk5VzNiaFBSQzZoOXhZS1J2SDVucV9uS0lIX1FSLWVmUnM2UEFyWU1KQmRndUU1WXNKUmZ4aUt5elFSU1dlTVZvOVZwR2hvMXhRQQ?oc=5",
+   "visto_em": "2026-12-09"
   },
   {
-   "id": "n-governo-prepara-decreto-para-tributar-titulos-incentivados",
-   "titulo": "Governo prepara decreto para tributar títulos incentivados",
+   "id": "n-relator-do-ajuste-mantem-taxacao-a-bancos-e-big-techs-mas-poupa-agro",
+   "titulo": "Relator do ajuste mantém taxação a bancos e big techs, mas poupa agro",
+   "fonte": "SBT News",
+   "data": "2026-12-09",
+   "hora": "18:34",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2o1QU1ZQXRCTmNQS3hHZTRPOHctVThJdkZtSGNvWk80cDBCOEtDTTFRYmxud0diVXV2TDRLNjIwRzNFY1d1VnpIUm1yblgyQ1ZxeHRrSC1yT2ZmQUdiVGxJWUJqNlJDREdnS2pUaDZzZkdqUlk2LVlWRmVPclFIbnFDRVU1eC1uWU5fWE9TSVE3bUs3UVF4OE9ORUxVZWMtckx1Z29uemdmREJJelU4ckp3?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-relator-retira-taxacao-do-agro-e-troca-iof-por-imposto-de-renda-de-5-em-lci-e-lc",
+   "titulo": "Relator retira taxação do agro e troca IOF por Imposto de Renda de 5% em LCI e LCA",
    "fonte": "O GLOBO",
-   "data": "2026-12-07",
-   "hora": "16:33",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNjdSaWhMYUVNSTBLRzJXM3YzajhMMlFiSnFuQ3MtTHBRY3pNR2Z1V01jZl9hMlpPd2hDVVRzYkIyU2E0UzVxRXR4dVdlU0o5UmxtUzNqenp2WlZabVZYRXF1aHFPUENMZ3A1U0FmU0UxeXFGQVZWZzdZSk85TG9qV0NZZkNYNlRCOU1IczhjNUV6VGdtVkdNS3lDY0dRZlJIOFV4UGV6eXNiZldGLTE3M3N5X00wOHpwbTBYRXVvNNIBzgFBVV95cUxOdVY4S21qcUNPVkdnQ1RFM2lQTUllUXJ2ZTNQVVdpd2NPQWNFTlprOFA3S0JsRzZtZW1LcTg0aTRaT05ROTFCRWN5aE9SR0M4eHVBMXBmX1FCQjE5TERVNFhLNUYwS0o5WVF4dWxwTEhWRHNGNWptRnJLQnJxV1dqZmpRTUg4cDFNWjBtSGxYTnIwSzZmaENhakpKbWNNbDJVQ0MxcmZLbmlEX19hSU5sUzUwd3R3ZElEeERYMDFoSTBLWEJvOGVNbVB5c1NnZw?oc=5",
-   "visto_em": "2026-12-07"
+   "data": "2026-12-09",
+   "hora": "18:26",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1JmZ3p3SW9kWGVCSWEzY3Bfcml0MkZjV2xacjVJOGtRQzh4Um9nSHRZZ2pyY3VISmRNd3QxT1VmSUhJU1EzN3pXbU5aSzBaYkZmNlF2T2VXNWVJendLdE84OHdRYTNhNXBicTRseEs1U2czV2tHM0hMTFlMQ3Uzb2wtbkJURTUwSWRZOTh2enEwWDZzNi15STlSU045SmdNLWgyR2kzRTlwcGhLaXFMNjVoOTdTbU1LYm5Zd1ppYUdaYl9jTjl5dW5SRTdXUEhkT3IxeDB5T1NlYU84QzBUbg?oc=5",
+   "visto_em": "2026-12-09"
   },
   {
-   "id": "n-governo-propoe-taxar-big-techs-e-elevar-csll-de-bancos-para-25-",
-   "titulo": "Governo propõe taxar big techs e elevar CSLL de bancos para 25%",
-   "fonte": "Correio Braziliense",
-   "data": "2026-12-07",
-   "hora": "16:30",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSWY2LThvWUF1VHF2MVNMZlpTS2p6cmxyTGlkMmE0RXlOUF9BWUJXV1MwcHRxZ2hRWk9QTlFGX2RobWVyTDh0TE5ENWhMTHVXYVdha3FIOXJoRnI1S1gxV2VXZ1dhT2hFR0k1SndIV2RONl9qX25HaFYxN2tKRTZMa1lJWVJCOF94ampKbURLYnBtUlpibUFNS0VhX2lVV2lJeXVhYVFUdmNmblhYaUxMQndESFlhMnFLNWhCWkc4Rm9DZlkxc21WMlhR0gHPAUFVX3lxTE5jaFFRVmRZTlVBb1hVUlJ6Y0Vfb1ZQYkpoNGFpTk5YMTVGbERPSHg2d08tUENicUlET1FjdHAza3A5MXBnUkI1MHdQMEM4N0N2amk2VnI5LTZKbHdGcmhaVURxREJBWWtwT24tT3I1SEJCWkZmWnhQZEo2ZERWWl9HQVpXQmQybVpiRXN2ejB6V1VwdGZncElSRkZ3VFpGZEJiQy1fNGVzODc3UEVmWFdyX0otUUVxQjc1U3lMYnF5c25TY0J2Qkx2cVFOSE9xaw?oc=5",
-   "visto_em": "2026-12-07"
+   "id": "n-relator-do-ajuste-fiscal-propoe-tributar-lci-e-lca-e-liberar-vapes-",
+   "titulo": "Relator do ajuste fiscal propõe tributar LCI e LCA e liberar \"vapes\"",
+   "fonte": "CNN Brasil",
+   "data": "2026-12-09",
+   "hora": "18:17",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYm80VmFhcUJYQnBuQjVsWk9rWFVGSm41Y0dQbVp4Umt2MmFPVXYyYmpWNWhUZWpQUnlZQk5BMFJyck1GbmpWYkdZV3ktVk1OaU05WmVZS1JfMjR4UFYxU2prdmMyYk1XaXhpTl9HeC12dFNVYkJVZWNGVlM2VWlZeWpEMVl5VzkwVjgtQTVod2l5VjVYZkFvcXQzR1BBNy1FbE1PdTA4bUQ?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-apresentado-ha-apenas-dois-dias-novo-imposto-sobre-big-techs-pode-ser-aprovado-p",
+   "titulo": "Apresentado há apenas dois dias, novo imposto sobre big techs pode ser aprovado pela Câmara às pressas",
+   "fonte": "VEJA",
+   "data": "2026-12-09",
+   "hora": "15:55",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZHlSQmFYTHVVOVlhLVpuNktURllzRzljTE1CRkJuTEMwSkU4QW5xZTMtRHBxX3RsLV9zNXkzZ0dVLXVzMFVMYVR6TUx6al9OOUNReHpUV3RSTWhiUmV1OTBpQWlNeThVWUFuaUpJS0stb01sX1E0bFFHZ01OdXNtaHJQZnBDRW1Vb1NFTFM0c3FZakJyUS1XUEE3cFdMUzlOOFBPNEhIT3BEb052ekxmUThhc2xrOEJsT0h4dndBOGowdXZvZ3kyRGFyUl85dmhHT3Q2RnI2eHlsaEp3cGU0bkNkOA?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-novo-pacote-fiscal-de-lula-aumenta-impostos-e-encarece-o-credito",
+   "titulo": "Novo pacote fiscal de Lula aumenta impostos e encarece o crédito",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-09",
+   "hora": "15:46",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQjdjczhrZTRIWlF1dTE1Qk9sZE02LVY2azk5RHBKOGJCNGV2aWRzVTR2cVgtR2EzeWM4OXZiRWdsWUI1eE1YM0x4aVJDeTRiMXBpaWRpU2U5V2R6LTFReThzMkhnay1yT1E1NjZxZFdYeE5lSjZ5UDhvZVA2QWZfUTRRUUlxNmVnM1Y5Z2JFUHd4SDY5SkdqUl95SWQ2SURaeGNMNHpOWDgwdXQ3R3RFMmJLYlZXckdsMVE?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-febraban-critica-aumento-de-imposto-sobre-bancos",
+   "titulo": "Febraban critica aumento de imposto sobre bancos",
+   "fonte": "Revista Oeste",
+   "data": "2026-12-09",
+   "hora": "15:20",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU28xeWEwd1FpSWV1RHBSN2tNcHU4ZUIycEM1UGQzYjJWUklXX29adkRSbTVndE9lcTB2dDRSbE43dHpvSVFjbTBzdWxpRThzWUxPNXJBWUswc3hnbnZYOWMxUl9QU0Mwak5objRZMTR1T3g5OGc1UjdBWGphdW5LdElGUTFBNlJPU1BV?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-reforma-tributaria-comissao-do-senado-aprova-aliquota-da-cbs-de-10-5-",
+   "titulo": "Reforma Tributária: comissão do Senado aprova alíquota da CBS de 10,5%",
+   "fonte": "O GLOBO",
+   "data": "2026-12-09",
+   "hora": "13:21",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMmU2UHRPQzg3VVNxdDh1WElIZ2ZkNnFhSzRGc3FfQjNEMmFLWlg5WWEwWmJNejFESTZfZVBVQnhQcVhQYVpKYTN5TG5PWGtyOTBPcExXUVBZYm9mQjU0ZWhJa2o5MzZaNDlrWTRpZHB5c2hBLWdlVEZwWGJ4QlQ5VUtDOThIX0FxQkJjZlJlUU5SV1VlMzF0eHBhWG5wUkVRZF83dFB6V3o5WUhIXzRUaUY4YUhnM01GX3VWb2E0azg2c3prNDQ5ZEJ2RzM2QdIB3AFBVV95cUxOamx2M2UxY1AxNkV4b2tld0UwSXMyRFotblMxWEhBTENoZDdEZnRvcjFKYlRITFdhWDAweXpNYTgyYVotQ1BoYjZhR1FTX19EOFFiaWlzdjU5cF83eGZHd3UtNXM0MDU1R2xEWXRxVUduYWhRTkNVVWtWQ2J3UWM1Q0FTTmlCOUtHWFo2RHpWNk5pTEJRRnIxaVFrQ3lQRW0xWXo2SWlPdlJZWWhwLUpUcHdianVJclZkeXhwNHlxNDlOSktWYWZXb1F1Rmtsa0ZxaXNjbXhEZDV5bUtn?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-comissao-do-senado-aprova-aliquota-de-10-5-para-a-cbs-contribuicao-criada-pela-r",
+   "titulo": "Comissão do Senado aprova alíquota de 10,5% para a CBS, contribuição criada pela reforma tributária",
+   "fonte": "G1",
+   "data": "2026-12-09",
+   "hora": "13:20",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUXNxWnVYNlVJR0lkUjZhNnFwMUhDZFprUDJWX0kwVm85NUpITW9DSlNlR2lzLUUwMXA3VnBEN3NfVV9vQ3pDcFNJWTBkUl9uUTBvZVU2U1N6bVphNXcwY2psbk96WUdpN044MmpqNVZoN01mZFZmajdhUG9Kb2ZnLVloUHZPNmVVMGZUS25sN2lyNlVOc3hLYVZocnVla1JXY29nUFVYX0MweElQVWdxMm9mY1gzU2U1YzhRVXBpZ0JzbG5oSkt4cm9FV1k4b2YxTnZGS1o1bFZ4bjJQTkRsellBd0k1M2dySFZSMnRmc1ZHMk9zMXhDaTBmTjjSAYsCQVVfeXFMT1BqeWRMeFZ2QU1pZmhfZTV1R2s4ODJyZkpqVGdlYkxSUHlIUVQtYlhsRUY2MUdfaGE1OTNNeExsUjJKVEZaT1hlbXhVSndERGxoSHpiMU1hcmpsLUdDa2hxWjd2SGpNa0dGcUFPVFlSTzhmeXlwYkFtZVhoZUg1YnpTU2NXSnBsdmVOWW1wNGZ5Nkx5anpaWmZYRTVUd1dUUHhmdy1tNUhtR3B0T29uNDlscU5MNWh1RXVMVlcwa25EdWdpbjRxUlNCb1RSSjlEM2RIOFgtY0FCSHNTMWRBazhReEw1aWlkT3JMQjcwWW4tUlY2cTJVYXlGTU9ld0tUTnhkbGdTbVBvVElZ?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n--recebidos-mais-caros-mercado-livre-diz-que-aprovacao-de-novo-imposto-vai-encare",
+   "titulo": "'Recebidos' mais caros? Mercado Livre diz que aprovação de novo imposto vai encarecer compras",
+   "fonte": "InvestNews",
+   "data": "2026-12-09",
+   "hora": "12:06",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN19UODREN3ZkNEcwTnFSbEJIOXNpaFc3ZkoyUzlLZmwtSllQaE5tRnZJSTlpNklmU3dsVTQ2MDk0aXJSZkJHeVREQ1d2MW1EeGFRTU5QNk9SRXJrZXRIYTA0Ul92emxDcThKRmdlXzIzY2hjWDlueXhTVWN6M1VONtIBhgFBVV95cUxOZU0wdEtYNDNrTXZRRzh0Slo4d2k5bHhLdHZsTF9OZWNTWmxmTFdjUVBXSlJhSGxKbFE5U25ZQUxETzRtNGM4OTl4M2dIcEJHejkyMnZrdENLY2RyVkx3R1FBdUh2NGVMWDl0V3Y2X0tEQUE5T1pUUVU5X2gyQUo1MERlSjRHdw?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-relator-diz-que-aliquota-de-novo-imposto-sobre-consumo-sera-de-10-5-",
+   "titulo": "Relator diz que alíquota de novo imposto sobre consumo será de 10,5%",
+   "fonte": "Metrópoles",
+   "data": "2026-12-09",
+   "hora": "10:43",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjFiUnhDX2hNb2RrcUpkcEh1VEU4cndZQVJsVWdJR05FeUdMR2tXcm1iMGNOQ1JSNE5BNDgtMXZXS1RVd3lESlZKWkFTOGVJR2E0MG9HSUpHbFpwZ1JrX1lzQnhvVW1xWkJPT1hlY3M2NWNfOFdwaUl2R0dGcFJxOGRLbDV3ME9aUzJZOTJuWk5peWxGcVZaWHBNZWpXRHV4TFZNdDhWWm4?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-a-conta-chegou-mercado-livre-diz-que-pode-rever-investimentos-e-empregos-no-bras",
+   "titulo": "A conta chegou? Mercado Livre diz que pode rever investimentos e empregos no Brasil com novo imposto",
+   "fonte": "Money Times",
+   "data": "2026-12-09",
+   "hora": "09:30",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdDlheS1wbnB0cnRtbXZaOHZlS2ozT2llZk1TTW9lSnphUDMyWHl5M2txQWVwZFQxcklwbzBaajVKYVpULVo0dkt5dDNLZmNQMG0zZHVfay1oNTZ3S1ZlZ2g2U1FscV9MejdtUDFyZDN3VTdNakUtOFdESmtqQkhhT2FYZm1rOXdmWGxGMVFXMXU5NG1DWlZLMkFYNmJpVTFfSUFiVFdpQXduNkFEOUMybG93S1J5TTh6R0Rndk1oMzk2QVZUZTBtTDNfVDYyS2Q1QUNrSjRVbEVzeTVTcG1HNkdRdzg2bDk0aktVbUwwS2R1SFdmb3dXd3NR?oc=5",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "n-camara-deve-votar-nesta-quarta-9-projeto-que-taxa-big-techs-e-bancos",
+   "titulo": "Câmara deve votar nesta quarta (9) projeto que taxa big techs e bancos",
+   "fonte": "SBT News",
+   "data": "2026-12-09",
+   "hora": "06:00",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQVJUTC13aDBFdXV4ajk0NWF5WkRKVVZKV2FFNmJ2Q0FIZW1mdFE4U214VjRhbWNoQ00tNU1QcnZpQXN0WmpZOU5CanZDaDRaVVlBUkpJVTBCRE1aRWtyNWcwY3ZxZk1keDRZeVNKeVMzMEtvb2ZxcEpobF9uVS1hZk5MTl9RX1QxMFRwcDZ3S3RiZV93bURUcmR3NHlMTnlrbWdZQVF2N09TcmJqVURzWnNn?oc=5",
+   "visto_em": "2026-12-09"
   }
  ]
 }
