@@ -232,6 +232,10 @@
    [
     "2026-10",
     268.42
+   ],
+   [
+    "2026-11",
+    271.08
    ]
   ],
   "BA": [
@@ -418,6 +422,10 @@
    [
     "2026-10",
     268.54
+   ],
+   [
+    "2026-11",
+    276.96
    ]
   ],
   "BR": [
@@ -604,6 +612,10 @@
    [
     "2026-10",
     268.18
+   ],
+   [
+    "2026-11",
+    271.39
    ]
   ],
   "CE": [
@@ -790,6 +802,10 @@
    [
     "2026-10",
     267.75
+   ],
+   [
+    "2026-11",
+    273.33
    ]
   ],
   "DF": [
@@ -976,6 +992,10 @@
    [
     "2026-10",
     267.3
+   ],
+   [
+    "2026-11",
+    269.45
    ]
   ],
   "ES": [
@@ -1162,6 +1182,10 @@
    [
     "2026-10",
     267.91
+   ],
+   [
+    "2026-11",
+    274.56
    ]
   ],
   "GO": [
@@ -1348,6 +1372,10 @@
    [
     "2026-10",
     271.62
+   ],
+   [
+    "2026-11",
+    276.04
    ]
   ],
   "MA": [
@@ -1534,6 +1562,10 @@
    [
     "2026-10",
     268.28
+   ],
+   [
+    "2026-11",
+    273.47
    ]
   ],
   "MG": [
@@ -1720,6 +1752,10 @@
    [
     "2026-10",
     268.38
+   ],
+   [
+    "2026-11",
+    272.27
    ]
   ],
   "MS": [
@@ -1906,6 +1942,10 @@
    [
     "2026-10",
     269.07
+   ],
+   [
+    "2026-11",
+    271.62
    ]
   ],
   "PA": [
@@ -2092,6 +2132,10 @@
    [
     "2026-10",
     262.44
+   ],
+   [
+    "2026-11",
+    269.41
    ]
   ],
   "PE": [
@@ -2278,6 +2322,10 @@
    [
     "2026-10",
     268.77
+   ],
+   [
+    "2026-11",
+    269.31
    ]
   ],
   "PR": [
@@ -2464,6 +2512,10 @@
    [
     "2026-10",
     267.78
+   ],
+   [
+    "2026-11",
+    271.76
    ]
   ],
   "RJ": [
@@ -2650,6 +2702,10 @@
    [
     "2026-10",
     268.38
+   ],
+   [
+    "2026-11",
+    267.94
    ]
   ],
   "RS": [
@@ -2836,6 +2892,10 @@
    [
     "2026-10",
     266.09
+   ],
+   [
+    "2026-11",
+    265.8
    ]
   ],
   "SE": [
@@ -3022,6 +3082,10 @@
    [
     "2026-10",
     268.86
+   ],
+   [
+    "2026-11",
+    274.88
    ]
   ],
   "SP": [
@@ -3208,163 +3272,167 @@
    [
     "2026-10",
     268.53
+   ],
+   [
+    "2026-11",
+    272.59
    ]
   ]
  },
  "ultimo_detalhe": {
   "AC": {
-   "alcatra": 61.46,
-   "linguica": 20.24,
-   "asa": 17.68,
+   "alcatra": 63.77,
+   "linguica": 19.98,
+   "asa": 17.31,
    "pao_alho": 30.28,
-   "carvao": 25.11,
-   "cerveja": 95.77,
-   "refrigerante": 17.88
+   "carvao": 25.28,
+   "cerveja": 96.39,
+   "refrigerante": 18.06
   },
   "BA": {
-   "alcatra": 61.78,
-   "linguica": 20.0,
-   "asa": 18.02,
-   "pao_alho": 30.13,
-   "carvao": 25.11,
-   "cerveja": 95.52,
-   "refrigerante": 17.98
+   "alcatra": 66.9,
+   "linguica": 20.46,
+   "asa": 18.45,
+   "pao_alho": 30.75,
+   "carvao": 25.28,
+   "cerveja": 97.0,
+   "refrigerante": 18.12
   },
   "BR": {
-   "alcatra": 61.54,
-   "linguica": 19.91,
-   "asa": 17.65,
-   "pao_alho": 30.17,
-   "carvao": 25.11,
-   "cerveja": 95.77,
-   "refrigerante": 18.04
+   "alcatra": 63.79,
+   "linguica": 19.71,
+   "asa": 17.61,
+   "pao_alho": 30.49,
+   "carvao": 25.28,
+   "cerveja": 96.39,
+   "refrigerante": 18.11
   },
   "CE": {
-   "alcatra": 60.73,
-   "linguica": 19.72,
-   "asa": 17.68,
-   "pao_alho": 29.84,
-   "carvao": 25.11,
-   "cerveja": 96.58,
-   "refrigerante": 18.1
+   "alcatra": 64.18,
+   "linguica": 20.03,
+   "asa": 17.84,
+   "pao_alho": 30.09,
+   "carvao": 25.28,
+   "cerveja": 97.76,
+   "refrigerante": 18.14
   },
   "DF": {
-   "alcatra": 59.62,
-   "linguica": 19.74,
-   "asa": 17.58,
-   "pao_alho": 29.85,
-   "carvao": 25.11,
-   "cerveja": 97.26,
-   "refrigerante": 18.14
+   "alcatra": 59.9,
+   "linguica": 19.98,
+   "asa": 17.85,
+   "pao_alho": 30.15,
+   "carvao": 25.28,
+   "cerveja": 97.9,
+   "refrigerante": 18.38
   },
   "ES": {
-   "alcatra": 61.82,
-   "linguica": 19.88,
-   "asa": 17.59,
-   "pao_alho": 30.42,
-   "carvao": 25.11,
-   "cerveja": 95.42,
-   "refrigerante": 17.67
+   "alcatra": 66.57,
+   "linguica": 20.09,
+   "asa": 17.8,
+   "pao_alho": 30.7,
+   "carvao": 25.28,
+   "cerveja": 96.5,
+   "refrigerante": 17.62
   },
   "GO": {
-   "alcatra": 62.96,
-   "linguica": 19.7,
-   "asa": 18.42,
-   "pao_alho": 30.19,
-   "carvao": 25.11,
-   "cerveja": 96.89,
-   "refrigerante": 18.35
+   "alcatra": 65.7,
+   "linguica": 20.08,
+   "asa": 18.48,
+   "pao_alho": 30.6,
+   "carvao": 25.28,
+   "cerveja": 97.35,
+   "refrigerante": 18.56
   },
   "MA": {
-   "alcatra": 62.65,
-   "linguica": 19.56,
-   "asa": 17.74,
-   "pao_alho": 29.8,
-   "carvao": 25.25,
-   "cerveja": 95.41,
-   "refrigerante": 17.88
+   "alcatra": 64.95,
+   "linguica": 19.65,
+   "asa": 17.62,
+   "pao_alho": 29.57,
+   "carvao": 25.51,
+   "cerveja": 98.18,
+   "refrigerante": 17.99
   },
   "MG": {
-   "alcatra": 62.27,
-   "linguica": 19.9,
-   "asa": 17.69,
-   "pao_alho": 30.37,
-   "carvao": 25.11,
-   "cerveja": 95.16,
-   "refrigerante": 17.89
+   "alcatra": 64.8,
+   "linguica": 19.12,
+   "asa": 17.92,
+   "pao_alho": 30.24,
+   "carvao": 25.28,
+   "cerveja": 97.05,
+   "refrigerante": 17.85
   },
   "MS": {
-   "alcatra": 61.55,
-   "linguica": 19.77,
-   "asa": 18.22,
-   "pao_alho": 29.87,
-   "carvao": 25.11,
-   "cerveja": 96.24,
-   "refrigerante": 18.3
+   "alcatra": 64.24,
+   "linguica": 19.97,
+   "asa": 18.07,
+   "pao_alho": 30.1,
+   "carvao": 25.28,
+   "cerveja": 95.7,
+   "refrigerante": 18.26
   },
   "PA": {
-   "alcatra": 57.85,
-   "linguica": 19.65,
-   "asa": 17.46,
-   "pao_alho": 30.55,
-   "carvao": 24.97,
-   "cerveja": 94.51,
-   "refrigerante": 17.45
+   "alcatra": 61.79,
+   "linguica": 19.29,
+   "asa": 17.63,
+   "pao_alho": 30.61,
+   "carvao": 25.04,
+   "cerveja": 97.42,
+   "refrigerante": 17.63
   },
   "PE": {
-   "alcatra": 61.07,
-   "linguica": 20.04,
-   "asa": 17.32,
-   "pao_alho": 30.45,
-   "carvao": 25.11,
-   "cerveja": 96.73,
-   "refrigerante": 18.05
+   "alcatra": 62.16,
+   "linguica": 20.02,
+   "asa": 17.03,
+   "pao_alho": 29.86,
+   "carvao": 25.28,
+   "cerveja": 97.0,
+   "refrigerante": 17.96
   },
   "PR": {
-   "alcatra": 61.32,
-   "linguica": 19.52,
-   "asa": 17.65,
-   "pao_alho": 30.03,
-   "carvao": 25.11,
-   "cerveja": 96.05,
-   "refrigerante": 18.1
+   "alcatra": 65.06,
+   "linguica": 19.56,
+   "asa": 17.42,
+   "pao_alho": 30.36,
+   "carvao": 25.28,
+   "cerveja": 95.92,
+   "refrigerante": 18.15
   },
   "RJ": {
-   "alcatra": 64.09,
-   "linguica": 19.95,
-   "asa": 17.34,
-   "pao_alho": 30.3,
-   "carvao": 25.11,
-   "cerveja": 93.55,
-   "refrigerante": 18.04
+   "alcatra": 63.29,
+   "linguica": 19.38,
+   "asa": 17.43,
+   "pao_alho": 30.84,
+   "carvao": 25.28,
+   "cerveja": 93.59,
+   "refrigerante": 18.13
   },
   "RS": {
-   "alcatra": 58.99,
-   "linguica": 19.67,
-   "asa": 18.06,
-   "pao_alho": 29.3,
-   "carvao": 25.11,
-   "cerveja": 96.83,
-   "refrigerante": 18.14
+   "alcatra": 59.22,
+   "linguica": 19.52,
+   "asa": 17.73,
+   "pao_alho": 29.42,
+   "carvao": 25.28,
+   "cerveja": 96.45,
+   "refrigerante": 18.17
   },
   "SE": {
-   "alcatra": 62.18,
-   "linguica": 19.51,
-   "asa": 17.34,
-   "pao_alho": 30.59,
-   "carvao": 25.11,
-   "cerveja": 96.1,
-   "refrigerante": 18.03
+   "alcatra": 65.83,
+   "linguica": 19.68,
+   "asa": 17.6,
+   "pao_alho": 31.49,
+   "carvao": 25.28,
+   "cerveja": 96.86,
+   "refrigerante": 18.13
   },
   "SP": {
-   "alcatra": 61.52,
-   "linguica": 20.12,
-   "asa": 17.53,
-   "pao_alho": 30.31,
-   "carvao": 25.11,
-   "cerveja": 95.88,
-   "refrigerante": 18.06
+   "alcatra": 64.51,
+   "linguica": 19.81,
+   "asa": 17.34,
+   "pao_alho": 30.99,
+   "carvao": 25.28,
+   "cerveja": 96.47,
+   "refrigerante": 18.18
   }
  },
- "atualizado": "2026-10"
+ "atualizado": "2026-11"
 }

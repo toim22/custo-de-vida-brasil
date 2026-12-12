@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T01:36Z",
+ "atualizado": "2026-12-12T01:34Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -226,6 +226,114 @@
  ],
  "noticias": [
   {
+   "id": "n-congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-g",
+   "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
+   "fonte": "G1",
+   "data": "2026-12-11",
+   "hora": "17:45",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcF82TkdRc0pzdTVrVExILXdVMTdtZUdHVGJiQnZZWFlSX2VZRDE1NVJ0VThYd25vMGVVMjU3QVo1bVJMMW55LWptTEVmNzhDTTZmci1nbWVUNzVhYjcwOTFnb1dlRklNcVhXamRuUDRtWHBjd2lMcGRkUWlyNkRmbUtWUlZSSjFtclFOZ0lsdDF3aEF6aUNWRktXZEpob3hLN0NYbE14UDdTa3pxX0hRT3NReVFCQUw5NlpZelNKT0NreHpNZ29uREVHWWlzdzdnWVJlcVd2aWoyYUc0Ui1sMTk4SkpvZUFGQ0NLVEtibXluTmJPYXpEdUxBTWNwNWpWbnQ40gGSAkFVX3lxTE5UR1NMcU1qRF9NSzNjUXBRVk9Ba3AzQlNzclQ1TUhCODVDZFZUZ2w0V2R1bUJlRHNqVUVUcGZhLVppRXMtcnhkNkRVLTZPTzlfTE1malQ0SWhqdnZFNmstN0dZWlNpa01oOXVJcDI2NVEtd2N6WTlCb0VRZGNlVlJsT1NFYXZReW5jTjV0U2RkRnUyNU1UUjdNTWd6c2dFek41OEZqQzFtbjRvSlZzMUFkVlZ3MkZFdE9XNGotRHdXc2QyRkNhb3FwWkMybkVHdFdBRzJ5VFlGdFJlWEY3YTR5WkFWekp1S25WYUNvWXl6ai1TTWZQSF8ydG5NOWh1OTVPUkxuamRNLXlPajh5Vm04T0E?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+   "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
+   "fonte": "Senado Federal",
+   "data": "2026-12-11",
+   "hora": "11:45",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZF9FSEhvLUdOUFZlZVVTSGl1dkcyNWU0QjBLMGVDVlc4N3RRSERrcUZQQ195WVI3czdmaVdLNHFWV0lORjNtVm40MzdDUWZhM1hOVVV2SzNva2k4MHpyR2JZb0ZnYVphSDkyVjRVcXFBcFpVTzA1R0FyRWw5Q0FadDNWbTdreE1VWVJteHFkSVhlWjdvMEtqQ0VkRUE4Uy04TUh1dg?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-novo-imposto-sobre-big-techs-pode-encarecer-delivery-e-servicos-digitais-alertam",
+   "titulo": "Novo imposto sobre big techs pode encarecer delivery e serviços digitais, alertam empresas",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-11",
+   "hora": "10:56",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFg2aVZKM3Nha0VCTUhTZ0dwbV9ZUlA3dHJzWDY4akhiTzhfYVFmZUJYcjMwQ3o4cUFkc2VWWDItSk9Pdkwwd1I5YU90bmV4S2tmTW9iWEFJZFJMc2ozWEJ3WmVwOXdwMGZKZGpNSVpaMGI1a1lQRUNIVFdueGZNcUZaYzFfVGdRTDVER1ZUbGh0LWJYWTBFOFVWQ2x1QjRBWFBlOUg3MWpDdw?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-reforma-tributaria-eleva-imposto-da-agua-mineral-a-10-5-em-2027-diz-abinam",
+   "titulo": "Reforma tributária eleva imposto da água mineral a 10,5% em 2027, diz Abinam",
+   "fonte": "Band",
+   "data": "2026-12-11",
+   "hora": "08:43",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUkzdUQzY0Z4aWNpZEFkVU0xQ1l4cV80OTc4UENCM1ZsRWpIcGJkbWh4eFY3RU1lRkI1LUlkVUtOVnRIQkxQU0NzSnpycGx4OEs5bTBMeUt5cS0tb1dRZ0lKOXFQZGxFdFM5S0duNVg3dzVnTEJmWU5Ubm5oSVZhd0JnUjVBN0JGRjduSnc2WXpwSnljczF1T1RlTndFa3ZKZjU1TEVzU1l4Zw?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos-senado-noticia",
+   "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos — Senado Notícias",
+   "fonte": "Senado Federal",
+   "data": "2026-12-11",
+   "hora": "08:31",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlRCLTlIWU5tUGhYVU5oay1mN3U0LWtrZzE4SmhJN3RrZmRkQzJ3MmZCcEFERVM5M3lZdWJ2QWR4aE5IRENORnB4aU4wa2JRM0xDakZlbHhVTUdIdk9kLXU2QWdEU0xWZGpwR2xEc3k3Q3RtMXdFWDJzSmZaUWNRZklfbnNRLVVuczhvN0tBY0loZExqZm5oaVo2SkVLajVjTzBBSkppOUl2OEl4SHF4Vklhc215ZUtN?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-ajuste-fiscal-apos-mudancas-no-senado-camara-aprova-taxacao-de-big-techs-e-banco",
+   "titulo": "Ajuste fiscal: após mudanças no Senado, Câmara aprova taxação de big techs e bancos e avança na PEC do corte de gastos",
+   "fonte": "Brasil de Fato",
+   "data": "2026-12-11",
+   "hora": "08:20",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYjFsQTd5VGhnN000TW9QOHFJQkJNWU5RenczQTF1VVlEcmdUdzBGb2ZINm5JVG9ILVEwaEpiUFN3NHU3c0ZQeWo0MDZHR3ZWZWdPY0FXci04RHI0OVFvSHRDYkt6MWRCOXlqNkR2NVNjLVhxRGJwbWpwcy0zRG9xZHpCNEl6M1lPaU1vb3oxaDZvcW9LOUdWbXFfaWhWTHU5QXE2WDlfbDNNTXFQemsxNnlHcVg3aWwycG5BeFRaX2lmWHJrdWJwbUR3cUZMUnNuM3hRbW85QVNYNE9fNmRsbnlONE9Pbmtqdm51aFJuYWtFUQ?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-reforma-tributaria-governo-e-setor-privado-disputam-calendario-entenda",
+   "titulo": "Reforma tributária: governo e setor privado disputam calendário; entenda",
+   "fonte": "CNN Brasil",
+   "data": "2026-12-11",
+   "hora": "06:43",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOalctODdTUEpOOXVrcWxoWG53am9lZnhvUjN1dkVqUy0wcUw3MFAwVlZiaFE5c1ZLVktGb1BjcUZkOWtCWk1uVXREWFh2S2g5eTlIM2ZaNGdWUlFOM0UwTWRVZXVvWEY3ODNaOGs0V29TeGxjU000aW9xczFiR2NYOVFheTlKVVFaUHJUZnc2QlBaSzl0ME5uOVZjdWdFcXYxY0VkNVRaMUwzdVlKWWpKc0p5UUU4Q0J3YnNEQTc5OExXRFJyRWo3cw?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-camara-aprova-taxacao-de-big-techs-bancos-e-investimentos-texto-vai-a-sancao",
+   "titulo": "Câmara aprova taxação de big techs, bancos e investimentos; texto vai à sanção",
+   "fonte": "Exame",
+   "data": "2026-12-11",
+   "hora": "06:35",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzh0ckNfWkc1aXFueGdmVmdKSmlNVk1PWTV3ZDJNaUp6dzFodHVzalJOb25tb2F6cm10U3dDem55R0R5dTVCYVNJRjllMVN5QjJ3bVFXd1oyODRNalhXVE9kMjMzYjljY1ZpSFlsNWF4T1VLX1hkLWY0dnR3MFZZS1A1enVzWnBTNXpOLU1JSFpoank3NzdkTTVzd05BZEM1d1Y0dg?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro",
+   "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+   "fonte": "Poder360",
+   "data": "2026-12-11",
+   "hora": "01:15",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdF9zeEVWblZRQVo0WUpwYkdqVzlBMVg0X2w3dTNFUng1X3JZZXFwcXNBenRJYU5Dd2kzUzBTR2F5bjhKVnRDQXBnQXdmbmEwektaOXI5cTV4MUNkOGpIc2Rhc1Y1Z2ViZGxZTy1VbUV6bzFvT2xSNEdSWHFkQWkwWGJFVTFrWGVIZmRXVWVyWkZsWnJRODN1MnJTYU5sYnVlcU9hcG9oUldubUMw?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-ag",
+   "titulo": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-11",
+   "hora": "00:49",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1JFNTNJSXB0LUNES09PdzVMUGt1QnFfZk5vcHBfOTJGTnZYd2dVeGI5QXhIRTJsTlZxOHAyNHJTaXdqUTB3S3RKXzlrWFhBMFc2dWQyUTdfUVhIREVKeVE3WEVkejdKc3MxRlE1THhSeWg1b2ZLQzh4Uk1jUjM3QmRza2oxNEhZWWhiXzdqWUV4ODJpOGJhZko1d0tnMGNDeWZPNW9CcFNUTkx3bEIxeUd1V0d5Vk9FeVE2WDFnZGpCZw?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-aumenta-imposto-a-ba",
+   "titulo": "Câmara aprova projeto do pacote fiscal que taxa big techs e aumenta imposto a bancos",
+   "fonte": "VEJA",
+   "data": "2026-12-11",
+   "hora": "00:12",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGpKVGtsSVFvbnZNcGY3MlEzaVRJWWRoeEdXcUhoajRJRFBwQ2ZCSlByaldYZ1VXMnhUNkRxYy1NdC1tWmxKQ2N4MTVfSGhEYWthRHliOUcwMXlFNkl2M0lrZmFDR19Sa3hHOGo0T0dUQTVCd0pYS2JxdUdDb2xhSDFxaVdxUUNYWTlvQUVMTG1ERm9tb1dBazJLYmtCX0xRWlA0ZmFWUkk4VWFPVWlDaDBqaTBNU2s4aUJKcg?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-apos-mudancas-no-senado-camara-aprova-taxacao-das-big-techs-com-receita-de-r-18-",
+   "titulo": "Após mudanças no Senado, Câmara aprova taxação das big techs com receita de R$ 18 bilhões para o governo",
+   "fonte": "G1",
+   "data": "2026-12-11",
+   "hora": "00:09",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOekZDazdMbFF0ZXZaOGI1a2RBUDF3MU5ZV2lNRzY0MDFic2RtaUxqQ2cxa0ZzVXA1YXhQNGFxZGZzNzJibWJsamdnV085TmlmVkZmQzB5TEF5QUtTYkxnS3ZvZWY0SEt4U21rVTlqUXFaNUY2YkdsMUJTcEFUOUdxRkpSUGUzOGkyQlFEWHl1SEJBV3JaM0EwMWMtLTl0Z2pxVjM4ZXYweEp2aGpmckhUVXNlNWRBNlFtdHpabndqbUhGN3dBTEJaeGJPUjVpOUw5OWJ6TmNIOWNuRjZBVFdGNDRpdVBSWTU1dHhSUURaOThMcWgyeWRraWJ2eEFGMDBXVkt6UjhxYkRYVzDSAZoCQVVfeXFMT1U4Ry0ydWdXaTF4b3JSWUZ5QzZucGNvMXNOcHlzSmRTYm0zQ255YUlqblJTX2xqdEJaMkVyOW45R1h4T3dfLUx0VEZrdHhkc2s0YUd2US0tOVlvTDZwVWlFbGlMVUFPU1RoZEpyOWRzRTBBQXVMdGdmRUJtUzFOOXJnOGxQamtERXBHd18yRzMyaG91WHVGdGZTbFFieUxHSHY5OFRtSkl3ZFRJNzBaX09ISk9tN3JZWVozdl9sUWNqMjYyZWdNTTdKaGJEc2ZrSlRFSkJZX1hpd1d1TnlBeFZ1THZzYnJqTXlGRlFlVmphQXZUaDFsUDM2VTVMbXM2V0pCeW1udXlZSWl4Z2MtNXNYQ2dodEViX0p3?oc=5",
+   "visto_em": "2026-12-11"
+  },
+  {
    "id": "n-bancos-big-techs-e-taxacao-de-lci-e-lca-entenda-os-pontos-do-projeto-de-ajuste-f",
    "titulo": "Bancos, big techs e taxação de LCI e LCA: entenda os pontos do projeto de ajuste fiscal aprovado pela Câmara",
    "fonte": "GZH",
@@ -250,114 +358,6 @@
    "data": "2026-12-10",
    "hora": "18:24",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWW1tMHF5VHpaSHcybFFpVkc2UksxazNDV2paMEdZUDNKOHRBTlRJRlhqVFBhMEgyMDc1cFhsSzdlVWtjTkd1bFdjNzZ0cG9iY3RYS0tnaWZ6Q0YySFF0dVNpZGdzNWVwZnk1ZE9rR2dLRUF1T251NjZ1ZVY5b2V6ZDhLVXdTRGpBRW1qUUFNeE1RUkxPMXpmQ1NwUmdNZTNQanV3dlF6M29TMTZIUzA2ZFpNeDBsY1BLcGNhQzFyVkJMNUdoZFRSSlhmU1owQ2RYbXBVMy1maw?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-altera-e-aprova-texto-base-de-pl-fiscal-com-aumento-de-impostos",
-   "titulo": "Senado altera e aprova texto-base de PL fiscal com aumento de impostos",
-   "fonte": "Poder360",
-   "data": "2026-12-10",
-   "hora": "18:21",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjY1aVJvcEMxZzZ4eXJpbkxwUnVyeU5nRGNkSTJSVTNsaktCUGVLYmV6V1BRRm5hTDFaMnNnRnRDY2dCSk9uSlVyQXYxcmNteWFRR3hwUUk5b1F2WElsZ1BnVnBuU2VSMXlnU2tJMW03TnpVXzJ0MW9YREFhSGtxM0dxZVRSY21ybU1vd1I1Q0ExMXV2TVp6RFJWUW5QQnFSYWhhNTRfbVl6LTBuX1lDNmlWZzJjdw?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos-radio-senado",
-   "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos — Rádio Senado",
-   "fonte": "Senado Federal",
-   "data": "2026-12-10",
-   "hora": "17:41",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbUVWaG9YRG1fWktfVWVVeVRkaGJPVG9iRHdLaVpaNlFxQURscFRXazhVUTlXVjRiWEpfcHk1blBqck5RZlU3WHZqOWota204ajBlQnVfd2RzazEwTGlLUnlWdjNDQ0pVbGFoYW9pN08zdHJ6dGZJYnMtSm8yNDU2Zy1wd3F3TjQ2WDhTNmlLODhudlp5bFRMSElfeFd3RFBsaDR5LV9nelU0Y0h1VDIxT1hvNkZZbVlkSDFtZQ?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-a-camara",
-   "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-10",
-   "hora": "17:35",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTndCT21Rc3lSakxRMjFvaDJBZFFMZnUtQ2o1d1dhZUdfb090ZS1VTTNNcF9WQVNDSVJMdkl6LUdKam4tcVFlWlJWSkNtbmZDSFpZeWpxV2pJTC1UYVhiOHZPOWtBZnNrUVNrcGpnc3d6VlpxWWkyRzFBR1Z5U2VCM1BSNlZpdGYzRTc3M09GUFNXTUlLMTRwT2Fhc3VaaWFMS01SbG9XNm1CVUNzYmJ0Nk4zVzZVc1UxZzh1S3JvZDAzUlk?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-taxacao-das-big-techs-e-dos-bancos-em-novo-pacote-fiscal-de-lula",
-   "titulo": "Senado aprova taxação das big techs e dos bancos em novo pacote fiscal de Lula",
-   "fonte": "Revista Fórum",
-   "data": "2026-12-10",
-   "hora": "17:32",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KQ25LVXphUS1KazBzU1JQWVRjSnFjeDJCUm9jRlRVZDRkZkZBeTVqdC1YQTB5NmVibGNNSTdoVnpGRWNsUldoc1lMM3hySXg0RmJNOE5YS0JuRF9qZzZWZjlTUi1pVnJLLXZicmVuUHVnVm82VkE?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-taxacao-de-big-techs-bancos-e-titulos-de-renda-fixa-texto-volta-a-",
-   "titulo": "Senado aprova taxação de big techs, bancos e títulos de renda fixa; texto volta à Câmara",
-   "fonte": "Exame",
-   "data": "2026-12-10",
-   "hora": "17:18",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2xZdGdmQ0hLRHgySlRkMkVzRzVDVG9Jc0VtZEc4OUkzU3Y4ZXVpUHdHMDROWl9yUDZmbDVUV0tWSnhwS0dDTlg5dnB1aE5SX183UFZiZ1gtN3lXUVpDT0FjZjVsX0Nway1NTGlmRFI0cllmblByVkdpd0Q0S3lEelUzbzJlR0E?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-como-votou-cada-senador-no-pl-que-aumenta-impostos-sobre-big-techs-e-titulos-do-",
-   "titulo": "Como votou cada senador no PL que aumenta impostos sobre big techs e títulos do agro",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-10",
-   "hora": "17:11",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSjVqMkEyVjVmNHluQzdfS1pMYWFlMkpuNThiRVUwaGh4ODI2T3NTTGY5NUkyUVdsajZJR2I0Q1FkTDRLTFZKNFV1akZrdkwxWlk0ZEt2alJrcDBkUVIwWExQaFEyQ3JQQlJ6aVFDRmpGdHo4R0w5SVlHWUwyWXdNbkpOLW5qMUQ4Q2pYSzZlQUY5dDI3VWkyZF9LbXE3Ty1tOHNhbFZYd09oWldRTmF6c2lqVjlYd09SR3ZBUENZM3FpNnBmWnc?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-taxacao-de-big-techs-e-bancos-veja-como-votou-cada-senador",
-   "titulo": "Taxação de big techs e bancos: veja como votou cada senador",
-   "fonte": "O Tempo",
-   "data": "2026-12-10",
-   "hora": "17:10",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU3VqRXpaWllack9DWWdWMTdtZlNnVHQ2SFFjQ3ZqQS05Qjd4MC1CbEhaMHc5T0RySW5kVGVVWjZJNE0xQ1VjWkdxbTh1a3ptVDd2eTBYUzYtYXZTcE5HcWt4cXAtZzFQSENDaENWYnV4UGFkM3NSWTU4MmhvZEV6bVQ5WWNybmZ4c3hYVFR0blEtdEFtRUlkTmNCZ0YySGZNbU1iTjd6STJVM2tmQUd2azNyZ2k?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-big-techs-criticam-taxacao-aprovada-no-senado-e-alertam-para-alta-de-precos",
-   "titulo": "Big techs criticam taxação aprovada no Senado e alertam para alta de preços",
-   "fonte": "Metrópoles",
-   "data": "2026-12-10",
-   "hora": "17:02",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnM4QWUzUEI0U3l2YjRPclh6WmE5VWNLUHF0WTV5aFNHdVN3WDM0VVFISmFMUklOdGV4MlRmZWkyejg2OE1VQ2Z4YlYwSlQ0MHFUci1CZ1lPTFY3cnhGbklRWGJnWk0tYndqU3A5TjZxOGpWQlIzandRelliUGZJYWxUZ3Y2aUdkUWJpTk53VW45ay1wb0pTSnhaSWE5bGV1Q0JTZ3ZPS0RXYU92b1E?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-projeto-que-cria-imposto-sobre-big-techs-e-onera-bancos-e-titulos",
-   "titulo": "Senado aprova projeto que cria imposto sobre big techs e onera bancos e títulos",
-   "fonte": "VEJA",
-   "data": "2026-12-10",
-   "hora": "16:47",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR243OXdkS0ROTDZVYUVqSElfNEROZGdnbXVlWjJxdldwNWJDOTN1MFpHZ0VOQi1nTzFaYmxnUDVHcTF4U2JRYlc4TVVJa0dLZjlOdnQzNWtBN3BQSW8wVTNOcTdDZ19qLUdsYzRTNUFERlVweUg4UWl6NV9TeWNMdDUtYWNyemxaMldIeml2T1RxbGtKQVo3U1dIaXdQWElVanFMZm9hWGhhdjdQMHlqck0wQzFQdjhLdXU1VWFmUmsySXBOVHY1QQ?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-pacote-de-lula-que-aumenta-impostos-sobre-bancos-big-techs-e-inves",
-   "titulo": "Senado aprova pacote de Lula que aumenta impostos sobre bancos, big techs e investimentos",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-10",
-   "hora": "16:46",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzJoLTdCZHB1d1VCLTVjTmFWaDFHMm9OOUhaVVJyTFdOdXdPTm93YmI5YVd6ZzNQN2dlTVFpNTRBeHVCRFo4NkluemprdUlrOU4wVW0xaTRkM3ZIV192aTNPNmFNZExEal93bnNaVjlCWTZGZHYzSXdpRzdwMDlxMWt5ejdaUWYxYjlrVE1B?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-taxacao-de-big-techs-e-aumento-de-imposto-sobre-bancos",
-   "titulo": "Senado aprova taxação de big techs e aumento de imposto sobre bancos",
-   "fonte": "Metrópoles",
-   "data": "2026-12-10",
-   "hora": "16:36",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY08wbGpwN1BWRmJUcEhFTHA3dVlGLWFJZWdIWUZ6VkQ5al9pTGxGaFNjbjRnbTBRSTJVZ0E0MU9sNENaRnZHaUE1UjVwTTBzMFdJdGlUd3JQd1dEQVJGWlVtYlpPTTNHb3pkZlRYaWNsVXBOTVo0SXV5enpad0xlb2Q4dS1WSUZoZHNUZQ?oc=5",
-   "visto_em": "2026-12-10"
-  },
-  {
-   "id": "n-senado-aprova-taxa-de-5-sobre-big-techs-projeto-volta-a-camara",
-   "titulo": "Senado aprova taxa de 5% sobre big techs; projeto volta à Câmara",
-   "fonte": "SBT News",
-   "data": "2026-12-10",
-   "hora": "16:06",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQl93dmxSbmhtcjNDYndJajdNeXVlRzdRYU5VMVhNOTJsUjd4bTFSS0lzejUzME1Na3BEY3FVYkU1Q1hNeFg2am1RR2ZUN21ZN2tMZ3NQc0FSUjl5VU80YWlwX0VaTDBJRzkyUWZwSkdoaERnaDZqREFwbWVGLUVNNTJQeFNNRThVejMzS2V0NUs0Yy1DQ2x5Q19adXJ3Vm1jU1NNcmdrdWFXakJtdGdR?oc=5",
    "visto_em": "2026-12-10"
   }
  ]
