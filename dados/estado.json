@@ -1,56 +1,61 @@
 {
  "combustiveis": {
   "nome": "ANP — combustíveis e gás",
-  "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "ok": false,
+  "tentado_em": "2026-12-13 15:17 UTC",
+  "erro": "ANP inacessível: nenhuma planilha encontrada",
   "dado_mais_recente": "2026-12-12"
  },
  "salario": {
   "nome": "DIEESE — salário mínimo",
   "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "coletado_em": "2026-12-13 15:17 UTC",
   "dado_mais_recente": "2026-11"
  },
  "cesta": {
   "nome": "DIEESE — cesta básica",
   "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "coletado_em": "2026-12-13 15:17 UTC",
   "dado_mais_recente": "2026-11"
  },
  "ipca": {
   "nome": "IBGE — IPCA",
-  "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "ok": false,
+  "tentado_em": "2026-12-13 15:17 UTC",
+  "erro": "falha ao baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63/p/last/c315/all: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63/p/last/c315/all",
   "dado_mais_recente": "2026-11"
  },
  "churrasco": {
   "nome": "Cálculo — itens avulsos e Churrasco pra 6",
   "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "coletado_em": "2026-12-13 15:17 UTC",
   "dado_mais_recente": "2026-11"
  },
  "aluguel": {
   "nome": "IBGE, Banco Central e FipeZap — aluguel",
-  "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "ok": false,
+  "tentado_em": "2026-12-13 15:17 UTC",
+  "erro": "falha ao baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202301-209912/c315/7448,7169: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202301-209912/c315/7448,7169",
   "dado_mais_recente": "2026-11"
  },
  "trabalho": {
   "nome": "IBGE — PNAD Contínua (desemprego real e renda)",
-  "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "ok": false,
+  "tentado_em": "2026-12-13 15:17 UTC",
+  "erro": "renda: falha ao baixar https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/202301-209912: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/202301-209912",
   "dado_mais_recente": "2026-10 / 2026-T3"
  },
  "ipca_luz_agua": {
   "nome": "IBGE — IPCA da energia e da água",
-  "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "ok": false,
+  "tentado_em": "2026-12-13 15:19 UTC",
+  "erro": "falha ao baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202001-209912/c315/7484,7451: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202001-209912/c315/7484,7451",
   "dado_mais_recente": null
  },
  "energia": {
   "nome": "ANEEL — conta de luz",
   "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
+  "coletado_em": "2026-12-13 15:19 UTC",
   "dado_mais_recente": "27 estados; bandeira Verde (2026-11); cópia ANEEL de 2026-12-13"
  },
  "agua": {
@@ -62,7 +67,7 @@
  "mercado": {
   "nome": "Yahoo Finance — dólar, Ibovespa e estatais",
   "ok": true,
-  "coletado_em": "2026-12-13 00:10 UTC",
-  "dado_mais_recente": "2026-12-12T21:10"
+  "coletado_em": "2026-12-13 15:17 UTC",
+  "dado_mais_recente": "2026-12-13T12:19"
  }
 }

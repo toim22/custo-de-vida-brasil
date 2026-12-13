@@ -1,7 +1,10 @@
 {
- "atualizado": "2026-12-13T00:10Z",
+ "atualizado": "2026-12-13T15:22Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
- "falhas": [],
+ "falhas": [
+  "Câmara",
+  "Senado"
+ ],
  "projetos": [
   {
    "id": "senado-176914",
@@ -12,7 +15,7 @@
    "autor": "Câmara dos Deputados",
    "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
    "visto_em": "2026-12-10",
-   "ja_nos_cartoes": false
+   "ja_nos_cartoes": true
   },
   {
    "id": "camara-2664325",
@@ -56,7 +59,7 @@
    "autor": "Paulo Pimenta (PT-RS)",
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639",
    "visto_em": "2026-12-08",
-   "ja_nos_cartoes": false
+   "ja_nos_cartoes": true
   },
   {
    "id": "senado-176736",
@@ -199,7 +202,7 @@
    "autor": "Merlong Solano (PT-PI)",
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652867",
    "visto_em": "2026-11-18",
-   "ja_nos_cartoes": false
+   "ja_nos_cartoes": true
   },
   {
    "id": "senado-176169",
@@ -225,6 +228,15 @@
   }
  ],
  "noticias": [
+  {
+   "id": "n-uber-ameaca-aumentar-preco-das-corridas-apos-taxacao-das-big-techs-entenda-o-que",
+   "titulo": "Uber ameaça aumentar preço das corridas após taxação das big techs; entenda o que está em jogo",
+   "fonte": "Revista Fórum",
+   "data": "2026-12-13",
+   "hora": "09:38",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQekVDZE9lUm9rc2VnTWhhcUlLNjVHZ1RjZzY2dWprQ0htazY1WFZwRFV6VWFtbkJFSmhfempOQ2ZPRG15d09EMGhVOG9KOVpWZXZGUVYtMm9oX0JuN2Y3M0pXQ01YZUVNS0lvUFV4b2kyRTY5SHRNekxR?oc=5",
+   "visto_em": "2026-12-13"
+  },
   {
    "id": "n-empresas-correm-contra-o-tempo-para-tentar-baixar-aliquota-de-novo-imposto-da-re",
    "titulo": "Empresas correm contra o tempo para tentar baixar alíquota de novo imposto da reforma tributária",
@@ -278,6 +290,15 @@
    "hora": "11:45",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZF9FSEhvLUdOUFZlZVVTSGl1dkcyNWU0QjBLMGVDVlc4N3RRSERrcUZQQ195WVI3czdmaVdLNHFWV0lORjNtVm40MzdDUWZhM1hOVVV2SzNva2k4MHpyR2JZb0ZnYVphSDkyVjRVcXFBcFpVTzA1R0FyRWw5Q0FadDNWbTdreE1VWVJteHFkSVhlWjdvMEtqQ0VkRUE4Uy04TUh1dg?oc=5",
    "visto_em": "2026-12-11"
+  },
+  {
+   "id": "n-entenda-como-vai-funcionar-o-novo-imposto-sobre-big-techs",
+   "titulo": "Entenda como vai funcionar o novo imposto sobre big techs",
+   "fonte": "UOL",
+   "data": "2026-12-11",
+   "hora": "11:12",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGR5NndBTGNrUUlnV3BwZUlkdk9LendMdGk1RGlBMW03MHRqOEdpWER2N1kwNnA3N1FsdGt3TGdDY2x3bkM2SG91Z1pvd2QxTG0yLWZoalVaSm1hY3BHTHg3RXRuM1NQVzhyQXBUTDFtWmtydnEwWXphYk9DQnlFQnYtRWMtN2F1aGlsZHZIeXpteDc2dF9Rb2FFWUVDTFRFZkNsbV9aNG9YVVRGYW1mTUpBRkxnaDJzUks4blE5eHV6TzNTaVBpaHA1RQ?oc=5",
+   "visto_em": "2026-12-13"
   },
   {
    "id": "n-novo-imposto-sobre-big-techs-pode-encarecer-delivery-e-servicos-digitais-alertam",
@@ -340,24 +361,6 @@
    "data": "2026-12-11",
    "hora": "01:15",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdF9zeEVWblZRQVo0WUpwYkdqVzlBMVg0X2w3dTNFUng1X3JZZXFwcXNBenRJYU5Dd2kzUzBTR2F5bjhKVnRDQXBnQXdmbmEwektaOXI5cTV4MUNkOGpIc2Rhc1Y1Z2ViZGxZTy1VbUV6bzFvT2xSNEdSWHFkQWkwWGJFVTFrWGVIZmRXVWVyWkZsWnJRODN1MnJTYU5sYnVlcU9hcG9oUldubUMw?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-ag",
-   "titulo": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-11",
-   "hora": "00:49",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS1JFNTNJSXB0LUNES09PdzVMUGt1QnFfZk5vcHBfOTJGTnZYd2dVeGI5QXhIRTJsTlZxOHAyNHJTaXdqUTB3S3RKXzlrWFhBMFc2dWQyUTdfUVhIREVKeVE3WEVkejdKc3MxRlE1THhSeWg1b2ZLQzh4Uk1jUjM3QmRza2oxNEhZWWhiXzdqWUV4ODJpOGJhZko1d0tnMGNDeWZPNW9CcFNUTkx3bEIxeUd1V0d5Vk9FeVE2WDFnZGpCZw?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-camara-aprova-projeto-do-pacote-fiscal-que-taxa-big-techs-e-aumenta-imposto-a-ba",
-   "titulo": "Câmara aprova projeto do pacote fiscal que taxa big techs e aumenta imposto a bancos",
-   "fonte": "VEJA",
-   "data": "2026-12-11",
-   "hora": "00:12",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGpKVGtsSVFvbnZNcGY3MlEzaVRJWWRoeEdXcUhoajRJRFBwQ2ZCSlByaldYZ1VXMnhUNkRxYy1NdC1tWmxKQ2N4MTVfSGhEYWthRHliOUcwMXlFNkl2M0lrZmFDR19Sa3hHOGo0T0dUQTVCd0pYS2JxdUdDb2xhSDFxaVdxUUNYWTlvQUVMTG1ERm9tb1dBazJLYmtCX0xRWlA0ZmFWUkk4VWFPVWlDaDBqaTBNU2s4aUJKcg?oc=5",
    "visto_em": "2026-12-11"
   }
  ]

@@ -62,6 +62,12 @@
    "nome": "Pasta de dente",
    "unidade": "90 g",
    "ipca": "Produto para higiene bucal"
+  },
+  "agua": {
+   "nome": "Água mineral",
+   "unidade": "garrafão 20 L",
+   "ipca": null,
+   "fora_da_cesta_desde": "2027-01"
   }
  },
  "series": {
