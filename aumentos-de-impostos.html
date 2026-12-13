@@ -26,16 +26,18 @@
   .imp-data small { font-size: .7rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
   .st.comeca { background: var(--tag); color: var(--tag-ink); }
   .imp-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
-  .imp-card { font: inherit; color: var(--ink); text-align: left; cursor: pointer; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 12px; align-content: start; min-width: 0;
-    padding: 14px; border-radius: var(--raio, 14px); background: var(--surface); border: 1px solid var(--line); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
+  .imp-card { font: inherit; color: var(--ink); text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 12px; min-width: 0; height: 100%;
+    padding: 16px; border-radius: var(--raio, 14px); background: var(--surface); border: 1px solid var(--line); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
   .imp-card:hover { border-color: var(--line-2, var(--muted)); transform: translateY(-2px); }
   .imp-card:active { transform: scale(.98); }
-  .imp-card img { grid-row: span 3; width: 44px; height: 44px; }
+  .imp-card .cima { display: flex; gap: 12px; align-items: flex-start; }
+  .imp-card .cima img { flex: none; width: 44px; height: 44px; }
+  .imp-card .txt { display: grid; gap: 4px; min-width: 0; }
   .imp-card .ap { font-size: .74rem; font-weight: 700; color: var(--tag); }
   .imp-card h3 { font-size: 1rem; line-height: 1.25; }
   .imp-card h3 .seta { color: var(--up); font-size: .8em; margin-right: 4px; }
   .imp-card .res { font-size: .86rem; color: var(--muted); line-height: 1.4; }
-  .imp-card .pe { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; margin-top: 6px; font-size: .74rem; color: var(--muted); }
+  .imp-card .pe { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; min-height: 34px; font-size: .74rem; color: var(--muted); }
   .st { display: inline-block; font-size: .72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
   .st.vigor { background: rgba(248,113,113,.16); color: var(--up); }
   .st.tramite { background: rgba(251,191,36,.12); color: var(--warn); }
@@ -130,10 +132,10 @@ document.addEventListener("DOMContentLoaded", function () {
     d.itens.forEach(function (i) { i.id = idDe(i); porId[i.id] = i; });
 
     function cartao(i) {
-      return '<button type="button" class="imp-card ' + esc(i.categoria) + '" data-id="' + esc(i.id) + '" aria-haspopup="dialog">' + desenho(i) +
+      return '<button type="button" class="imp-card ' + esc(i.categoria) + '" data-id="' + esc(i.id) + '" aria-haspopup="dialog"><span class="cima">' + desenho(i) + '<span class="txt">' +
         (i.apelido ? '<span class="ap">“' + esc(i.apelido) + '”</span>' : "") +
         '<h3><span class="seta" aria-hidden="true">▲</span>' + esc(i.titulo) + "</h3>" +
-        '<span class="res">' + esc(i.resumo) + "</span>" +
+        '<span class="res">' + esc(i.resumo) + "</span></span></span>" +
         '<span class="pe">' + (i.categoria === "comeca" ? "" : selo(i)) + "<span>" + esc(i.esfera) + "</span></span></button>";
     }
 
