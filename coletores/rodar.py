@@ -28,12 +28,23 @@ TAREFAS = [
 ]
 
 
-def main():
+def main(so_falhas=False):
     estado = ler_json("estado", {}) or {}
+    alvos = None
+    if so_falhas:
+        alvos = {chave for chave, _, _ in TAREFAS if not estado.get(chave, {}).get("ok")}
+        if "ipca" in alvos:
+            alvos.add("churrasco")
+        if not alvos:
+            print("Nenhuma falha registrada em dados/estado.json; rodando todas as fontes.")
+            alvos = None
     falhas = 0
     agora = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     for chave, nome, funcao in TAREFAS:
         print(f"\n== {nome}")
+        if alvos is not None and chave not in alvos:
+            print("   pulado (já coletado com sucesso)")
+            continue
         try:
             ultimo = funcao()
             estado[chave] = {"nome": nome, "ok": True, "coletado_em": agora, "dado_mais_recente": ultimo}
@@ -50,4 +61,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(so_falhas="--so-falhas" in sys.argv[1:]))

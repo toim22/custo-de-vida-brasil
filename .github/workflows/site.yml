@@ -30,6 +30,8 @@ jobs:
     timeout-minutes: 75
     outputs:
       falhou: ${{ steps.coleta.outcome == 'failure' || steps.luzagua.outcome == 'failure' }}
+      coleta_falhou: ${{ steps.coleta.outcome == 'failure' }}
+      luzagua_falhou: ${{ steps.luzagua.outcome == 'failure' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -76,9 +78,64 @@ jobs:
           git pull --rebase -X theirs origin main
           git push
 
-  montar:
+  retentar_coleta:
+    # Alguns runners do GitHub caem em IPs bloqueados pelo Cloudflare/IBGE ou sem rota para gov.br/Câmara/Senado.
+    # Se alguma fonte falhou em 'coletar', roda só o que falhou em uma VM nova (IP diferente).
     needs: coletar
-    if: always() && needs.coletar.result != 'cancelled'
+    if: needs.coletar.outputs.falhou == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      falhou: ${{ steps.coleta.outcome == 'failure' || steps.luzagua.outcome == 'failure' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: coletores/requirements.txt
+      - run: pip install -r coletores/requirements.txt
+      - name: Retentar fontes que falharam
+        id: coleta
+        if: needs.coletar.outputs.coleta_falhou == 'true'
+        working-directory: coletores
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -u rodar.py --so-falhas
+      - name: Retentar luz e água
+        id: luzagua
+        if: needs.coletar.outputs.luzagua_falhou == 'true'
+        working-directory: coletores
+        continue-on-error: true
+        timeout-minutes: 15
+        run: python -u luz_agua.py
+      - name: Retentar radar de impostos (se houve falha)
+        working-directory: coletores
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          if python -c "import json, pathlib, sys; d = json.loads(pathlib.Path('../dados/impostos-radar.json').read_text(encoding='utf-8')); sys.exit(0 if d.get('falhas') else 1)" 2>/dev/null; then
+            python -u impostos_radar.py
+          else
+            echo "Radar de impostos sem falhas na primeira tentativa; pulando."
+          fi
+      - name: Salvar dados recuperados no repositório
+        run: |
+          git config user.name "robo-coleta"
+          git config user.email "robo-coleta@users.noreply.github.com"
+          git add dados config/aneel_base.json
+          if [ -n "$(git status --porcelain descobertas)" ]; then
+            git add descobertas
+          fi
+          git diff --cached --quiet || git commit -m "Coleta automática $(date -u +%Y-%m-%d)"
+          git pull --rebase -X theirs origin main
+          git push
+
+  montar:
+    needs: [coletar, retentar_coleta]
+    if: always() && needs.coletar.result != 'cancelled' && needs.retentar_coleta.result != 'cancelled'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -122,10 +179,15 @@ jobs:
         uses: actions/deploy-pages@v5
 
   avisar:
-    needs: [coletar, montar, publicar]
-    if: always() && needs.coletar.outputs.falhou == 'true'
+    needs: [coletar, retentar_coleta, montar, publicar]
+    if: >-
+      always() &&
+      needs.coletar.outputs.falhou == 'true' &&
+      needs.coletar.result != 'cancelled' &&
+      needs.retentar_coleta.result != 'cancelled' &&
+      !(needs.retentar_coleta.result == 'success' && needs.retentar_coleta.outputs.falhou == 'false')
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "Alguma fonte falhou na coleta. O site continua com o último dado bom. Veja o passo 'Coletar' do job 'coletar'."
+          echo "Alguma fonte falhou na coleta mesmo após nova tentativa em outro runner. O site continua com o último dado bom. Veja os jobs 'coletar' e 'retentar_coleta'."
           exit 1

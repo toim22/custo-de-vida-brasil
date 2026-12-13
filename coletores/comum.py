@@ -1,11 +1,13 @@
 """Funções usadas por todos os coletores."""
 import json
+import socket
 import time
 import unicodedata
 from pathlib import Path
 
 import requests
 from requests.adapters import HTTPAdapter
+import urllib3.util.connection as urllib3_cn
 
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados"
@@ -43,19 +45,39 @@ HEADERS_NAVEGADOR = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json;q=0.9,*/*;q=0.8",
     "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
 }
+HEADERS_API = {
+    "User-Agent": "custo-de-vida-brasil/1.0 (+https://github.com/toim22/custo-de-vida-brasil)",
+    "Accept": "application/json,text/html;q=0.9,*/*;q=0.8",
+    "Accept-Language": "pt-BR,pt;q=0.9",
+}
+
+
+def _preferir_ipv4_se_sem_ipv6():
+    """Em ambientes sem rota IPv6 (ex.: GitHub Actions), evita tentativas IPv6 que falham com ENETUNREACH."""
+    try:
+        s = socket.socket(socket.AF_INET6, socket.SOCK_DGRAM)
+        try:
+            s.connect(("2001:4860:4860::8888", 80))
+        finally:
+            s.close()
+    except OSError:
+        urllib3_cn.allowed_gai_family = lambda: socket.AF_INET
+
+
+_preferir_ipv4_se_sem_ipv6()
 
 SESSAO = requests.Session()
 SESSAO.headers.update(HEADERS_NAVEGADOR)
 
 
-def nova_sessao():
+def nova_sessao(headers=None):
     """Fecha conexões antigas e remonta adaptadores mantendo a mesma referência SESSAO."""
     SESSAO.close()
     SESSAO.cookies.clear()
     SESSAO.mount("https://", HTTPAdapter())
     SESSAO.mount("http://", HTTPAdapter())
     SESSAO.headers.clear()
-    SESSAO.headers.update(HEADERS_NAVEGADOR)
+    SESSAO.headers.update(headers or HEADERS_NAVEGADOR)
     return SESSAO
 
 
@@ -79,18 +101,29 @@ def uf_por_nome(nome):
 def baixar(url, tentativas=3, timeout=(15, 60), **kw):
     """GET com novas tentativas. Devolve o objeto Response ou levanta erro."""
     erro = None
+    usar_headers_api = False
     for i in range(tentativas):
         inicio = time.time()
         try:
-            r = SESSAO.get(url, timeout=timeout, **kw)
+            req_kw = dict(kw)
+            if usar_headers_api:
+                h = dict(HEADERS_API)
+                if req_kw.get("headers"):
+                    h.update(req_kw["headers"])
+                req_kw["headers"] = h
+            r = SESSAO.get(url, timeout=timeout, **req_kw)
             r.raise_for_status()
             print(f"    GET {r.status_code} {len(r.content):>9} bytes {time.time() - inicio:5.1f}s {url[:110]}", flush=True)
             return r
         except Exception as e:  # noqa: BLE001
             erro = e
-            print(f"    GET falhou ({type(e).__name__}) {time.time() - inicio:5.1f}s {url[:110]}", flush=True)
             status = getattr(getattr(e, "response", None), "status_code", None)
-            if isinstance(e, requests.exceptions.ConnectionError) or status == 403:
+            detalhe = f"{type(e).__name__} {status}" if status else type(e).__name__
+            print(f"    GET falhou ({detalhe}) {time.time() - inicio:5.1f}s {url[:110]}", flush=True)
+            if status == 403:
+                nova_sessao()
+                usar_headers_api = not usar_headers_api
+            elif isinstance(e, requests.exceptions.ConnectionError):
                 nova_sessao()
             if i < tentativas - 1:
                 time.sleep(3 * (i + 1))
