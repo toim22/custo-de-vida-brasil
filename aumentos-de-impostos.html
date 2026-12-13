@@ -23,6 +23,10 @@
   .imp-cat h2 .qt { font-family: var(--f-mono); font-size: .9rem; font-weight: 600; color: var(--muted); }
   .imp-data { justify-self: start; display: inline-flex; align-items: baseline; gap: 8px; margin-top: 8px; padding: 7px 16px 7px 22px; background: var(--tag); color: var(--tag-ink);
     clip-path: polygon(11px 0, 100% 0, 100% 100%, 11px 100%, 0 50%); font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; }
+  /* cada data fica dentro de uma moldura com os seus cartões: a faixa amarela desce da etiqueta até o último cartão */
+  .imp-grupo { display: grid; gap: 14px; padding: 0 0 4px 18px; margin-top: 18px; border-left: 3px solid var(--tag); border-radius: 0 0 0 3px; }
+  .imp-grupo + .imp-grupo { margin-top: 36px; }
+  .imp-grupo .imp-data { margin: 0 0 0 -21px; }
   .imp-data small { font-size: .7rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
   .st.comeca { background: var(--tag); color: var(--tag-ink); }
   .imp-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
@@ -151,7 +155,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var datas = [];
         lista.forEach(function (i) { if (datas.indexOf(i.comeca_em) < 0) datas.push(i.comeca_em); });
         corpo = datas.map(function (dt) {
-          return '<p class="imp-data"><small>A partir de</small>' + dataExtenso(dt) + '</p><div class="imp-grade">' + lista.filter(function (i) { return i.comeca_em === dt; }).map(cartao).join("") + "</div>";
+          return '<div class="imp-grupo"><p class="imp-data"><small>A partir de</small>' + dataExtenso(dt) + '</p><div class="imp-grade">' + lista.filter(function (i) { return i.comeca_em === dt; }).map(cartao).join("") + "</div></div>";
         }).join("");
       } else {
         lista.sort(function (a, b) { return a.data < b.data ? 1 : -1; });
