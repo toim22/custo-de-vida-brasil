@@ -32,6 +32,7 @@
     <h2>Item por item</h2>
     <p class="small read">Preço por unidade, quanto cada produto pesa na cesta do mês e quanto mudou em 12 meses. Toque num item para ver o gráfico.</p>
     <div class="itens" id="itens"></div>
+    <p class="small read" id="itens-nota" hidden></p>
     <div class="grafico" id="g-item-box" hidden><div class="cab"><b id="g-item-titulo"></b><span class="small">R$</span></div><div id="g-item"></div></div>
   </section>
 
@@ -81,6 +82,10 @@ document.addEventListener("DOMContentLoaded", function () {
           var g = C.ultimo(s.gasto), p = C.ultimo(s.preco);
           return g ? { k: k, gasto: g[1], preco: p ? p[1] : null, v12: C.variacao12(s.preco || s.gasto) } : null;
         }).filter(Boolean).sort(function (x, y) { return y.gasto - x.gasto; });
+        var faltam = Object.keys(cesta.itens).filter(function (k) { return !itens.some(function (i) { return i.k === k; }); });
+        var nota = document.getElementById("itens-nota");
+        nota.hidden = !faltam.length;
+        nota.textContent = faltam.length ? "A cesta oficial desta " + (cesta.capitais[local] ? "capital" : "área") + " tem " + itens.length + " itens: " + faltam.map(function (k) { return cesta.itens[k].nome.toLowerCase(); }).join(", ") + " não entra" + (faltam.length > 1 ? "m" : "") + ". É a regra do DIEESE (Decreto-Lei 399/1938): no Norte e no Nordeste a cesta não tem batata, e as quantidades mudam de uma região para outra." : "";
         var maior = itens.length ? itens[0].gasto : 1;
         var box = document.getElementById("itens");
         box.innerHTML = itens.map(function (i) {

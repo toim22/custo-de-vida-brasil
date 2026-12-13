@@ -17,11 +17,14 @@
   .imp-resumo a b { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
   .imp-resumo a:hover { border-color: var(--line-2, var(--muted)); }
   #cats { display: grid; gap: 48px; }
-  .imp-cat { display: grid; gap: 14px; scroll-margin-top: 90px; }
+  .imp-cat { display: grid; gap: 14px; scroll-margin-top: 140px; }
   .imp-cat > header { display: grid; gap: 4px; }
   .imp-cat h2 { display: flex; align-items: baseline; gap: 10px; }
   .imp-cat h2 .qt { font-family: var(--f-mono); font-size: .9rem; font-weight: 600; color: var(--muted); }
-  .imp-data { font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+  .imp-data { justify-self: start; display: inline-flex; align-items: baseline; gap: 8px; margin-top: 8px; padding: 7px 16px 7px 22px; background: var(--tag); color: var(--tag-ink);
+    clip-path: polygon(11px 0, 100% 0, 100% 100%, 11px 100%, 0 50%); font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; }
+  .imp-data small { font-size: .7rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .st.comeca { background: var(--tag); color: var(--tag-ink); }
   .imp-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
   .imp-card { font: inherit; color: var(--ink); text-align: left; cursor: pointer; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 12px; align-content: start; min-width: 0;
     padding: 14px; border-radius: var(--raio, 14px); background: var(--surface); border: 1px solid var(--line); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
@@ -35,7 +38,6 @@
   .imp-card .pe { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; margin-top: 6px; font-size: .74rem; color: var(--muted); }
   .st { display: inline-block; font-size: .72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
   .st.vigor { background: rgba(248,113,113,.16); color: var(--up); }
-  .st.comeca { background: rgba(255,210,63,.14); color: var(--tag); }
   .st.tramite { background: rgba(251,191,36,.12); color: var(--warn); }
   .st.proposto { background: rgba(255,255,255,.07); color: var(--ink); }
   .imp-card.proposto h3 .seta { opacity: .55; }
@@ -46,10 +48,11 @@
   dialog.imp-janela[open] { animation: janela .28s cubic-bezier(.2,.8,.2,1); }
   @keyframes janela { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: none; } }
   .imp-janela .corpo { max-height: min(86vh, 900px); overflow-y: auto; overscroll-behavior: contain; padding: 22px 22px 24px; display: grid; gap: 14px; }
-  .imp-janela .cab { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 4px 14px; align-items: start; }
-  .imp-janela .cab img { width: 56px; height: 56px; grid-row: span 3; }
+  .imp-janela .cab { display: flex; gap: 14px; align-items: flex-start; }
+  .imp-janela .cab img { width: 56px; height: 56px; flex: none; }
+  .imp-janela .cab .txt { flex: 1 1 auto; min-width: 0; display: grid; gap: 4px; }
   .imp-janela .cab h2 { font-size: 1.35rem; }
-  .imp-janela .fechar { grid-column: 3; grid-row: 1; font: inherit; font-size: 1.1rem; line-height: 1; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.08); color: var(--ink); cursor: pointer; }
+  .imp-janela .fechar { flex: none; margin-left: auto; font: inherit; font-size: 1.1rem; line-height: 1; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.08); color: var(--ink); cursor: pointer; }
   .imp-janela .fechar:hover { background: rgba(255,255,255,.14); }
   .imp-janela .imp { font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
   .imp-janela .linha-st { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .8rem; color: var(--muted); }
@@ -134,7 +137,7 @@ document.addEventListener("DOMContentLoaded", function () {
         '<span class="pe">' + (i.categoria === "comeca" ? "" : selo(i)) + "<span>" + esc(i.esfera) + "</span></span></button>";
     }
 
-    var cats = d.categorias || [{ id: "vigor", nome: "Em vigor" }, { id: "comeca", nome: "Começa em" }, { id: "tramite", nome: "Em trâmite" }, { id: "proposto", nome: "Projetos apresentados no Congresso" }];
+    var cats = d.categorias || [{ id: "vigor", nome: "Em vigor" }, { id: "comeca", nome: "Começando em breve" }, { id: "tramite", nome: "Em trâmite" }, { id: "proposto", nome: "Projetos apresentados no Congresso" }];
     var html = "", resumo = "";
     cats.forEach(function (c) {
       var lista = d.itens.filter(function (i) { return i.categoria === c.id; });
@@ -146,7 +149,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var datas = [];
         lista.forEach(function (i) { if (datas.indexOf(i.comeca_em) < 0) datas.push(i.comeca_em); });
         corpo = datas.map(function (dt) {
-          return '<p class="imp-data">' + dataExtenso(dt) + '</p><div class="imp-grade">' + lista.filter(function (i) { return i.comeca_em === dt; }).map(cartao).join("") + "</div>";
+          return '<p class="imp-data"><small>A partir de</small>' + dataExtenso(dt) + '</p><div class="imp-grade">' + lista.filter(function (i) { return i.comeca_em === dt; }).map(cartao).join("") + "</div>";
         }).join("");
       } else {
         lista.sort(function (a, b) { return a.data < b.data ? 1 : -1; });
@@ -164,10 +167,10 @@ document.addEventListener("DOMContentLoaded", function () {
     function abrir(id, semHistorico) {
       var i = porId[id]; if (!i) return;
       corpo.innerHTML =
-        '<div class="cab">' + desenho(i).replace('width="44" height="44"', 'width="56" height="56"') +
+        '<div class="cab">' + desenho(i).replace('width="44" height="44"', 'width="56" height="56"') + '<div class="txt">' +
         (i.apelido ? '<span class="ap" style="color:var(--tag);font-weight:700;font-size:.8rem">“' + esc(i.apelido) + '”</span>' : "") +
         '<h2 id="j-titulo">' + esc(i.titulo) + "</h2>" +
-        '<span class="imp">' + esc(i.imposto) + "</span>" +
+        '<span class="imp">' + esc(i.imposto) + "</span></div>" +
         '<button type="button" class="fechar" aria-label="Fechar">✕</button></div>' +
         '<div class="linha-st">' + selo(i) + "<span>" + esc(i.esfera) + "</span><span>Registrado em " + dataBR(i.data) + "</span></div>" +
         '<div class="bloco-j"><h4>O que muda</h4>' + esc(i.valores) + "</div>" +
