@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T16:20Z",
+ "atualizado": "2026-12-13T23:54Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -352,13 +352,13 @@
    "visto_em": "2026-12-11"
   },
   {
-   "id": "n-camara-aprova-pl-do-ajuste-fiscal-e-mantem-tributacao-de-fiagro",
-   "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
-   "fonte": "Poder360",
+   "id": "n-nova-taxacao-impacta-plataformas-digitais-e-big-techs-precos-podem-aumentar-9-",
+   "titulo": "Nova taxação impacta plataformas digitais e big techs; preços podem aumentar 9%",
+   "fonte": "Estadão",
    "data": "2026-12-11",
-   "hora": "01:15",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdF9zeEVWblZRQVo0WUpwYkdqVzlBMVg0X2w3dTNFUng1X3JZZXFwcXNBenRJYU5Dd2kzUzBTR2F5bjhKVnRDQXBnQXdmbmEwektaOXI5cTV4MUNkOGpIc2Rhc1Y1Z2ViZGxZTy1VbUV6bzFvT2xSNEdSWHFkQWkwWGJFVTFrWGVIZmRXVWVyWkZsWnJRODN1MnJTYU5sYnVlcU9hcG9oUldubUMw?oc=5",
-   "visto_em": "2026-12-11"
+   "hora": "05:30",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHZva090UmtiSFZucU5NRWJ3Y3NIbWJ5NURqbkQwX25qcFFYLXFhY0hHR3V6MEEwN0cya3pMVXpQTkpCZ1BYaldiRFJJcUpKdkx2anR3MnpqYVU5Y0l2WHU5cGczLVljalNMeXRRVEtzc2dnSmIwR2VtMWFqV0lOdFRKdC1UaUhBemJpUExpOXRBWW9TV213ZzZORktrbjIwVWsycVVTc2NNOHZFcmdmUDUyZ3dUWUlYdFRJdzlPWUHSAcYBQVVfeXFMTzUybm9IejFGVGdrSV9qdjRlSERsNS1IRTI2Wm90aEdHaWwyUndBMzJoajFkd3BHcmxZaU5hLUROc0Q2SS1fQmdkQ196dWFtQmZXYjNQMWdfRWtQNWNkeUdoeXJnZ3puQl80THJsWmlGblA1Q1ZVcHNtZERBQ0pha1ZIRlJiSHhrS2dtTDdJbkpfdDZBaXVVTVRFalRkV3plN19iRVE4OEFaV0tzcWxlRHhVeEc1Vmc3bHkxNEZHT1F2UXBMMmJ3?oc=5",
+   "visto_em": "2026-12-13"
   }
  ]
 }
