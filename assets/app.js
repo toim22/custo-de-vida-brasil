@@ -341,22 +341,22 @@
     var s = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + (opts.titulo || "Gráfico") + '">';
     ticks.forEach(function (t) {
       s += '<line x1="' + mE + '" x2="' + (W - mD) + '" y1="' + py(t) + '" y2="' + py(t) + '" stroke="#262C29"/>';
-      s += '<text x="' + (mE - 8) + '" y="' + (py(t) + 4) + '" fill="#929C97" font-size="11" font-family="IBM Plex Mono, monospace" text-anchor="end">' + fmtY(t) + "</text>";
+      s += '<text x="' + (mE - 8) + '" y="' + (py(t) + 4) + '" fill="#98989F" font-size="11" font-family="-apple-system, Inter, system-ui, sans-serif" text-anchor="end">' + fmtY(t) + "</text>";
     });
     // rótulos do eixo X: até 6, espaçados
     nX = Math.min(nX, chaves.length); var passoX = Math.max(1, Math.floor((chaves.length - 1) / Math.max(1, nX - 1)));
     for (var i = 0; i < chaves.length; i += passoX) {
       var anc = i === 0 ? "start" : "middle";
       if (chaves.length - 1 - i < passoX * 0.8 && i !== 0) continue;
-      s += '<text x="' + px(i) + '" y="' + (H - 8) + '" fill="#929C97" font-size="11" font-family="Public Sans, sans-serif" text-anchor="' + anc + '">' + rotX(chaves[i]) + "</text>";
+      s += '<text x="' + px(i) + '" y="' + (H - 8) + '" fill="#98989F" font-size="11" font-family="-apple-system, Inter, system-ui, sans-serif" text-anchor="' + anc + '">' + rotX(chaves[i]) + "</text>";
     }
-    if (chaves.length > 1) s += '<text x="' + px(chaves.length - 1) + '" y="' + (H - 8) + '" fill="#929C97" font-size="11" font-family="Public Sans, sans-serif" text-anchor="end">' + rotX(chaves[chaves.length - 1]) + "</text>";
+    if (chaves.length > 1) s += '<text x="' + px(chaves.length - 1) + '" y="' + (H - 8) + '" fill="#98989F" font-size="11" font-family="-apple-system, Inter, system-ui, sans-serif" text-anchor="end">' + rotX(chaves[chaves.length - 1]) + "</text>";
     (opts.marcos || []).forEach(function (m) {
       var k = chaves.filter(function (c) { return c >= m[0]; })[0];
       if (!k || k === chaves[0]) return;
       var x = px(idx[k]);
       s += '<line x1="' + x + '" x2="' + x + '" y1="' + mT + '" y2="' + (H - mB) + '" stroke="#929C97" stroke-dasharray="3 3"/>';
-      s += '<text x="' + (x + 4) + '" y="' + (mT + 10) + '" fill="#929C97" font-size="10" font-family="Public Sans, sans-serif">' + m[1] + "</text>";
+      s += '<text x="' + (x + 4) + '" y="' + (mT + 10) + '" fill="#98989F" font-size="10" font-family="-apple-system, Inter, system-ui, sans-serif">' + m[1] + "</text>";
     });
     series.forEach(function (se, n) {
       var cor = se.cor || CORES[n % CORES.length];
