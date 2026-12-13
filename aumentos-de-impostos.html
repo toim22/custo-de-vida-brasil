@@ -59,6 +59,7 @@
   .imp-janela .fontes { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .82rem; }
   .imp-janela .fontes a { color: var(--accent); }
   .imp-janela .inst { font-size: .82rem; color: var(--muted); }
+  .imp-janela .corpo:focus { outline: none; }
   html.janela-aberta, html.janela-aberta body { overflow: hidden; }
 
   /* Achados automáticos (não conferidos) */
@@ -103,7 +104,7 @@
   <div class="anuncio" role="complementary" aria-label="Publicidade"><div><b>Publicidade</b>Espaço para parceiros</div></div>
 </main>
 
-<dialog class="imp-janela" id="janela" aria-labelledby="j-titulo"><div class="corpo" id="j-corpo"></div></dialog>
+<dialog class="imp-janela" id="janela" aria-labelledby="j-titulo"><div class="corpo" id="j-corpo" tabindex="-1" autofocus></div></dialog>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
