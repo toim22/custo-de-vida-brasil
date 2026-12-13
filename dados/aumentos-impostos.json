@@ -1,284 +1,528 @@
 {
-  "atualizado": "2026-11-18",
-  "desde": "2026-10-25",
-  "nota": "Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
-  "itens": [
-    {
-      "data": "2026-11-12",
-      "esfera": "Federal",
-      "titulo": "Lucro presumido: aumento dobra",
-      "imposto": "IRPJ e CSLL",
-      "status": "Aprovado no Senado",
-      "status_tipo": "tramitando",
-      "valores": "Acréscimo sobre a base de cálculo sobe de 10% para 20% (faturamento acima de R$ 5 mi/ano). Serviços: base de 35,2% para 38,4%.",
-      "efeito": "Atinge empresas médias (R$ 5 mi a R$ 78 mi por ano). Custo maior tende a chegar ao preço de serviços como clínicas, escolas e escritórios. O projeto também amplia o corte de benefícios fiscais, mas mantém o da cesta básica.",
-      "fontes": [
-        [
-          "Agência Senado",
-          "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/senado-aprova-texto-base-de-projeto-de-ajuste-fiscal-com-previsao-de-economia-de-ate-r-60-bilhoes"
-        ],
-        [
-          "O Tempo/Folhapress",
-          "https://www.otempo.com.br/economia/2026/11/16/novo-pacote-fiscal-do-governo-preve-dobrar-aumento-do-lucro-presumido-e-pressiona-medias-empresas"
-        ]
-      ],
-      "instrumento": "PLP 299/2026 (vai para a Câmara)"
-    },
-    {
-      "data": "2026-11-10",
-      "esfera": "Federal",
-      "titulo": "Pneus importados mais caros",
-      "imposto": "Imposto de Importação",
-      "status": "Em vigor",
-      "status_tipo": "vigor",
-      "valores": "Pneus de carro de passeio: de 25% para 30% por 12 meses (até 9/11/2027). A alíquota normal era 16%.",
-      "efeito": "Pode encarecer a troca de pneus e reduzir opções baratas nas lojas. O repasse não é automático.",
-      "fontes": [
-        [
-          "O Povo",
-          "https://www.opovo.com.br/noticias/economia/2026/11/09/governo-eleva-aliquota-de-importacao-de-pneus-de-25-para-30-por-12-meses.html"
-        ],
-        [
-          "Vrum",
-          "https://www.vrum.com.br/noticias/2026/11/7538102-governo-aumenta-imposto-de-pneus-importados-de-16-para-30-no-brasil.html"
-        ]
-      ],
-      "instrumento": "Decisão do Gecex (Camex)"
-    },
-    {
-      "data": "2026-11-04",
-      "esfera": "Federal",
-      "titulo": "Cigarro e bebidas",
-      "imposto": "Imposto Seletivo (novo)",
-      "status": "MP publicada · cobrança a partir de 2/2/2027",
-      "status_tipo": "vigor",
-      "valores": "Cigarro: 66,7% + R$ 3,50 por maço de 20. Refrigerante e bebidas açucaradas: 2,6%. Cerveja: 4,2%. Vinho: 8% a 16%. Cachaça e rum: 20%. Uísque e outros destilados: 24%.",
-      "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas.",
-      "fontes": [
-        [
-          "Ministério da Fazenda",
-          "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria"
-        ],
-        [
-          "Estado de Minas",
-          "https://www.em.com.br/politica/2026/11/7533558-governo-federal-divulga-aumento-de-impostos-de-bebidas-veiculos-e-cigarro.html"
-        ]
-      ],
-      "instrumento": "MP 1.399/2026",
-      "apelido": "Imposto do pecado"
-    },
-    {
-      "data": "2026-11-04",
-      "esfera": "Federal",
-      "titulo": "Carros, barcos e aviões",
-      "imposto": "Imposto Seletivo (novo)",
-      "status": "MP publicada · cobrança a partir de 2/2/2027",
-      "status_tipo": "vigor",
-      "valores": "Base de 6,3% para carro de passeio, variando de 2% (híbrido plug-in a gasolina) a 12% (diesel). Gasolina: 6,5%. Zero para PcD/TEA, táxi e carros com selo de versão sustentável.",
-      "efeito": "Entra no preço do carro zero no lugar do IPI. Também pega barcos e aviões.",
-      "fontes": [
-        [
-          "Ministério da Fazenda",
-          "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria"
-        ],
-        [
-          "Estado de Minas",
-          "https://www.em.com.br/politica/2026/11/7533558-governo-federal-divulga-aumento-de-impostos-de-bebidas-veiculos-e-cigarro.html"
-        ]
-      ],
-      "instrumento": "MP 1.399/2026",
-      "apelido": "Imposto do pecado"
-    },
-    {
-      "data": "2026-11-04",
-      "esfera": "Federal",
-      "titulo": "Loteria",
-      "imposto": "Imposto Seletivo (novo)",
-      "status": "MP publicada · cobrança a partir de 2/2/2027",
-      "status_tipo": "vigor",
-      "valores": "0,5% sobre Mega-Sena, Lotofácil, Loteca e demais concursos de prognósticos.",
-      "efeito": "Tributo que não existia sobre a aposta na loteria.",
-      "fontes": [
-        [
-          "Ministério da Fazenda",
-          "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria"
-        ],
-        [
-          "Comsefaz",
-          "https://comsefaz.org.br/novo/mp-1-399-2026-institui-imposto-seletivo-para-2027-com-aliquotas-de-ate-667-e-reducao-da-referencia-da-cbs/"
-        ]
-      ],
-      "instrumento": "MP 1.399/2026",
-      "apelido": "Imposto do pecado"
-    },
-    {
-      "data": "2026-10-28",
-      "esfera": "Federal",
-      "titulo": "CBS acima do esperado",
-      "imposto": "CBS (novo, substitui PIS/Cofins)",
-      "status": "Em definição · Senado decide até 15/12",
-      "status_tipo": "debate",
-      "valores": "TCU calculou alíquota de referência de 11,3%. O mercado esperava cerca de 9,5%. Somada ao IBS, o imposto sobre consumo fica perto de 30%.",
-      "efeito": "A CBS vai entrar no preço de quase tudo que se compra. Quanto maior a alíquota, maior o imposto embutido no preço.",
-      "fontes": [
-        [
-          "Gazeta do Povo",
-          "https://www.gazetadopovo.com.br/economia/lula-aumento-carga-tributaria-impostos-2027/"
-        ],
-        [
-          "Exame",
-          "https://exame.com/brasil/apos-eleicoes-governo-acumula-tarefas-urgentes-para-evitar-rombo-fiscal-em-2027/"
-        ]
-      ],
-      "instrumento": "Cálculo do TCU (EC 132/2023)"
-    },
-    {
-      "data": "2026-11-10",
-      "esfera": "Federal",
-      "apelido": "Taxa das blusinhas",
-      "titulo": "Não volta, mas compra de fora paga CBS",
-      "imposto": "CBS sobre compras internacionais",
-      "status": "Começa em 2027",
-      "status_tipo": "anunciado",
-      "valores": "O Imposto de Importação de 20% em compras até US$ 50 foi zerado em 2026 e o governo diz que ele não volta. Mas, a partir de 2027, essas compras passam a pagar CBS (referência de 11,3%, ainda a ser fixada pelo Senado), além do ICMS de 17% a 20% que já existe.",
-      "efeito": "Compras em sites como Shein, Shopee e AliExpress devem ficar mais caras em 2027, mas menos do que com a antiga taxa de 20%.",
-      "fontes": [
-        [
-          "Agência Lupa",
-          "https://www.agencialupa.org/verificacao/2026/11/10/governo-federal-nao-anunciou-a-volta-da-taxa-das-blusinhas-em-2027-apos-reeleicao/"
-        ],
-        [
-          "Secom",
-          "https://www.gov.br/secom/pt-br/fatos/brasil-contra-fake/noticias/2026/10/e-falso-que-a-201ctaxa-das-blusinhas201d-voltara-em-2027"
-        ]
-      ],
-      "instrumento": "Reforma tributária (LC 214/2025)"
-    },
-    {
-      "data": "2026-11-17",
-      "esfera": "Federal",
-      "apelido": "Taxação das grandes fortunas",
-      "titulo": "Imposto sobre patrimônio acima de R$ 15 mi",
-      "imposto": "Imposto sobre Grandes Fortunas (novo)",
-      "status": "Proposto por deputados do PT",
-      "status_tipo": "proposto",
-      "valores": "De 0,7% a 3% ao ano sobre o patrimônio líquido acima de R$ 15 milhões, em quatro faixas. A faixa de 3% vale para a parte acima de R$ 200 milhões.",
-      "efeito": "Atinge só quem tem mais de R$ 15 milhões. Foi reapresentado como projeto de lei complementar, que é o tipo de lei que a Constituição exige para esse imposto. Ainda não tem relator nem data de votação.",
-      "fontes": [
-        [
-          "Câmara (PLP 307/2026)",
-          "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
-        ],
-        [
-          "Gazeta do Povo",
-          "https://www.gazetadopovo.com.br/republica/pt-apresenta-alternativa-ao-ajuste-fiscal-com-mais-impostos-e-mudanca-na-autonomia-do-bc/"
-        ],
-        [
-          "Gazeta do Povo",
-          "https://www.gazetadopovo.com.br/economia/pt-impostos-lucros-dividendos-lci-lca-grandes-fortunas/"
-        ]
-      ],
-      "instrumento": "PLP 307/2026 (refeito; antes era o PL 5.852/2026)"
-    },
-    {
-      "data": "2026-11-13",
-      "esfera": "Federal",
-      "apelido": "Fim da isenção da LCI e LCA",
-      "titulo": "Imposto de renda em investimentos isentos",
-      "imposto": "Imposto de Renda",
-      "status": "Proposto por deputados do PT",
-      "status_tipo": "proposto",
-      "valores": "7,5% de IR sobre o rendimento de LCI, LCA, CRI, CRA, debêntures incentivadas e outros papéis que hoje são isentos para pessoa física.",
-      "efeito": "Quem investe nesses papéis ganharia menos. Bancos podem cobrar mais caro no crédito para casa e para o agro, que esses papéis financiam.",
-      "fontes": [
-        [
-          "Câmara (PL 5.853/2026)",
-          "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653945"
-        ],
-        [
-          "Gazeta do Povo",
-          "https://www.gazetadopovo.com.br/economia/pt-impostos-lucros-dividendos-lci-lca-grandes-fortunas/"
-        ],
-        [
-          "Blog do Esmael",
-          "https://esmaelmorais.com.br/pt-quatro-projetos-taxar-fortunas-dividendos"
-        ]
-      ],
-      "instrumento": "PL 5.853/2026"
-    },
-    {
-      "data": "2026-11-17",
-      "esfera": "Federal",
-      "apelido": "Taxação de dividendos",
-      "titulo": "Dividendos: imposto de até 25%",
-      "imposto": "Imposto de Renda",
-      "status": "Proposto por deputados do PT",
-      "status_tipo": "proposto",
-      "valores": "Isento até R$ 5 mil por mês. Acima disso, imposto que sobe aos poucos: 10% até R$ 20 mil, 15% até R$ 50 mil, 20% até R$ 150 mil e 25% acima de R$ 150 mil por mês. Hoje são 10%, só acima de R$ 50 mil por mês.",
-      "efeito": "Quem recebe muito em dividendos pagaria bem mais. Pequenos sócios e investidores, com até R$ 5 mil por mês, continuariam sem imposto. A primeira versão, de 13/11, cobrava 15% de todo mundo e foi trocada por esta.",
-      "fontes": [
-        [
-          "Câmara (PL 5.889/2026)",
-          "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
-        ],
-        [
-          "Revista Fórum/Contracs",
-          "https://contracs.org.br/2026/11/18/projeto-do-pt-aumenta-imposto-sobre-dividendos-dos-mais-ricos-e-isenta-ganhos-de-ate-r-5-mil/"
-        ],
-        [
-          "Gazeta do Povo",
-          "https://www.gazetadopovo.com.br/republica/pt-apresenta-alternativa-ao-ajuste-fiscal-com-mais-impostos-e-mudanca-na-autonomia-do-bc/"
-        ]
-      ],
-      "instrumento": "PL 5.889/2026 (nova versão; substitui o PL 5.854/2026)"
-    },
-    {
-      "data": "2026-11-13",
-      "esfera": "Federal",
-      "apelido": null,
-      "titulo": "JCP de 17,5% para 20%",
-      "imposto": "Imposto de Renda",
-      "status": "Proposto por deputados do PT",
-      "status_tipo": "proposto",
-      "valores": "IR sobre juros sobre capital próprio sobe de 17,5% para 20%.",
-      "efeito": "Quem recebe JCP de ações ficaria com um pouco menos.",
-      "fontes": [
-        [
-          "Câmara (PL 5.855/2026)",
-          "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653947"
-        ],
-        [
-          "Gazeta do Povo",
-          "https://www.gazetadopovo.com.br/economia/pt-impostos-lucros-dividendos-lci-lca-grandes-fortunas/"
-        ],
-        [
-          "Blog do Esmael",
-          "https://esmaelmorais.com.br/pt-quatro-projetos-taxar-fortunas-dividendos"
-        ]
-      ],
-      "instrumento": "PL 5.855/2026"
-    },
-    {
-      "data": "2026-11-17",
-      "esfera": "Federal",
-      "apelido": "Taxa das big techs",
-      "titulo": "Imposto de 3% sobre big techs",
-      "imposto": "CSSD, Contribuição Social sobre Serviços Digitais (novo)",
-      "status": "Proposto pelo líder do governo",
-      "status_tipo": "proposto",
-      "valores": "3% sobre a receita bruta de redes sociais, publicidade digital, streaming, buscadores e inteligência artificial. Vale para empresas, do Brasil ou de fora, com faturamento global acima de R$ 3 bilhões e receita acima de R$ 30 milhões no Brasil.",
-      "efeito": "Cobrado das grandes empresas, mas pode chegar ao preço de assinaturas de streaming e de anúncios. O dinheiro iria para programas de renda básica por cinco anos. O projeto não diz quanto arrecadaria.",
-      "fontes": [
-        [
-          "Senado (PLP 308/2026)",
-          "https://www25.senado.leg.br/web/atividade/materias/-/materia/176440"
-        ],
-        [
-          "InfoMoney/O Globo",
-          "https://www.infomoney.com.br/politica/lider-do-governo-no-congresso-apresenta-projeto-para-taxar-big-techs/"
-        ]
-      ],
-      "instrumento": "PLP 308/2026 (Senado, Randolfe Rodrigues, PT-AP)"
-    }
-  ]
+ "atualizado": "2026-12-13",
+ "desde": "2026-10-25",
+ "nota": "Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
+ "itens": [
+  {
+   "data": "2026-11-10",
+   "esfera": "Federal",
+   "categoria": "vigor",
+   "desenho": "carro",
+   "titulo": "Pneus importados mais caros",
+   "imposto": "Imposto de Importação",
+   "resumo": "Imposto sobre pneu importado de carro sobe de 25% para 30%.",
+   "status": "Em vigor até 9/11/2027",
+   "valores": "Pneus de carro de passeio: de 25% para 30% por 12 meses (até 9/11/2027). A alíquota normal era 16%.",
+   "efeito": "Pode encarecer a troca de pneus e reduzir opções baratas nas lojas. O repasse não é automático.",
+   "fontes": [
+    [
+     "O Povo",
+     "https://www.opovo.com.br/noticias/economia/2026/11/09/governo-eleva-aliquota-de-importacao-de-pneus-de-25-para-30-por-12-meses.html"
+    ],
+    [
+     "Vrum",
+     "https://www.vrum.com.br/noticias/2026/11/7538102-governo-aumenta-imposto-de-pneus-importados-de-16-para-30-no-brasil.html"
+    ]
+   ],
+   "instrumento": "Decisão do Gecex (Camex)",
+   "apelido": null
+  },
+  {
+   "data": "2026-12-09",
+   "esfera": "Federal",
+   "categoria": "vigor",
+   "desenho": "casa",
+   "titulo": "Vidro, correias e tecidos importados",
+   "imposto": "Imposto de Importação",
+   "resumo": "Vidro plano importado passa a pagar 35%; correias e um tipo de tecido, 30%.",
+   "status": "Em vigor por 12 meses",
+   "valores": "Vidro float (usado em janelas, box e fachadas): 35%, de 26/12/2026 a 25/12/2027. Correias transportadoras de borracha com reforço de metal e tecidos de lâminas sintéticas (ráfia): 30%, de 10/12/2026 a 9/12/2027.",
+   "efeito": "Vidro importado fica mais caro na obra e na reforma. O governo diz que a medida protege a indústria nacional da concorrência chinesa; o repasse ao preço não é automático.",
+   "fontes": [
+    [
+     "Atlas Público",
+     "https://atlaspublico.com.br/noticias/gecex-eleva-para-30pct-e-35pct-o-imposto-de-importacao-de-109022"
+    ],
+    [
+     "A Tribuna/Estadão Conteúdo",
+     "https://www.atribuna.com.br/noticias/brasil-e-economia/brasil-eleva-tarifa-de-importac-o-de-mais-tres-produtos-em-meio-a-protecionismo-global-1.539600"
+    ]
+   ],
+   "instrumento": "Resolução Gecex nº 998/2026",
+   "apelido": null
+  },
+  {
+   "data": "2026-12-09",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-01-01",
+   "desenho": "imposto",
+   "titulo": "CBS de 10,5% no lugar do PIS/Cofins",
+   "imposto": "CBS (novo, substitui PIS/Cofins)",
+   "resumo": "Novo imposto federal sobre consumo começa com alíquota de referência de 10,5%.",
+   "status": "Começa em 01/01/2027",
+   "valores": "O Senado fixou a alíquota de referência da CBS para 2027 em 10,5% (na prática, 10,4% mais 0,1% de IBS). O TCU tinha calculado 11,3% e o mercado esperava cerca de 9,5%. Itens da Cesta Básica Nacional ficam com alíquota zero; o IPI vai a zero, menos para produtos da Zona Franca de Manaus.",
+   "efeito": "A CBS vai entrar no preço de quase tudo que se compra. Produtos que hoje não pagam PIS/Cofins e ficaram fora das listas de desconto, como a água mineral, passam a pagar a alíquota cheia.",
+   "fontes": [
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+    ],
+    [
+     "Gazeta do Povo",
+     "https://www.gazetadopovo.com.br/economia/lula-aumento-carga-tributaria-impostos-2027/"
+    ]
+   ],
+   "instrumento": "PRS 76/2026 (resolução do Senado, vai à promulgação)",
+   "apelido": null
+  },
+  {
+   "data": "2026-12-10",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-01-01",
+   "desenho": "agua",
+   "titulo": "Água mineral sai da cesta e paga 10,5%",
+   "imposto": "CBS",
+   "resumo": "Água mineral, hoje com imposto federal zero, passa a pagar a CBS cheia.",
+   "status": "Começa em 01/01/2027",
+   "valores": "Hoje a água mineral natural não paga PIS/Cofins nem IPI. Com a reforma, ela ficou fora da Cesta Básica Nacional e das listas de redução, e paga a alíquota cheia da CBS: 10,5% em 2027.",
+   "efeito": "O garrafão e a garrafinha tendem a ficar mais caros a partir de janeiro. Por isso a água mineral saiu da cesta básica do site e entrou nos itens do dia a dia.",
+   "fontes": [
+    [
+     "Abinam",
+     "https://www.abinam.com.br/noticias/reforma-tributaria-agua-mineral-natural-cbs-2027/"
+    ],
+    [
+     "Band",
+     "https://www.band.com.br/economia/reforma-tributaria-eleva-imposto-da-agua-mineral-a-105-em-2027-diz-abinam"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+    ]
+   ],
+   "instrumento": "Reforma tributária (LC 214/2025) com a alíquota fixada pelo PRS 76/2026",
+   "apelido": null
+  },
+  {
+   "data": "2026-11-10",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-01-01",
+   "desenho": "carteira",
+   "apelido": "Taxa das blusinhas",
+   "titulo": "Não volta, mas compra de fora paga CBS",
+   "imposto": "CBS sobre compras internacionais",
+   "resumo": "Compras em sites estrangeiros passam a pagar CBS de 10,5%, além do ICMS.",
+   "status": "Começa em 01/01/2027",
+   "valores": "O Imposto de Importação de 20% em compras até US$ 50 foi zerado em 2026 e o governo diz que ele não volta. Mas, a partir de 2027, essas compras passam a pagar CBS (10,5%, fixada pelo Senado em 9/12), além do ICMS de 17% a 20% que já existe.",
+   "efeito": "Compras em sites como Shein, Shopee e AliExpress devem ficar mais caras em 2027, mas menos do que com a antiga taxa de 20%.",
+   "fontes": [
+    [
+     "Agência Lupa",
+     "https://www.agencialupa.org/verificacao/2026/11/10/governo-federal-nao-anunciou-a-volta-da-taxa-das-blusinhas-em-2027-apos-reeleicao/"
+    ],
+    [
+     "Secom",
+     "https://www.gov.br/secom/pt-br/fatos/brasil-contra-fake/noticias/2026/10/e-falso-que-a-201ctaxa-das-blusinhas201d-voltara-em-2027"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+    ]
+   ],
+   "instrumento": "Reforma tributária (LC 214/2025)"
+  },
+  {
+   "data": "2026-12-10",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-01-01",
+   "desenho": "bomba",
+   "titulo": "Gasolina: impostos federais voltam",
+   "imposto": "PIS/Cofins e Cide",
+   "resumo": "Fim do desconto de R$ 0,89 por litro de gasolina, se não for prorrogado de novo.",
+   "status": "Volta em 01/01/2027",
+   "valores": "Desde 9/10/2026 a gasolina e o etanol estão sem PIS/Cofins e Cide. Um decreto de 10/12 prorrogou o desconto só até 31/12/2026. Gasolina: R$ 0,79 de PIS/Cofins + R$ 0,10 de Cide por litro (R$ 0,89). Etanol: R$ 0,19 por litro.",
+   "efeito": "Se o desconto acabar, o litro da gasolina comum (que leva etanol na mistura) pode subir cerca de R$ 0,62 na bomba. Num tanque médio de 49 litros, perto de R$ 30.",
+   "fontes": [
+    [
+     "Repórter PB",
+     "https://www.reporterpb.com.br/noticia/gerais/2026/12/11/decreto-mantem-zerados-pis-cofins-e-cide-da-gasolina-e-do-etanol-ate-o-fim-de-2026/195682.html"
+    ],
+    [
+     "Retributária",
+     "https://retributaria.com/governo-zera-tributos-federais-gasolina/"
+    ]
+   ],
+   "instrumento": "Decreto de 10/12/2026 (prorroga a MP 1.395/2026)",
+   "apelido": null
+  },
+  {
+   "data": "2026-11-24",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-01-01",
+   "desenho": "imposto",
+   "titulo": "Lucro presumido: aumento dobra",
+   "imposto": "IRPJ e CSLL",
+   "resumo": "Empresas médias no lucro presumido pagam mais IR (jan) e CSLL (mar).",
+   "status": "Começa em 01/01/2027",
+   "valores": "Acréscimo sobre a base de cálculo sobe de 10% para 20% na parte do faturamento acima de R$ 5 milhões por ano. Serviços: base de 35,2% para 38,4%. Vale a partir de 1/1/2027 para o IRPJ e de 1/3/2027 para a CSLL.",
+   "efeito": "Atinge empresas médias (R$ 5 mi a R$ 78 mi por ano). Custo maior tende a chegar ao preço de serviços como clínicas, escolas e escritórios. A lei também amplia o corte de benefícios fiscais, mas mantém o da cesta básica.",
+   "fontes": [
+    [
+     "Contábeis",
+     "https://www.contabeis.com.br/noticias/81083/lucro-presumido-ajuste-aprovado-eleva-acrescimo-para-20/"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/institucional/presidencia/destaque-noticia/senado-aprova-texto-base-de-projeto-de-ajuste-fiscal-com-previsao-de-economia-de-ate-r-60-bilhoes"
+    ],
+    [
+     "O Tempo/Folhapress",
+     "https://www.otempo.com.br/economia/2026/11/16/novo-pacote-fiscal-do-governo-preve-dobrar-aumento-do-lucro-presumido-e-pressiona-medias-empresas"
+    ]
+   ],
+   "instrumento": "PLP 299/2026, virou a Lei Complementar 239/2026 (sancionada em 24/11)",
+   "apelido": null
+  },
+  {
+   "data": "2026-10-28",
+   "esfera": "Estadual (todos os estados)",
+   "categoria": "comeca",
+   "comeca_em": "2027-02-01",
+   "desenho": "bomba",
+   "titulo": "Gasolina, diesel e gás: ICMS sobe",
+   "imposto": "ICMS (valor fixo por litro e por kg)",
+   "resumo": "ICMS sobe R$ 0,07 na gasolina, R$ 0,13 no diesel e R$ 0,91 no botijão.",
+   "status": "Começa em 01/02/2027",
+   "valores": "Gasolina: de R$ 1,57 para R$ 1,64 por litro. Diesel e biodiesel: de R$ 1,17 para R$ 1,30 por litro. Gás de cozinha: de R$ 1,47 para R$ 1,54 por kg (R$ 0,91 a mais no botijão de 13 kg). Vale igual em todo o país.",
+   "efeito": "Um tanque médio de 49 litros paga cerca de R$ 3,43 a mais só de ICMS. Diesel mais caro pesa no frete e chega ao preço da comida.",
+   "fontes": [
+    [
+     "Exame",
+     "https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/"
+    ],
+    [
+     "Comsefaz",
+     "https://comsefaz.org.br/novo/confaz-cumpre-o-que-determina-a-lc-192-2022-e-corrige-aliquotas-ad-rem-sobre-combustiveis-a-partir-de-fevereiro-de-2027/"
+    ]
+   ],
+   "instrumento": "Convênios ICMS 127/2026 e 128/2026 (Confaz, 27/10/2026)",
+   "apelido": null
+  },
+  {
+   "data": "2026-11-04",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-02-02",
+   "desenho": "imposto",
+   "apelido": "Imposto do pecado",
+   "titulo": "Cigarro e bebidas",
+   "imposto": "Imposto Seletivo (novo)",
+   "resumo": "Imposto novo sobre cigarro, cerveja, destilados, vinho e refrigerante.",
+   "status": "Começa em 02/02/2027",
+   "valores": "Cigarro: 66,7% + R$ 3,50 por maço de 20. Refrigerante e bebidas açucaradas: 2,6%. Cerveja: 4,2%. Vinho: 8% a 16%. Cachaça e rum: 20%. Uísque e outros destilados: 24%.",
+   "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas. O texto da MP foi incluído no PL 6.155/2026, aprovado pelo Congresso em 11/12 e enviado à sanção.",
+   "fontes": [
+    [
+     "Ministério da Fazenda",
+     "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria"
+    ],
+    [
+     "Estado de Minas",
+     "https://www.em.com.br/politica/2026/11/7533558-governo-federal-divulga-aumento-de-impostos-de-bebidas-veiculos-e-cigarro.html"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ]
+   ],
+   "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
+  },
+  {
+   "data": "2026-11-04",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-02-02",
+   "desenho": "carro",
+   "apelido": "Imposto do pecado",
+   "titulo": "Carros, barcos e aviões",
+   "imposto": "Imposto Seletivo (novo)",
+   "resumo": "Carro zero passa a pagar Imposto Seletivo no lugar do IPI.",
+   "status": "Começa em 02/02/2027",
+   "valores": "Base de 6,3% para carro de passeio, variando de 2% (híbrido plug-in a gasolina) a 12% (diesel). Gasolina: 6,5%. Zero para PcD/TEA, táxi e carros com selo de versão sustentável.",
+   "efeito": "Entra no preço do carro zero no lugar do IPI. Também pega barcos e aviões.",
+   "fontes": [
+    [
+     "Ministério da Fazenda",
+     "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria"
+    ],
+    [
+     "Estado de Minas",
+     "https://www.em.com.br/politica/2026/11/7533558-governo-federal-divulga-aumento-de-impostos-de-bebidas-veiculos-e-cigarro.html"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ]
+   ],
+   "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
+  },
+  {
+   "data": "2026-11-04",
+   "esfera": "Federal",
+   "categoria": "comeca",
+   "comeca_em": "2027-02-02",
+   "desenho": "dinheiro",
+   "apelido": "Imposto do pecado",
+   "titulo": "Loteria",
+   "imposto": "Imposto Seletivo (novo)",
+   "resumo": "Aposta na Mega-Sena e demais loterias paga 0,5%.",
+   "status": "Começa em 02/02/2027",
+   "valores": "0,5% sobre Mega-Sena, Lotofácil, Loteca e demais concursos de prognósticos, e também sobre fantasy sports.",
+   "efeito": "Tributo que não existia sobre a aposta na loteria.",
+   "fontes": [
+    [
+     "Ministério da Fazenda",
+     "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria"
+    ],
+    [
+     "Comsefaz",
+     "https://comsefaz.org.br/novo/mp-1-399-2026-institui-imposto-seletivo-para-2027-com-aliquotas-de-ate-667-e-reducao-da-referencia-da-cbs/"
+    ],
+    [
+     "Senado Verifica",
+     "https://www12.senado.leg.br/verifica/materias-especiais/2026/imposto-seletivo-entenda-o-que-muda-em-2027"
+    ]
+   ],
+   "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
+  },
+  {
+   "data": "2026-12-11",
+   "esfera": "Estadual (MS)",
+   "categoria": "comeca",
+   "comeca_em": "2027-03-11",
+   "desenho": "imposto",
+   "titulo": "Mato Grosso do Sul: ICMS de 17% para 19%",
+   "imposto": "ICMS",
+   "resumo": "Alíquota geral do ICMS em MS sobe 2 pontos a partir de março.",
+   "status": "Começa em 11/03/2027",
+   "valores": "A alíquota geral do ICMS em Mato Grosso do Sul sobe de 17% para 19%. Ficam de fora arroz, feijão, óleo, farinhas, sal, erva-mate, sabão em barra, pão francês, carnes, remédios, luz de baixo consumo, combustíveis e veículos.",
+   "efeito": "Produtos de limpeza e higiene, roupas e eletrônicos vendidos em MS podem ficar cerca de 2,5% mais caros. O governo estima R$ 1 bilhão a mais por ano.",
+   "fontes": [
+    [
+     "Correio do Estado",
+     "https://correiodoestado.com.br/economia/2026/12/11/riedel-sanciona-lei-que-sobe-icms-de-17-para-19-em-ms-confira-o-que-muda.html"
+    ],
+    [
+     "A Crítica",
+     "https://acritica.net/economia/icms-19-o-que-muda-cesta-basica-carne-remedios-fora-marco-2027-municipios-255-milhoes/"
+    ],
+    [
+     "Campo Grande News",
+     "https://www.campograndenews.com.br/politica/riedel-sanciona-aumento-da-aliquota-do-icms-de-19-e-passa-a-valer-em-marco"
+    ]
+   ],
+   "instrumento": "Lei estadual 6.666/2026 (PL 174/2026)",
+   "apelido": null
+  },
+  {
+   "data": "2026-12-11",
+   "esfera": "Federal",
+   "categoria": "tramite",
+   "etapa": "Aprovado · aguarda sanção",
+   "comeca_em": "2027-04-01",
+   "desenho": "dolar",
+   "apelido": "Taxa das big techs",
+   "titulo": "Big techs pagam 5% sobre a receita",
+   "imposto": "Cide-Digital (novo)",
+   "resumo": "Contribuição de 5% sobre o faturamento de grandes empresas digitais no Brasil.",
+   "status": "Aprovado no Congresso · aguarda sanção",
+   "valores": "5% sobre a receita bruta no Brasil com publicidade digital, plataformas de intermediação (apps de transporte, delivery, lojas online) e uso de dados de usuários. Vale para grupos com faturamento global acima de € 750 milhões e receita acima de R$ 100 milhões no Brasil. Empresas com muitos empregados com carteira no Brasil podem ter desconto de até 75%. Começa em abril de 2027.",
+   "efeito": "É cobrada das grandes empresas, mas empresas e analistas dizem que deve chegar ao preço de corridas por app, delivery, compras online e anúncios. Substitui, na prática, a proposta anterior de 3% (CSSD, PLP 308/2026), que continua parada no Senado.",
+   "fontes": [
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ],
+    [
+     "Agência Câmara",
+     "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    ],
+    [
+     "Metrópoles",
+     "https://www.metropoles.com/brasil/ajuste-fiscal-entenda-o-que-diz-pl-que-taxa-big-techs-aprovado-na-camara"
+    ]
+   ],
+   "instrumento": "PL 6.155/2026 (antes: PLP 308/2026)"
+  },
+  {
+   "data": "2026-12-11",
+   "esfera": "Federal",
+   "categoria": "tramite",
+   "etapa": "Aprovado · aguarda sanção",
+   "comeca_em": "2027-04-01",
+   "desenho": "banco",
+   "titulo": "Bancos: CSLL de 20% para 25%",
+   "imposto": "CSLL",
+   "resumo": "Contribuição sobre o lucro dos bancos sobe 5 pontos.",
+   "status": "Aprovado no Congresso · aguarda sanção",
+   "valores": "A CSLL dos bancos sobe de 20% para 25% do lucro a partir de abril de 2027.",
+   "efeito": "Bancos costumam repassar custo maior para juros e tarifas. O efeito no seu bolso depende de quanto disso vai para o crédito.",
+   "fontes": [
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ],
+    [
+     "Agência Câmara",
+     "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    ],
+    [
+     "Band",
+     "https://www.band.com.br/politica/camara-aprova-projeto-que-taxa-big-techs-e-bancos-texto-vai-a-sancao"
+    ]
+   ],
+   "instrumento": "PL 6.155/2026",
+   "apelido": null
+  },
+  {
+   "data": "2026-12-11",
+   "esfera": "Federal",
+   "categoria": "tramite",
+   "etapa": "Aprovado · aguarda sanção",
+   "desenho": "bolsa",
+   "apelido": "Fim da isenção da LCI e LCA",
+   "titulo": "IR de 5% em LCI, LCA e fundos imobiliários",
+   "imposto": "Imposto de Renda",
+   "resumo": "Investimentos hoje isentos passam a pagar 5% de IR na fonte.",
+   "status": "Aprovado no Congresso · aguarda sanção",
+   "valores": "5% de imposto de renda na fonte sobre o rendimento de LCI, LCA, LIG e dos certificados de recebíveis (antigos CRI e CRA). Também vale para o que FIIs e Fiagros ganham com esses papéis. Títulos emitidos até 31/12/2026 continuam isentos. O PT tinha proposto 7,5% e uma lista maior (PL 5.853/2026).",
+   "efeito": "Quem investe nesses papéis ganha menos. Bancos podem cobrar mais caro no crédito para casa e para o agro, que esses papéis financiam.",
+   "fontes": [
+    [
+     "Agência Câmara",
+     "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ],
+    [
+     "Câmara (PL 5.853/2026)",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653945"
+    ]
+   ],
+   "instrumento": "PL 6.155/2026 (proposta do PT: PL 5.853/2026)"
+  },
+  {
+   "data": "2026-11-17",
+   "esfera": "Federal",
+   "categoria": "proposto",
+   "desenho": "dinheiro",
+   "apelido": "Taxação de dividendos",
+   "titulo": "Dividendos: imposto de até 25%",
+   "imposto": "Imposto de Renda",
+   "resumo": "Imposto progressivo sobre dividendos acima de R$ 5 mil por mês.",
+   "status": "Apresentado por deputados do PT",
+   "valores": "Isento até R$ 5 mil por mês. Acima disso, imposto que sobe aos poucos: 10% até R$ 20 mil, 15% até R$ 50 mil, 20% até R$ 150 mil e 25% acima de R$ 150 mil por mês. Hoje são 10%, só acima de R$ 50 mil por mês.",
+   "efeito": "Quem recebe muito em dividendos pagaria bem mais. Pequenos sócios e investidores, com até R$ 5 mil por mês, continuariam sem imposto. A primeira versão, de 13/11, cobrava 15% de todo mundo e foi trocada por esta.",
+   "fontes": [
+    [
+     "Câmara (PL 5.889/2026)",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838"
+    ],
+    [
+     "Revista Fórum/Contracs",
+     "https://contracs.org.br/2026/11/18/projeto-do-pt-aumenta-imposto-sobre-dividendos-dos-mais-ricos-e-isenta-ganhos-de-ate-r-5-mil/"
+    ],
+    [
+     "Gazeta do Povo",
+     "https://www.gazetadopovo.com.br/republica/pt-apresenta-alternativa-ao-ajuste-fiscal-com-mais-impostos-e-mudanca-na-autonomia-do-bc/"
+    ]
+   ],
+   "instrumento": "PL 5.889/2026 (nova versão; substitui o PL 5.854/2026)"
+  },
+  {
+   "data": "2026-11-17",
+   "esfera": "Federal",
+   "categoria": "proposto",
+   "desenho": "casa",
+   "apelido": "Taxação das grandes fortunas",
+   "titulo": "Imposto sobre patrimônio acima de R$ 15 mi",
+   "imposto": "Imposto sobre Grandes Fortunas (novo)",
+   "resumo": "De 0,7% a 3% ao ano sobre patrimônio acima de R$ 15 milhões.",
+   "status": "Apresentado por deputados do PT",
+   "valores": "De 0,7% a 3% ao ano sobre o patrimônio líquido acima de R$ 15 milhões, em quatro faixas. A faixa de 3% vale para a parte acima de R$ 200 milhões.",
+   "efeito": "Atinge só quem tem mais de R$ 15 milhões. Foi reapresentado como projeto de lei complementar, que é o tipo de lei que a Constituição exige para esse imposto. Ainda não tem relator nem data de votação. Há outro projeto parecido na Câmara, o PLP 297/2026, de 11/11.",
+   "fontes": [
+    [
+     "Câmara (PLP 307/2026)",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382"
+    ],
+    [
+     "Gazeta do Povo",
+     "https://www.gazetadopovo.com.br/republica/pt-apresenta-alternativa-ao-ajuste-fiscal-com-mais-impostos-e-mudanca-na-autonomia-do-bc/"
+    ],
+    [
+     "Gazeta do Povo",
+     "https://www.gazetadopovo.com.br/economia/pt-impostos-lucros-dividendos-lci-lca-grandes-fortunas/"
+    ]
+   ],
+   "instrumento": "PLP 307/2026 (antes PL 5.852/2026); parecido: PLP 297/2026"
+  },
+  {
+   "data": "2026-11-13",
+   "esfera": "Federal",
+   "categoria": "proposto",
+   "desenho": "bolsa",
+   "titulo": "JCP de 17,5% para 20%",
+   "imposto": "Imposto de Renda",
+   "resumo": "IR sobre juros sobre capital próprio sobe 2,5 pontos.",
+   "status": "Apresentado por deputados do PT",
+   "valores": "IR sobre juros sobre capital próprio sobe de 17,5% para 20%.",
+   "efeito": "Quem recebe JCP de ações ficaria com um pouco menos.",
+   "fontes": [
+    [
+     "Câmara (PL 5.855/2026)",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653947"
+    ],
+    [
+     "Gazeta do Povo",
+     "https://www.gazetadopovo.com.br/economia/pt-impostos-lucros-dividendos-lci-lca-grandes-fortunas/"
+    ],
+    [
+     "Blog do Esmael",
+     "https://esmaelmorais.com.br/pt-quatro-projetos-taxar-fortunas-dividendos"
+    ]
+   ],
+   "instrumento": "PL 5.855/2026",
+   "apelido": null
+  }
+ ],
+ "categorias": [
+  {
+   "id": "vigor",
+   "nome": "Em vigor",
+   "texto": "Já está valendo."
+  },
+  {
+   "id": "comeca",
+   "nome": "Começa em",
+   "texto": "Já decidido, com data para começar a cobrança."
+  },
+  {
+   "id": "tramite",
+   "nome": "Em trâmite",
+   "texto": "Em votação ou esperando sanção. O selo diz em que etapa está."
+  },
+  {
+   "id": "proposto",
+   "nome": "Projetos apresentados no Congresso",
+   "texto": "Projeto protocolado, ainda sem votação."
+  }
+ ]
 }
