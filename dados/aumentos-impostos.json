@@ -1,7 +1,7 @@
 {
  "atualizado": "2026-12-13",
  "desde": "2026-10-25",
- "nota": "Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
+ "nota": "Só impostos federais. Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
  "itens": [
   {
    "data": "2026-11-10",
@@ -189,31 +189,6 @@
    "apelido": null
   },
   {
-   "data": "2026-10-28",
-   "esfera": "Estadual (todos os estados)",
-   "categoria": "comeca",
-   "comeca_em": "2027-02-01",
-   "desenho": "bomba",
-   "titulo": "Gasolina, diesel e gás: ICMS sobe",
-   "imposto": "ICMS (valor fixo por litro e por kg)",
-   "resumo": "ICMS sobe R$ 0,07 na gasolina, R$ 0,13 no diesel e R$ 0,91 no botijão.",
-   "status": "Começa em 01/02/2027",
-   "valores": "Gasolina: de R$ 1,57 para R$ 1,64 por litro. Diesel e biodiesel: de R$ 1,17 para R$ 1,30 por litro. Gás de cozinha: de R$ 1,47 para R$ 1,54 por kg (R$ 0,91 a mais no botijão de 13 kg). Vale igual em todo o país.",
-   "efeito": "Um tanque médio de 49 litros paga cerca de R$ 3,43 a mais só de ICMS. Diesel mais caro pesa no frete e chega ao preço da comida.",
-   "fontes": [
-    [
-     "Exame",
-     "https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/"
-    ],
-    [
-     "Comsefaz",
-     "https://comsefaz.org.br/novo/confaz-cumpre-o-que-determina-a-lc-192-2022-e-corrige-aliquotas-ad-rem-sobre-combustiveis-a-partir-de-fevereiro-de-2027/"
-    ]
-   ],
-   "instrumento": "Convênios ICMS 127/2026 e 128/2026 (Confaz, 27/10/2026)",
-   "apelido": null
-  },
-  {
    "data": "2026-11-04",
    "esfera": "Federal",
    "categoria": "comeca",
@@ -299,35 +274,6 @@
     ]
    ],
    "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
-  },
-  {
-   "data": "2026-12-11",
-   "esfera": "Estadual (MS)",
-   "categoria": "comeca",
-   "comeca_em": "2027-03-11",
-   "desenho": "imposto",
-   "titulo": "Mato Grosso do Sul: ICMS de 17% para 19%",
-   "imposto": "ICMS",
-   "resumo": "Alíquota geral do ICMS em MS sobe 2 pontos a partir de março.",
-   "status": "Começa em 11/03/2027",
-   "valores": "A alíquota geral do ICMS em Mato Grosso do Sul sobe de 17% para 19%. Ficam de fora arroz, feijão, óleo, farinhas, sal, erva-mate, sabão em barra, pão francês, carnes, remédios, luz de baixo consumo, combustíveis e veículos.",
-   "efeito": "Produtos de limpeza e higiene, roupas e eletrônicos vendidos em MS podem ficar cerca de 2,5% mais caros. O governo estima R$ 1 bilhão a mais por ano.",
-   "fontes": [
-    [
-     "Correio do Estado",
-     "https://correiodoestado.com.br/economia/2026/12/11/riedel-sanciona-lei-que-sobe-icms-de-17-para-19-em-ms-confira-o-que-muda.html"
-    ],
-    [
-     "A Crítica",
-     "https://acritica.net/economia/icms-19-o-que-muda-cesta-basica-carne-remedios-fora-marco-2027-municipios-255-milhoes/"
-    ],
-    [
-     "Campo Grande News",
-     "https://www.campograndenews.com.br/politica/riedel-sanciona-aumento-da-aliquota-do-icms-de-19-e-passa-a-valer-em-marco"
-    ]
-   ],
-   "instrumento": "Lei estadual 6.666/2026 (PL 174/2026)",
-   "apelido": null
   },
   {
    "data": "2026-12-11",
