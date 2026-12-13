@@ -7,9 +7,9 @@
 <meta name="description" content="Todos os impostos que subiram ou foram criados desde o 2º turno de 2026, com os valores, a situação de cada um e como afetam o seu bolso.">
 <meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Public+Sans:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=20261118-desenhos">
-<script src="assets/app.js?v=20261118-desenhos" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/estilo.css?v=20261213-apple">
+<script src="assets/app.js?v=20261213-apple" defer></script>
 <style>
   /* Cartões pequenos de cada medida; o cartão abre uma janela na frente da página com tudo */
   .imp-resumo { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -59,6 +59,7 @@
   .imp-janela .fontes { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .82rem; }
   .imp-janela .fontes a { color: var(--accent); }
   .imp-janela .inst { font-size: .82rem; color: var(--muted); }
+  .imp-janela .corpo:focus { outline: none; }
   html.janela-aberta, html.janela-aberta body { overflow: hidden; }
 
   /* Achados automáticos (não conferidos) */
@@ -103,7 +104,7 @@
   <div class="anuncio" role="complementary" aria-label="Publicidade"><div><b>Publicidade</b>Espaço para parceiros</div></div>
 </main>
 
-<dialog class="imp-janela" id="janela" aria-labelledby="j-titulo"><div class="corpo" id="j-corpo"></div></dialog>
+<dialog class="imp-janela" id="janela" aria-labelledby="j-titulo"><div class="corpo" id="j-corpo" tabindex="-1" autofocus></div></dialog>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {

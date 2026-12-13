@@ -521,3 +521,152 @@ button.card[aria-pressed="true"] { border-color: var(--tag); box-shadow: 0 0 0 1
 .cards > .card .t { padding-right: 44px; }
 @media (max-width: 640px) { .ico-card { width: 50px; height: 50px; top: 10px; right: 10px; } .painel .card.destaque .ico-card { width: 56px; height: 56px; } }
 .painel .card > .t { padding-right: 60px; }
+
+/* =====================================================================
+   Visual 2026-12 (princípios de design da Apple)
+   Clareza: tipografia do sistema, números tabulares, hierarquia por tamanho e peso.
+   Deferência: fundo preto puro, superfícies discretas, nada de brilho ou sombra colorida.
+   Profundidade: só o topo e as janelas usam vidro fosco.
+   Cores com significado continuam: preço que sobe = vermelho ▲, que desce = verde ▼
+   (salário ao contrário); amarelo só na etiqueta de preço e na seção atual. Links em azul,
+   para não confundir com o verde de "desceu".
+   ===================================================================== */
+:root {
+  --bg: #000;
+  --surface: #1C1C1E;
+  --surface-2: #2C2C2E;
+  --line: rgba(84, 84, 88, .36);
+  --line-2: rgba(84, 84, 88, .65);
+  --ink: #F5F5F7;
+  --muted: #98989F;
+  --accent: #0A84FF;
+  --accent-soft: rgba(10, 132, 255, .12);
+  --tag: #FFD60A;
+  --tag-ink: #1D1D1F;
+  --up: #FF453A;
+  --down: #30D158;
+  --warn: #FF9F0A;
+  --warn-bg: rgba(255, 159, 10, .14);
+  --counter: #636366;
+  --raio: 20px;
+  --sombra: none;
+  --f-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+  --f-mono: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+}
+body { background: #000; font-size: 17px; line-height: 1.47; letter-spacing: -.011em; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-feature-settings: "cv11", "ss01"; }
+.num, .mono, .card .v, .tag .val, td.r, .item .r, .fato .num, b { font-variant-numeric: tabular-nums; }
+::selection { background: rgba(10, 132, 255, .45); color: #fff; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid rgba(10, 132, 255, .7); outline-offset: 2px; }
+
+/* Tipografia */
+h1, h2, h3 { font-family: var(--f-display); }
+h1 { font-size: clamp(2.25rem, 6vw, 3.5rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.05; }
+h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); font-weight: 700; letter-spacing: -.025em; line-height: 1.12; }
+h3 { font-weight: 600; letter-spacing: -.015em; }
+.eyebrow { font-size: .82rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.eyebrow::before { display: none; }
+.small { font-size: .82rem; color: var(--muted); line-height: 1.45; }
+.read { font-size: 1.06rem; }
+p.read.muted, .read.muted { color: var(--muted); }
+
+/* Ritmo: mais espaço entre blocos */
+.wrap { max-width: 1080px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+main { padding-block: 44px 96px; gap: 64px; }
+section.bloco { gap: 20px; }
+
+/* Topo: vidro fosco, menu em texto simples */
+.topo { background: rgba(22, 22, 23, .78); border-bottom: 1px solid rgba(255, 255, 255, .08); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+.topo .wrap { padding-block: 8px; }
+.menu a { font-size: .84rem; font-weight: 500; color: rgba(245, 245, 247, .8); padding: 6px 12px; transition: color .2s, background .2s; }
+.menu a:hover { color: #fff; background: rgba(255, 255, 255, .08); transform: none; text-decoration: none; }
+.menu a[aria-current="page"] { background: rgba(255, 255, 255, .14); color: #fff; font-weight: 600; }
+.cotas { background: rgba(255, 255, 255, .06); border-color: transparent; border-radius: 12px; }
+.cotas:hover, .cotas[aria-current="page"] { background: rgba(255, 255, 255, .1); border-color: transparent; text-decoration: none; }
+.cota .d.vd.sobe { background: rgba(255, 69, 58, .9); }
+.cota .d.vd.desce { background: rgba(48, 209, 88, .85); color: #00210B; }
+
+/* Superfícies: um cinza só, cantos de 20px, sem bordas fortes, sem brilho */
+.card, .fato, .grafico, .churras, .tabela, .itens, .aviso, .anuncio, .la-card, .m-datas {
+  background: var(--surface); border: 0; border-radius: var(--raio); box-shadow: none;
+}
+.card, .fato, .grafico, .churras { background: var(--surface); }
+.aviso { border: 1px dashed var(--line-2); background: transparent; }
+.explica { background: var(--surface); border: 0; border-radius: 16px; color: var(--ink); }
+.anuncio { background: transparent; border: 1px solid var(--line); color: var(--counter); }
+.painel { gap: 16px; }
+.painel .card { padding: 24px; gap: 10px; }
+.painel .card .t { font-size: .8rem; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.painel .card .linha { font-size: .9rem; }
+.painel .card .ir { color: var(--accent); font-weight: 500; font-size: .88rem; }
+.card .t { font-weight: 600; letter-spacing: 0; }
+.card .v { font-family: var(--f-display); font-weight: 600; letter-spacing: -.02em; }
+.fato { padding: 16px 18px; }
+.fato .num { font-family: var(--f-display); font-weight: 600; font-size: 1.4rem; letter-spacing: -.02em; }
+
+/* Movimento contido: o cartão só clareia um pouco ao passar o mouse */
+a.card, button.card { transition: background-color .2s ease, transform .2s ease; }
+a.card:hover, button.card:hover, .anima a.card.aparece.visivel:hover { transform: none; background: #232325; border-color: transparent; box-shadow: none; text-decoration: none; }
+a.card:hover .tag, a.card:hover .tag::after, .tag.grande:hover::after { transform: none; animation: none; content: none; }
+a.card:hover .ir { color: var(--accent); text-decoration: none; }
+a.card:active, button.card:active { transform: scale(.985); }
+button.card[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--accent); }
+.anima .aparece { transform: translateY(12px); transition: opacity .6s ease, transform .6s cubic-bezier(.25, .1, .25, 1); }
+.anima .tag.aparece, .anima .bloco > h2.aparece, .anima .titulo-filtro.aparece { transform: translateY(8px); }
+.anima .tag.aparece.visivel { animation: none; }
+.anima .visivel .d.sobe, .anima .visivel .sobe > .d, .anima .visivel .selo-var.sobe,
+.anima .visivel .d.desce, .anima .visivel .selo-var.desce { animation: none; }
+.anima main { animation-duration: .4s; }
+
+/* Etiqueta de preço: o amarelo continua, sem sombra */
+.tag { box-shadow: none; padding: 9px 18px 9px 22px; }
+.tag .val { font-family: var(--f-display); font-weight: 700; letter-spacing: -.02em; }
+.tag .lbl { font-weight: 600; letter-spacing: .02em; }
+.tag .selo-var.sobe { background: #D70015; }
+.tag .selo-var.desce { background: #248A3D; }
+
+/* Controles no padrão do sistema */
+select, .escolha-btn { background-color: var(--surface); border: 0; color: var(--ink); }
+.escolha-btn { min-height: 44px; }
+.escolha-btn:hover, select:hover { background-color: #2C2C2E; border: 0; }
+.escolha-ico { color: var(--accent); }
+.seg { background: var(--surface); border: 0; padding: 2px; border-radius: 10px; }
+.seg button { border-radius: 8px; font-weight: 500; color: var(--ink); }
+.seg button[aria-pressed="true"] { background: #636366; color: #fff; box-shadow: 0 3px 8px rgba(0, 0, 0, .25); }
+.m-datas .atalhos button, .m-datas input[type="date"] { border: 0; background: var(--surface-2); }
+.escolha-painel { background: rgba(28, 28, 30, .92); border: 1px solid rgba(255, 255, 255, .08); backdrop-filter: blur(30px); -webkit-backdrop-filter: blur(30px); border-radius: 22px; }
+.escolha-itens button { background: var(--surface-2); border: 0; border-radius: 12px; }
+.escolha-itens button:hover { background: #3A3A3C; }
+.escolha-itens button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.escolha-busca { background: var(--surface-2); border: 0; }
+.escolha-busca:focus { outline: 2px solid var(--accent); }
+
+/* Tabelas e listas: linhas finas */
+th { font-size: .72rem; font-weight: 600; letter-spacing: .02em; text-transform: none; color: var(--muted); border-bottom: 1px solid var(--line-2); }
+td { border-bottom: 1px solid var(--line); }
+tbody tr:hover td { background: rgba(255, 255, 255, .03); }
+tr.total td { background: rgba(255, 214, 10, .08); border-top: 1px solid rgba(255, 214, 10, .3); }
+.item { border-bottom: 1px solid var(--line); }
+.item:hover, .item[aria-pressed="true"] { background: rgba(255, 255, 255, .04); }
+.item .barra { background: var(--tag); opacity: .7; }
+.selo { background: var(--warn-bg); color: var(--warn); font-weight: 600; }
+.chips li { border: 0; background: var(--surface-2); color: var(--ink); }
+.grafico .cab h3, .grafico h3 { font-size: 1.05rem; }
+
+/* Rodapé */
+.rodape-site { border-top: 1px solid rgba(255, 255, 255, .08); }
+.rodape-site .wrap { font-size: .78rem; padding-block: 28px 40px; }
+.rodape-site a { color: rgba(245, 245, 247, .72); }
+.rodape-site a:hover { color: #fff; }
+.rodape-site a.destaque { color: var(--ink); font-weight: 600; }
+
+/* Desenhos nos cartões continuam, um pouco menores e mais discretos */
+.ico-card { opacity: 1; }
+
+@media (max-width: 860px) {
+  main { padding-block: 28px 72px; gap: 48px; }
+  .painel .card { padding: 20px; }
+  .wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+}
