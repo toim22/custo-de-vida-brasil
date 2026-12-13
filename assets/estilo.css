@@ -670,3 +670,6 @@ tr.total td { background: rgba(255, 214, 10, .08); border-top: 1px solid rgba(25
   .painel .card { padding: 20px; }
   .wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
 }
+/* preço em reais nunca quebra em duas linhas */
+td.r { white-space: nowrap; }
+@media (max-width: 560px) { #avulsos td:nth-child(2), #avulsos + * { font-size: .8rem; } th, td { padding: 8px 6px; } }
