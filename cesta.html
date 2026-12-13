@@ -104,7 +104,8 @@ document.addEventListener("DOMContentLoaded", function () {
       tb.innerHTML = Object.keys(av.itens).map(function (k) {
         var s = av.series[k]; if (!s) return "";
         var loc = s[local] ? local : "BR"; var u = C.ultimo(s[loc]);
-        return "<tr><td>" + av.itens[k].nome + (loc !== local ? ' <span class="muted">(Brasil)</span>' : "") + '</td><td class="muted">' + av.itens[k].unidade + '</td><td class="r">' + (u ? C.brl(u[1], 2) : "—") + '</td><td class="r">' + C.variacao(C.variacao12(s[loc])) + "</td></tr>";
+        var fora = av.itens[k].fora_da_cesta_desde ? ' <span class="muted small">(fora da cesta básica a partir de ' + C.data(av.itens[k].fora_da_cesta_desde) + ')</span>' : "";
+        return "<tr><td>" + av.itens[k].nome + (loc !== local ? ' <span class="muted">(Brasil)</span>' : "") + fora + '</td><td class="muted">' + av.itens[k].unidade + '</td><td class="r">' + (u ? C.brl(u[1], 2) : "—") + '</td><td class="r">' + C.variacao(C.variacao12(s[loc])) + "</td></tr>";
       }).join("");
       document.getElementById("avulsos-nota").textContent = "Mês de referência: " + C.data(av.atualizado) + ". " + (av.ancora_provisoria ? "Os preços de referência ainda são provisórios e serão substituídos por preços conferidos em supermercados." : "");
     }

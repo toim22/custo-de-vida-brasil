@@ -67,7 +67,7 @@ def calcular():
         "fonte": "Estimativa própria: preço de partida + variação mensal do IPCA (IBGE)",
         "mes_ancora": ancora,
         "ancora_provisoria": cfg.get("ancora_provisoria", False),
-        "itens": {k: {"nome": v["nome"], "unidade": v["unidade"], "ipca": (ipca["categorias"].get(k) or {}).get("nome_ibge")} for k, v in cfg["avulsos"].items()},
+        "itens": {k: {"nome": v["nome"], "unidade": v["unidade"], "ipca": (ipca["categorias"].get(k) or {}).get("nome_ibge"), **({"fora_da_cesta_desde": v["desde_cesta"]} if v.get("desde_cesta") else {})} for k, v in cfg["avulsos"].items()},
         "series": {k: {loc: sorted([[m, round(p, 2)] for m, p in pts.items()]) for loc, pts in precos[k].items()} for k in cfg["avulsos"] if k in precos},
     }
     avulsos["atualizado"] = ipca.get("atualizado")
