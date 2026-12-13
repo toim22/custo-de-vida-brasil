@@ -11,38 +11,73 @@
 <link rel="stylesheet" href="assets/estilo.css?v=20261118-desenhos">
 <script src="assets/app.js?v=20261118-desenhos" defer></script>
 <style>
-  .aumentos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-  .aumento { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--up); border-radius: 10px; padding: 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
-  .aumento .topo-card { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: space-between; }
-  .aumento .quando { font-family: var(--f-mono); font-size: .78rem; color: var(--muted); }
-  .aumento h3 { font-size: 1.12rem; display: flex; gap: 8px; align-items: baseline; }
-  .aumento h3 .seta { color: var(--up); font-size: .9em; }
-  .aumento .imp { font-size: .78rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-  .aumento .valores { font-size: .92rem; }
-  .aumento .efeito { font-size: .88rem; color: #CDD3D0; border-top: 1px solid var(--line); padding-top: 10px; }
-  .aumento .efeito b { color: var(--ink); }
-  .aumento .pe { font-size: .75rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; }
-  .aumento .pe a { color: var(--muted); }
-  .st { display: inline-block; font-size: .7rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
-  .st.vigor { background: #3A1414; color: var(--up); }
-  .st.tramitando { background: var(--warn-bg); color: var(--warn); }
-  .st.anunciado { background: #3A1414; color: #FCA5A5; border: 1px dashed var(--up); }
-  .st.proposto { background: var(--surface-2); color: var(--ink); border: 1px dashed var(--muted); }
-  .aumento .apelido { font-family: var(--f-display); font-size: .95rem; font-weight: 800; color: var(--tag); }
-  .aumento.fraco { border-left-color: #7A3434; }
-  .st.debate { background: var(--surface-2); color: var(--muted); border: 1px solid var(--line); }
-  .resumo-imp { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: .9rem; color: var(--muted); }
-  .resumo-imp b { font-family: var(--f-mono); color: var(--ink); font-size: 1.15rem; margin-right: 4px; }
-  .resumo-imp b.sobe { color: var(--up); }
-  .radar { display: grid; gap: 14px; }
-  .radar h2 { font-size: 1.15rem; }
-  .radar .aviso-radar { font-size: .85rem; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; padding: 10px 12px; }
-  .radar ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-  .radar li { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 4px; min-width: 0; }
+  /* Cartões pequenos de cada medida; o cartão abre uma janela na frente da página com tudo */
+  .imp-resumo { display: flex; flex-wrap: wrap; gap: 8px; }
+  .imp-resumo a { display: inline-flex; align-items: baseline; gap: 6px; padding: 7px 14px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: .88rem; font-weight: 600; }
+  .imp-resumo a b { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+  .imp-resumo a:hover { border-color: var(--line-2, var(--muted)); }
+  #cats { display: grid; gap: 48px; }
+  .imp-cat { display: grid; gap: 14px; scroll-margin-top: 90px; }
+  .imp-cat > header { display: grid; gap: 4px; }
+  .imp-cat h2 { display: flex; align-items: baseline; gap: 10px; }
+  .imp-cat h2 .qt { font-family: var(--f-mono); font-size: .9rem; font-weight: 600; color: var(--muted); }
+  .imp-data { font-size: .78rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-top: 6px; }
+  .imp-grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .imp-card { font: inherit; color: var(--ink); text-align: left; cursor: pointer; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 12px; align-content: start; min-width: 0;
+    padding: 14px; border-radius: var(--raio, 14px); background: var(--surface); border: 1px solid var(--line); transition: transform .2s ease, border-color .2s ease, background .2s ease; }
+  .imp-card:hover { border-color: var(--line-2, var(--muted)); transform: translateY(-2px); }
+  .imp-card:active { transform: scale(.98); }
+  .imp-card img { grid-row: span 3; width: 44px; height: 44px; }
+  .imp-card .ap { font-size: .74rem; font-weight: 700; color: var(--tag); }
+  .imp-card h3 { font-size: 1rem; line-height: 1.25; }
+  .imp-card h3 .seta { color: var(--up); font-size: .8em; margin-right: 4px; }
+  .imp-card .res { font-size: .86rem; color: var(--muted); line-height: 1.4; }
+  .imp-card .pe { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; margin-top: 6px; font-size: .74rem; color: var(--muted); }
+  .st { display: inline-block; font-size: .72rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+  .st.vigor { background: rgba(248,113,113,.16); color: var(--up); }
+  .st.comeca { background: rgba(255,210,63,.14); color: var(--tag); }
+  .st.tramite { background: rgba(251,191,36,.12); color: var(--warn); }
+  .st.proposto { background: rgba(255,255,255,.07); color: var(--ink); }
+  .imp-card.proposto h3 .seta { opacity: .55; }
+
+  /* Janela na frente da página */
+  dialog.imp-janela { width: min(620px, calc(100% - 24px)); max-height: min(86vh, 900px); padding: 0; border: 1px solid var(--line-2, var(--line)); border-radius: 22px; background: var(--surface); color: var(--ink); box-shadow: 0 30px 90px -20px rgba(0,0,0,.95); overflow: hidden; }
+  dialog.imp-janela::backdrop { background: rgba(0,0,0,.6); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+  dialog.imp-janela[open] { animation: janela .28s cubic-bezier(.2,.8,.2,1); }
+  @keyframes janela { from { opacity: 0; transform: translateY(16px) scale(.98); } to { opacity: 1; transform: none; } }
+  .imp-janela .corpo { max-height: min(86vh, 900px); overflow-y: auto; overscroll-behavior: contain; padding: 22px 22px 24px; display: grid; gap: 14px; }
+  .imp-janela .cab { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 4px 14px; align-items: start; }
+  .imp-janela .cab img { width: 56px; height: 56px; grid-row: span 3; }
+  .imp-janela .cab h2 { font-size: 1.35rem; }
+  .imp-janela .fechar { grid-column: 3; grid-row: 1; font: inherit; font-size: 1.1rem; line-height: 1; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.08); color: var(--ink); cursor: pointer; }
+  .imp-janela .fechar:hover { background: rgba(255,255,255,.14); }
+  .imp-janela .imp { font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .imp-janela .linha-st { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: .8rem; color: var(--muted); }
+  .imp-janela h4 { margin: 0 0 4px; font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  .imp-janela .bloco-j { background: var(--surface-2); border-radius: 14px; padding: 12px 14px; font-size: .95rem; line-height: 1.5; }
+  .imp-janela .bloco-j.bolso { background: rgba(248,113,113,.08); }
+  .imp-janela .fontes { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .82rem; }
+  .imp-janela .fontes a { color: var(--accent); }
+  .imp-janela .inst { font-size: .82rem; color: var(--muted); }
+  html.janela-aberta, html.janela-aberta body { overflow: hidden; }
+
+  /* Achados automáticos (não conferidos) */
+  .radar { display: grid; gap: 12px; }
+  .radar .aviso-radar { font-size: .85rem; color: var(--muted); }
+  .radar details { background: var(--surface); border: 1px solid var(--line); border-radius: var(--raio, 14px); padding: 12px 14px; }
+  .radar summary { cursor: pointer; font-weight: 700; }
+  .radar ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; }
+  .radar li { display: grid; gap: 2px; min-width: 0; border-top: 1px solid var(--line); padding-top: 10px; }
   .radar li .quando { font-family: var(--f-mono); font-size: .74rem; color: var(--muted); }
   .radar li a { color: var(--ink); overflow-wrap: anywhere; }
-  .radar li .ementa { font-size: .88rem; color: #CDD3D0; }
-  .radar .novo { font-size: .68rem; font-weight: 700; color: #000; background: var(--tag); border-radius: 999px; padding: 1px 7px; margin-left: 6px; }
+  .radar li .ementa { font-size: .86rem; color: var(--muted); }
+  .radar .novo { font-size: .66rem; font-weight: 700; color: #000; background: var(--tag); border-radius: 999px; padding: 1px 7px; margin-left: 6px; }
+  @media (max-width: 560px) {
+    .imp-grade { grid-template-columns: 1fr; }
+    .imp-janela .corpo { padding: 18px 16px 20px; }
+    dialog.imp-janela { width: calc(100% - 16px); }
+  }
+  @media (prefers-reduced-motion: reduce) { dialog.imp-janela[open] { animation: none; } .imp-card:hover { transform: none; } }
 </style>
 </head>
 <body>
@@ -50,79 +85,131 @@
   <section class="bloco">
     <span class="eyebrow">Desde o 2º turno · 25/10/2026</span>
     <h1>Aumentos de impostos</h1>
-    <p class="read muted">Todo imposto que subiu, foi criado ou foi proposto depois da eleição, principalmente os federais. A lista é conferida à mão; no fim da página ficam os achados automáticos de cada dia. Cada cartão diz qual imposto (com o nome popular, quando tem), quanto muda e como chega no seu bolso.</p>
-    <div class="resumo-imp" id="resumo"></div>
+    <p class="read muted">Todo imposto que subiu, foi criado ou foi proposto depois da eleição. Toque num cartão para ver os valores, o efeito no seu bolso e as fontes.</p>
+    <nav class="imp-resumo" id="resumo" aria-label="Categorias"></nav>
   </section>
 
-  <section class="bloco">
-    <div class="aumentos" id="lista"><p class="aviso">Carregando…</p></div>
-    <p class="small" id="nota"></p>
-  </section>
+  <div id="cats"><p class="aviso">Carregando…</p></div>
 
   <section class="bloco radar" id="radar" hidden>
-    <h2>No radar: achados automáticos</h2>
-    <p class="aviso-radar">Duas vezes por dia, o site procura projetos novos sobre impostos na Câmara e no Senado e notícias em veículos conhecidos. <b>O que aparece aqui ainda não foi conferido</b> e pode não ser aumento. Só vira cartão acima depois de checado.</p>
-    <div id="radar-projetos"></div>
-    <div id="radar-noticias"></div>
+    <h2>Achados automáticos</h2>
+    <p class="aviso-radar">Duas vezes por dia o site procura projetos sobre impostos na Câmara e no Senado e notícias em veículos conhecidos. <b>Isto ainda não foi conferido</b> e pode não ser aumento. Só vira cartão depois de checado.</p>
+    <div id="radar-listas"></div>
     <p class="small" id="radar-nota"></p>
   </section>
 
-  <section class="bloco">
-    <p class="small read"><b>Situação:</b> <span class="st vigor">Em vigor</span> já foi publicado e vale (ou tem data marcada). <span class="st tramitando">Aprovado no Senado</span> ainda precisa passar pela Câmara e pela sanção. <span class="st anunciado">Começa em 2027</span> já está previsto em lei, mas a cobrança ainda não começou. <span class="st debate">Em definição</span> o valor ainda vai ser decidido. <span class="st proposto">Proposto</span> projeto apresentado no Congresso, sem votação. Só entram fatos publicados em ato oficial ou noticiados por mais de uma fonte; boatos e "o governo estuda" ficam de fora.</p>
-  </section>
+  <p class="small read" id="nota"></p>
 
   <div class="anuncio" role="complementary" aria-label="Publicidade"><div><b>Publicidade</b>Espaço para parceiros</div></div>
 </main>
+
+<dialog class="imp-janela" id="janela" aria-labelledby="j-titulo"><div class="corpo" id="j-corpo"></div></dialog>
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   var C = window.CVB;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function dataBR(iso) { var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+  var MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+  function dataExtenso(iso) { var p = iso.split("-"); return (+p[2] === 1 ? "1º" : +p[2]) + " de " + MESES[+p[1] - 1] + " de " + p[0]; }
+  function idDe(i) { return i.titulo.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+  function selo(i) {
+    var txt = i.categoria === "vigor" ? (i.status || "Em vigor") : i.categoria === "comeca" ? "Começa em " + dataBR(i.comeca_em) : i.categoria === "tramite" ? (i.etapa || "Em trâmite") : (i.status || "Apresentado");
+    return '<span class="st ' + esc(i.categoria) + '">' + esc(txt) + "</span>";
+  }
+  function desenho(i) { return '<img src="assets/desenhos/' + esc(i.desenho || "imposto") + '.svg" alt="" width="44" height="44" decoding="async">'; }
+
   C.carregar("aumentos-impostos").then(function (d) {
-    var lista = document.getElementById("lista");
-    if (!d || !d.itens || !d.itens.length) { lista.innerHTML = '<p class="aviso">Nenhum aumento registrado ainda.</p>'; return; }
-    var ordem = { vigor: 0, anunciado: 0, tramitando: 1, debate: 1, proposto: 2 };
-    var itens = d.itens.slice().sort(function (a, b) { return (ordem[a.status_tipo] - ordem[b.status_tipo]) || (a.data < b.data ? 1 : -1); });
-    var conta = function (tipos) { return itens.filter(function (i) { return tipos.indexOf(i.status_tipo) > -1; }).length; };
-    document.getElementById("resumo").innerHTML =
-      '<span><b class="sobe">▲ ' + itens.length + "</b>medidas registradas</span>" +
-      "<span><b>" + conta(["vigor", "anunciado"]) + "</b>já publicadas ou com data</span>" +
-      "<span><b>" + conta(["tramitando", "debate"]) + "</b>em votação ou definição</span>" +
-      "<span><b>" + conta(["proposto"]) + "</b>só propostas</span>";
-    lista.innerHTML = itens.map(function (i) {
-      return '<article class="aumento' + (i.status_tipo === "proposto" ? " fraco" : "") + '">' +
-        '<div class="topo-card"><span class="quando">' + dataBR(i.data) + " · " + esc(i.esfera) + '</span><span class="st ' + esc(i.status_tipo) + '">' + esc(i.status) + "</span></div>" +
-        (i.apelido ? '<span class="apelido">“' + esc(i.apelido) + '”</span>' : "") +
+    var caixa = document.getElementById("cats");
+    if (!d || !d.itens || !d.itens.length) { caixa.innerHTML = '<p class="aviso">Nenhum aumento registrado ainda.</p>'; return; }
+    var porId = {};
+    d.itens.forEach(function (i) { i.id = idDe(i); porId[i.id] = i; });
+
+    function cartao(i) {
+      return '<button type="button" class="imp-card ' + esc(i.categoria) + '" data-id="' + esc(i.id) + '" aria-haspopup="dialog">' + desenho(i) +
+        (i.apelido ? '<span class="ap">“' + esc(i.apelido) + '”</span>' : "") +
         '<h3><span class="seta" aria-hidden="true">▲</span>' + esc(i.titulo) + "</h3>" +
-        '<span class="imp">' + esc(i.imposto) + "</span>" +
-        '<p class="valores">' + esc(i.valores) + "</p>" +
-        '<p class="efeito"><b>No seu bolso:</b> ' + esc(i.efeito) + "</p>" +
-        '<div class="pe"><span>' + esc(i.instrumento) + "</span>" +
-        i.fontes.map(function (f) { return '<a href="' + esc(f[1]) + '" target="_blank" rel="noopener">' + esc(f[0]) + "</a>"; }).join("") +
-        "</div></article>";
-    }).join("");
+        '<span class="res">' + esc(i.resumo) + "</span>" +
+        '<span class="pe">' + (i.categoria === "comeca" ? "" : selo(i)) + "<span>" + esc(i.esfera) + "</span></span></button>";
+    }
+
+    var cats = d.categorias || [{ id: "vigor", nome: "Em vigor" }, { id: "comeca", nome: "Começa em" }, { id: "tramite", nome: "Em trâmite" }, { id: "proposto", nome: "Projetos apresentados no Congresso" }];
+    var html = "", resumo = "";
+    cats.forEach(function (c) {
+      var lista = d.itens.filter(function (i) { return i.categoria === c.id; });
+      if (!lista.length) return;
+      resumo += '<a href="#cat-' + c.id + '"><b>' + lista.length + "</b>" + esc(c.nome) + "</a>";
+      var corpo;
+      if (c.id === "comeca") {
+        lista.sort(function (a, b) { return a.comeca_em < b.comeca_em ? -1 : a.comeca_em > b.comeca_em ? 1 : (a.data < b.data ? 1 : -1); });
+        var datas = [];
+        lista.forEach(function (i) { if (datas.indexOf(i.comeca_em) < 0) datas.push(i.comeca_em); });
+        corpo = datas.map(function (dt) {
+          return '<p class="imp-data">' + dataExtenso(dt) + '</p><div class="imp-grade">' + lista.filter(function (i) { return i.comeca_em === dt; }).map(cartao).join("") + "</div>";
+        }).join("");
+      } else {
+        lista.sort(function (a, b) { return a.data < b.data ? 1 : -1; });
+        corpo = '<div class="imp-grade">' + lista.map(cartao).join("") + "</div>";
+      }
+      html += '<section class="bloco imp-cat" id="cat-' + c.id + '"><header><h2>' + esc(c.nome) + ' <span class="qt">' + lista.length + "</span></h2>" +
+        (c.texto ? '<p class="small">' + esc(c.texto) + "</p>" : "") + "</header>" + corpo + "</section>";
+    });
+    caixa.innerHTML = html;
+    document.getElementById("resumo").innerHTML = resumo;
     document.getElementById("nota").textContent = "Atualizado em " + dataBR(d.atualizado) + ". " + (d.nota || "");
+
+    // Janela com tudo sobre a medida
+    var jan = document.getElementById("janela"), corpo = document.getElementById("j-corpo"), voltarPara = null;
+    function abrir(id, semHistorico) {
+      var i = porId[id]; if (!i) return;
+      corpo.innerHTML =
+        '<div class="cab">' + desenho(i).replace('width="44" height="44"', 'width="56" height="56"') +
+        (i.apelido ? '<span class="ap" style="color:var(--tag);font-weight:700;font-size:.8rem">“' + esc(i.apelido) + '”</span>' : "") +
+        '<h2 id="j-titulo">' + esc(i.titulo) + "</h2>" +
+        '<span class="imp">' + esc(i.imposto) + "</span>" +
+        '<button type="button" class="fechar" aria-label="Fechar">✕</button></div>' +
+        '<div class="linha-st">' + selo(i) + "<span>" + esc(i.esfera) + "</span><span>Registrado em " + dataBR(i.data) + "</span></div>" +
+        '<div class="bloco-j"><h4>O que muda</h4>' + esc(i.valores) + "</div>" +
+        '<div class="bloco-j bolso"><h4>No seu bolso</h4>' + esc(i.efeito) + "</div>" +
+        '<p class="inst">' + esc(i.instrumento) + "</p>" +
+        '<div class="fontes"><b>Fontes:</b>' + (i.fontes || []).map(function (f) { return '<a href="' + esc(f[1]) + '" target="_blank" rel="noopener">' + esc(f[0]) + "</a>"; }).join("") + "</div>";
+      corpo.scrollTop = 0;
+      if (!jan.open) { jan.showModal(); document.documentElement.classList.add("janela-aberta"); }
+      if (!semHistorico) history.replaceState(null, "", "#" + id);
+    }
+    function fechar() { if (jan.open) jan.close(); }
+    jan.addEventListener("close", function () {
+      document.documentElement.classList.remove("janela-aberta");
+      if (location.hash && porId[location.hash.slice(1)]) history.replaceState(null, "", location.pathname + location.search);
+      if (voltarPara) { voltarPara.focus(); voltarPara = null; }
+    });
+    jan.addEventListener("click", function (e) { if (e.target === jan || e.target.closest(".fechar")) fechar(); });
+    caixa.addEventListener("click", function (e) {
+      var b = e.target.closest(".imp-card"); if (!b) return;
+      voltarPara = b; abrir(b.dataset.id);
+    });
+    if (location.hash && porId[location.hash.slice(1)]) abrir(location.hash.slice(1), true);
   });
 
   C.carregar("impostos-radar").then(function (r) {
     if (!r) return;
     var hoje = r.atualizado ? r.atualizado.slice(0, 10) : "";
     var novo = function (i) { return i.visto_em && i.visto_em >= hoje ? '<span class="novo">novo</span>' : ""; };
-    var proj = (r.projetos || []).filter(function (p) { return !p.ja_nos_cartoes; });
+    var vistos = {};
+    var proj = (r.projetos || []).filter(function (p) { if (p.ja_nos_cartoes || vistos[p.numero]) return false; vistos[p.numero] = 1; return true; });
     var nots = r.noticias || [];
     if (!proj.length && !nots.length) return;
-    if (proj.length) document.getElementById("radar-projetos").innerHTML =
-      '<h3 class="small">Projetos apresentados no Congresso</h3><ul>' + proj.map(function (p) {
-        return '<li><span class="quando">' + dataBR(p.data) + " · " + esc(p.casa) + (p.autor ? " · " + esc(p.autor) : "") + "</span>" +
-          '<span><a href="' + esc(p.link) + '" target="_blank" rel="noopener"><b>' + esc(p.numero) + "</b></a>" + novo(p) + "</span>" +
-          '<span class="ementa">' + esc(p.ementa) + "</span></li>";
-      }).join("") + "</ul>";
-    if (nots.length) document.getElementById("radar-noticias").innerHTML =
-      '<h3 class="small">Na imprensa</h3><ul>' + nots.map(function (n) {
-        return '<li><span class="quando">' + dataBR(n.data) + " · " + esc(n.fonte) + "</span>" +
-          '<span><a href="' + esc(n.link) + '" target="_blank" rel="nofollow noopener">' + esc(n.titulo) + "</a>" + novo(n) + "</span></li>";
-      }).join("") + "</ul>";
+    var h = "";
+    if (nots.length) h += "<details><summary>Na imprensa (" + nots.length + ")</summary><ul>" + nots.map(function (n) {
+      return '<li><span class="quando">' + dataBR(n.data) + " · " + esc(n.fonte) + "</span>" +
+        '<span><a href="' + esc(n.link) + '" target="_blank" rel="nofollow noopener">' + esc(n.titulo) + "</a>" + novo(n) + "</span></li>";
+    }).join("") + "</ul></details>";
+    if (proj.length) h += "<details><summary>Projetos achados na Câmara e no Senado (" + proj.length + ")</summary><ul>" + proj.map(function (p) {
+      return '<li><span class="quando">' + dataBR(p.data) + " · " + esc(p.casa) + (p.autor ? " · " + esc(p.autor) : "") + "</span>" +
+        '<span><a href="' + esc(p.link) + '" target="_blank" rel="noopener"><b>' + esc(p.numero) + "</b></a>" + novo(p) + "</span>" +
+        '<span class="ementa">' + esc(p.ementa) + "</span></li>";
+    }).join("") + "</ul></details>";
+    document.getElementById("radar-listas").innerHTML = h;
     document.getElementById("radar-nota").textContent = "Busca automática feita em " + dataBR(hoje) + ". Fontes: dados abertos da Câmara e do Senado, Google Notícias.";
     document.getElementById("radar").hidden = false;
   });
