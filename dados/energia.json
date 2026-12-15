@@ -1,7 +1,7 @@
 {
  "fonte": "ANEEL — tarifas homologadas das distribuidoras e bandeiras tarifárias (dados abertos)",
  "fonte_url": "https://dadosabertos.aneel.gov.br/dataset/tarifas-distribuidoras-energia-eletrica",
- "copia_aneel": "2026-12-13",
+ "copia_aneel": "2026-12-15",
  "aneel_ao_vivo": true,
  "kwh_mes": 160,
  "pis_cofins": 0.05,
@@ -238,6 +238,11 @@
   ],
   [
    "2026-11",
+   "Verde",
+   0.0
+  ],
+  [
+   "2026-12",
    "Verde",
    0.0
   ]

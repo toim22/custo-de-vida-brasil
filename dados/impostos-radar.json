@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-13T23:54Z",
+ "atualizado": "2026-12-15T05:16Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "camara-2665046",
+   "casa": "Câmara",
+   "numero": "PL 6.266/2026",
+   "data": "2026-12-14",
+   "ementa": "Institui a Letra de Crédito para Seguro Rural (LCSR), estabelece normas para sua emissão, tributação e aplicação no financiamento de prêmios de seguro rural e de investimentos de prevenção, mitigação e adaptação a riscos climáticos, e altera as Leis nº 11.076, de 30 de dezembro de 2004, e nº 8.171, de 17 de janeiro de 1991.",
+   "autor": "Sergio Souza (MDB-PR)",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665046",
+   "visto_em": "2026-12-15",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "senado-176914",
    "casa": "Senado",
@@ -226,6 +237,24 @@
  ],
  "noticias": [
   {
+   "id": "n--brasil-perdeu-a-chance-de-fazer-uma-reforma-tributaria-melhor-diz-latif",
+   "titulo": "'Brasil perdeu a chance de fazer uma reforma tributária melhor', diz Latif",
+   "fonte": "Band",
+   "data": "2026-12-14",
+   "hora": "07:00",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGRTVFR3dXBRX0szd3lMLTlkNXhRNmc5T3dUQjExRXZ3c2NoZ3R5ZDFPVk1KaHA5M2MxdVlOazNkTVdBTmZJUTdmWmRGVXZ5WVZMbm9YY2xMNUp5LWkxT0JRTTk0SWd2Qk9lQlRDYjRHVldBT1Z4RndVRmlOaG5qeWhyRm9zRDJYbjIwV0tvT3BsMUJqQlEtMVktaDEwOVlOcExJeTlfMA?oc=5",
+   "visto_em": "2026-12-15"
+  },
+  {
+   "id": "n-reforma-tributaria-nova-aliquota-de-cbs-vai-de-3-15-a-10-50-entenda-impacto-por-",
+   "titulo": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
+   "fonte": "O GLOBO",
+   "data": "2026-12-14",
+   "hora": "04:00",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm5McHVTYnc1b1BIVWZDTXFncXVGakhoQ3E5ZEdubGJtMHpfWkwyZmtDMmhiZWFzZ0d4TVU2enAtYXZHSWQ2S3RqenMwekdUUnNjYU9Id09nU2JERnIzTXVveWlzM1hVQkdiM1B5OXp0ajBqV0tTXy10MTJ0MFJZaTNFTWQ5aTNGVzNCb3hJcFRUaE4temFlNHNsd0xJc2JBUFN0OU56dWdqLW9kbFBDYzZnQWPSAcMBQVVfeXFMTkhTTVJqei1EQUdEMnVLS19nM1FKd2xGTi1kcXhPclJRa1hYb2hsN2pOeUtYaERnM1ZIeDlKZkltQkQ3aTJsSkIyU2g0Q2JfSzhqcWt4V1VZLTRiOEpLTDRSTU5OSnFyZG54aDJpZUl5QkI2QmJDU2VCOERCZV9tS0R4am45T2dLbW5tSUpyOWZRYjJlWHlXYVJySm1VakpPX20wWHFCYm9iSmF1OVdPVjd3RHBjZldUTVFoZWRIOUFmemxn?oc=5",
+   "visto_em": "2026-12-15"
+  },
+  {
    "id": "n-uber-ameaca-aumentar-preco-das-corridas-apos-taxacao-das-big-techs-entenda-o-que",
    "titulo": "Uber ameaça aumentar preço das corridas após taxação das big techs; entenda o que está em jogo",
    "fonte": "Revista Fórum",
@@ -251,6 +280,15 @@
    "hora": "21:53",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1N2S1RySUt1S3EzbHp3VnR6MlY4UFl4aWVyX3dqdjM4TGVETE5LWW4xNV96cVg5UEN2eDFwcDBGODF2cVp1VmVpMDdVNFdlZDUzaXVFLW5tTmRQTC1FMkhPRzZZRW0wX25CaE1WOE10Q2luZ3RrRzRrYWFHbmtLdHEyYXB0R3hxd0p5VVo5b1RIZlZqWm9YVW44SFlyMTVTRjQyRmc4bFlHQQ?oc=5",
    "visto_em": "2026-12-12"
+  },
+  {
+   "id": "n-novo-imposto-sobre-big-techs-aprovado-precos-de-servicos-digitais-devem-subir",
+   "titulo": "Novo imposto sobre big techs aprovado: preços de serviços digitais devem subir",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-11",
+   "hora": "21:16",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaW5jZ293QWhKdHFUMFA3dWtWX2ZFdmRCcjJVajhWRDYzWTIxOWhKNDlINWhfcjRFRFpJSldXVEg0UnVlaEtXY1pvbW9mVkV1VWh4QlJPd1pXdDZldVRqTk9xam1ya2MxRF9ZOENNb3ZRM0F5WDZYcm14dER2em9NQ3BSY2VyRTQ4N0JUNENQdEFBVE1CUEo1Z3lWQ1EzcFVmQkQzZG1DLWlCRE9kVUNCUjVkd3M1bmRJ?oc=5",
+   "visto_em": "2026-12-15"
   },
   {
    "id": "n-congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-g",
@@ -307,6 +345,15 @@
    "visto_em": "2026-12-11"
   },
   {
+   "id": "n-fundos-imobiliarios-e-fiagros-terao-rendimentos-tributados-camara-aprova-propost",
+   "titulo": "Fundos imobiliários e Fiagros terão rendimentos tributados? Câmara aprova proposta",
+   "fonte": "Estadão",
+   "data": "2026-12-11",
+   "hora": "09:38",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV2FCZGZKd3o1bVh2YUxxUmhIdjJZTlE2YWYwSU95cFFDOVh0LV8xTEw5MWxOd1Jndmtic1R3TzBJMnZBQTNTMnlvdEdDRzdadS01N2VZcVc1XzhhMElvT3hrWkNldDVWSDhGVjQzUWY4UkxWWWJEMFdKM3hOVFk0N21lNVd3Y01wM0QtRlkzUUN2X091NnhXaE5QcHVQMS1HUE9oXzFpNUZJSWRxXzJQQzVUQUM1WDNwSGJoMTFURHE2am9heDNrRDVZSm56U2E2V1FLMldB0gHbAUFVX3lxTFBPQXdyT3U2aDJJRnVsZEE3VEtTUW1SM3NtV3o5VnY0LWRjTUNIV19CSThyVEJfZjZ4QVBxbjEzX25Ya1lxTVM4SkRfTzFtRUVwaVlDVjRibVZsaE5XSld5blFidHpGaHA3di1Dd28tbWt1OV96d2djS3NvRlgycjVUZHBZcmhubmFFNXNKQkZzM3VYMFhmVXp0VmVEcGdidDdQZ0JueWxHZU9YenM0RVNXWmxBa3RST0w0cGlPQjBVMl91UUMxS0ZvNkNpNTBycEhzWUFlVWhwanFhSQ?oc=5",
+   "visto_em": "2026-12-15"
+  },
+  {
    "id": "n-reforma-tributaria-eleva-imposto-da-agua-mineral-a-10-5-em-2027-diz-abinam",
    "titulo": "Reforma tributária eleva imposto da água mineral a 10,5% em 2027, diz Abinam",
    "fonte": "Band",
@@ -323,42 +370,6 @@
    "hora": "08:31",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlRCLTlIWU5tUGhYVU5oay1mN3U0LWtrZzE4SmhJN3RrZmRkQzJ3MmZCcEFERVM5M3lZdWJ2QWR4aE5IRENORnB4aU4wa2JRM0xDakZlbHhVTUdIdk9kLXU2QWdEU0xWZGpwR2xEc3k3Q3RtMXdFWDJzSmZaUWNRZklfbnNRLVVuczhvN0tBY0loZExqZm5oaVo2SkVLajVjTzBBSkppOUl2OEl4SHF4Vklhc215ZUtN?oc=5",
    "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-ajuste-fiscal-apos-mudancas-no-senado-camara-aprova-taxacao-de-big-techs-e-banco",
-   "titulo": "Ajuste fiscal: após mudanças no Senado, Câmara aprova taxação de big techs e bancos e avança na PEC do corte de gastos",
-   "fonte": "Brasil de Fato",
-   "data": "2026-12-11",
-   "hora": "08:20",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYjFsQTd5VGhnN000TW9QOHFJQkJNWU5RenczQTF1VVlEcmdUdzBGb2ZINm5JVG9ILVEwaEpiUFN3NHU3c0ZQeWo0MDZHR3ZWZWdPY0FXci04RHI0OVFvSHRDYkt6MWRCOXlqNkR2NVNjLVhxRGJwbWpwcy0zRG9xZHpCNEl6M1lPaU1vb3oxaDZvcW9LOUdWbXFfaWhWTHU5QXE2WDlfbDNNTXFQemsxNnlHcVg3aWwycG5BeFRaX2lmWHJrdWJwbUR3cUZMUnNuM3hRbW85QVNYNE9fNmRsbnlONE9Pbmtqdm51aFJuYWtFUQ?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-reforma-tributaria-governo-e-setor-privado-disputam-calendario-entenda",
-   "titulo": "Reforma tributária: governo e setor privado disputam calendário; entenda",
-   "fonte": "CNN Brasil",
-   "data": "2026-12-11",
-   "hora": "06:43",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOalctODdTUEpOOXVrcWxoWG53am9lZnhvUjN1dkVqUy0wcUw3MFAwVlZiaFE5c1ZLVktGb1BjcUZkOWtCWk1uVXREWFh2S2g5eTlIM2ZaNGdWUlFOM0UwTWRVZXVvWEY3ODNaOGs0V29TeGxjU000aW9xczFiR2NYOVFheTlKVVFaUHJUZnc2QlBaSzl0ME5uOVZjdWdFcXYxY0VkNVRaMUwzdVlKWWpKc0p5UUU4Q0J3YnNEQTc5OExXRFJyRWo3cw?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-camara-aprova-taxacao-de-big-techs-bancos-e-investimentos-texto-vai-a-sancao",
-   "titulo": "Câmara aprova taxação de big techs, bancos e investimentos; texto vai à sanção",
-   "fonte": "Exame",
-   "data": "2026-12-11",
-   "hora": "06:35",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzh0ckNfWkc1aXFueGdmVmdKSmlNVk1PWTV3ZDJNaUp6dzFodHVzalJOb25tb2F6cm10U3dDem55R0R5dTVCYVNJRjllMVN5QjJ3bVFXd1oyODRNalhXVE9kMjMzYjljY1ZpSFlsNWF4T1VLX1hkLWY0dnR3MFZZS1A1enVzWnBTNXpOLU1JSFpoank3NzdkTTVzd05BZEM1d1Y0dg?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-nova-taxacao-impacta-plataformas-digitais-e-big-techs-precos-podem-aumentar-9-",
-   "titulo": "Nova taxação impacta plataformas digitais e big techs; preços podem aumentar 9%",
-   "fonte": "Estadão",
-   "data": "2026-12-11",
-   "hora": "05:30",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWHZva090UmtiSFZucU5NRWJ3Y3NIbWJ5NURqbkQwX25qcFFYLXFhY0hHR3V6MEEwN0cya3pMVXpQTkpCZ1BYaldiRFJJcUpKdkx2anR3MnpqYVU5Y0l2WHU5cGczLVljalNMeXRRVEtzc2dnSmIwR2VtMWFqV0lOdFRKdC1UaUhBemJpUExpOXRBWW9TV213ZzZORktrbjIwVWsycVVTc2NNOHZFcmdmUDUyZ3dUWUlYdFRJdzlPWUHSAcYBQVVfeXFMTzUybm9IejFGVGdrSV9qdjRlSERsNS1IRTI2Wm90aEdHaWwyUndBMzJoajFkd3BHcmxZaU5hLUROc0Q2SS1fQmdkQ196dWFtQmZXYjNQMWdfRWtQNWNkeUdoeXJnZ3puQl80THJsWmlGblA1Q1ZVcHNtZERBQ0pha1ZIRlJiSHhrS2dtTDdJbkpfdDZBaXVVTVRFalRkV3plN19iRVE4OEFaV0tzcWxlRHhVeEc1Vmc3bHkxNEZHT1F2UXBMMmJ3?oc=5",
-   "visto_em": "2026-12-13"
   }
  ]
 }
