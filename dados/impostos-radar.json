@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T03:46Z",
+ "atualizado": "2026-12-16T18:58Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -248,6 +248,42 @@
  ],
  "noticias": [
   {
+   "id": "n-toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
+   "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-16",
+   "hora": "11:18",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHVLQWxfenU5c3hCd3RtNkhmQWQ5ckhTalN3MzNFWmZrRXRKQjIyMHZuMEU5RGtTM0hINGVPbE5maEZzbDdRREJPQXNwdFltYk85Y0czRzJpdEFMVmwwV2RqbjJvTWNWSnVDWDBKSHlFRm15eDg2QW1tamtQNHlGTTU2Mkp6akZkT2VjdG5fUVM5Q0h3LVVIaXo2NjI3RU9Ka0lOTE8tM0ZvcGlEeWF1VDlmXy1YMEh3Rlg1RXpYMmhVUQ?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs",
+   "titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
+   "fonte": "CNN Brasil",
+   "data": "2026-12-16",
+   "hora": "10:47",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmFsUzNwdU44d1hHaEpxUHZSOENmSEpjVk91S1VUZXZueEJJRklmSlJBUGZYSXo1X1B4U3FRVkIzNDB1cXRzTVlHN2s1MlBEdnBjWU0tcnNTY1NpSFFfc1FyaEZZaklRbTBRWEstOWlJT3ZjcUFXRkxpTDhyNExOV19UUTczaTBSV29sVm9sNWpZUWJuWF9XcXB3NEhESXFQVkRZQ29tRVlLcFpN?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto",
+   "titulo": "Lei que eleva imposto sobre bancos e taxa big techs é sancionada, diz Planalto",
+   "fonte": "InfoMoney",
+   "data": "2026-12-16",
+   "hora": "10:14",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2FvTHhmb2dGMUlaMkRtTUs1S0RRSGJsLWE1a3hnOUw3YXV4TURkN2dZR3dNNVQ0SENMUWJHVmZwSkthaEx2eEJ1NnZJV3RYUnZTVF9KNW1qYmlZVEYydXo1SHlmSDJ6UlExN1M4eGxZVjVIb1JlUlJtQnNfX2tsUm8xWXFfb2Y2WU9fcnNpbkNMMjgwd2drZC1BMzZIdXVnSkQ3QWhsY1VsV3c1Wi1JclpFckM4TlnSAbwBQVVfeXFMTnFRR2p0N0JfeU9RX04yb1ZlclUyaFNCWjVsaXFrdzVJQWk0bGR2UTE0N3JiX3dYT29RUmJhTnFnQ0w0a2VTYjFKakNHSV96ZDJuXzNBcTFNekQwQkYtRnFTeEJScUlIQ2tOaHVlSGJ3SkpSSUdpaWw4VEFkRXkxZURJSWxRWnJWVE8xQVJLZ1VSWUdaYzZUeWNQWmRvdHJoQ05yVE9mN3VqSFM0MjRTTUtBcV9FaENKWmNtaU8?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com",
+   "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+   "fonte": "G1",
+   "data": "2026-12-16",
+   "hora": "09:15",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjJyWkZMZnBuaXBaclFjRzc2NVFFTGg4azBjMXI1TFFMd0lmMms3bE9TamJrQ2pFc2pYTnlDNWF1Z3FGUGMxSlBpelRaLXNaR2RyQThieTQyRXNsdVJvZVdrMlJtUHVLQXBmemNCX05mNEZ0TTFhcUxCOXZIaHVJdnhRZFEzd1lycmNSMFpQc0JydWw3OTBFblAtQzBOdlI2TGV2cV9KOEYxZWRSY1plcU8zUEp2cnNPdkY5RHpVV0VLTEJqckVWZl8tV242STVuQm8wcHk1OThYR1VoNm9CY05Ed2hGRVpqQmUwQ3BlTGlYd9IBgAJBVV95cUxPVXdvdTlTdXpjcDR2Qk9McTlyQ2cxMlc2WEV2d3BUczBYYUxGMUJPczhXa3VlcEMyNGhxakQ4TGw5VFhSZDJjYjJsSkxQeDNJQWRDMWJuVXpuVjJyQ2x1R2VYS0NVNWNtSnFSZkI3dlpBdExzcHNwNEl6VWhKakNtQ3A3aDBpLTRITFZ6eXg1ZmRJTUFsM1VJVXNDZ0lYUE5LNXRSc2xHaVBTMi00VnhHWVVlYU4tcmprTUFjamFtWWh3UWcxd0c3akVSUHdJcXhramdqTU9zQkVkT2QwNnJhVVVmajVINHVHMXJWOVpjZTRmMzJCY2UxNzJMQXhOTUoz?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
    "id": "n-senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil",
    "titulo": "Senado aprova isenção tributária para Fifa realizar Copa Feminina no Brasil",
    "fonte": "CNN Brasil",
@@ -345,42 +381,6 @@
    "hora": "04:00",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFlwTEFtNDhKUkdFU2ZIbGxzT1Y3Vk1TWVBFWHktQVlJN3hPVjlOUzBhSWJENzNBazNZZGMxVU9YSVFQaVFGZ0wzaEp0R3VTZUJmd0p6MzhpdkFORGZHbG1yN29hQUY5Wmxldm00VjlGYXFVNmlncUFvcVUxM0g1RFgwWmlYLWg5VXVsUDNHQUZrY2lldmI3N3NaMHVtOU1WTlF1RUxtTFBsOEY3cnhPUnc0UmlGWmJjUWxOWUdSS2HSAc8BQVVfeXFMUFhRemFiSTVKWUViZ3VGTjFERTBQYzRJTHNCTFNMdWtOUFJWNnQzSUJNSWlJbDNMczlucE1yN19fMDJHcmJXUE1zdUl6U2Q4VERyaEVCZVVkQ2JzV1Q3RnpyR3RHR3dQSkdyeEo2UzZEekZyMVBMSDd5dm9ESUgwc3kzVlc3WlNwM0RobU9FcGZDTk1ETE03elkxX1pjdFBrZFZ5c2luWEltUHEzRlNwSDV5ODJ0V1Z3cW9NYmVBUnl5QUJIX0RrMXZrUTJUdTVZ?oc=5",
    "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-taxacao-das-big-techs-atinge-aplicativos-de-transporte-e-delivery-entenda",
-   "titulo": "Taxação das big techs atinge aplicativos de transporte e delivery; entenda",
-   "fonte": "Band",
-   "data": "2026-12-11",
-   "hora": "21:53",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1N2S1RySUt1S3EzbHp3VnR6MlY4UFl4aWVyX3dqdjM4TGVETE5LWW4xNV96cVg5UEN2eDFwcDBGODF2cVp1VmVpMDdVNFdlZDUzaXVFLW5tTmRQTC1FMkhPRzZZRW0wX25CaE1WOE10Q2luZ3RrRzRrYWFHbmtLdHEyYXB0R3hxd0p5VVo5b1RIZlZqWm9YVW44SFlyMTVTRjQyRmc4bFlHQQ?oc=5",
-   "visto_em": "2026-12-12"
-  },
-  {
-   "id": "n-novo-imposto-sobre-big-techs-aprovado-precos-de-servicos-digitais-devem-subir",
-   "titulo": "Novo imposto sobre big techs aprovado: preços de serviços digitais devem subir",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-11",
-   "hora": "21:16",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaW5jZ293QWhKdHFUMFA3dWtWX2ZFdmRCcjJVajhWRDYzWTIxOWhKNDlINWhfcjRFRFpJSldXVEg0UnVlaEtXY1pvbW9mVkV1VWh4QlJPd1pXdDZldVRqTk9xam1ya2MxRF9ZOENNb3ZRM0F5WDZYcm14dER2em9NQ3BSY2VyRTQ4N0JUNENQdEFBVE1CUEo1Z3lWQ1EzcFVmQkQzZG1DLWlCRE9kVUNCUjVkd3M1bmRJ?oc=5",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "id": "n-congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-g",
-   "titulo": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
-   "fonte": "G1",
-   "data": "2026-12-11",
-   "hora": "17:45",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcF82TkdRc0pzdTVrVExILXdVMTdtZUdHVGJiQnZZWFlSX2VZRDE1NVJ0VThYd25vMGVVMjU3QVo1bVJMMW55LWptTEVmNzhDTTZmci1nbWVUNzVhYjcwOTFnb1dlRklNcVhXamRuUDRtWHBjd2lMcGRkUWlyNkRmbUtWUlZSSjFtclFOZ0lsdDF3aEF6aUNWRktXZEpob3hLN0NYbE14UDdTa3pxX0hRT3NReVFCQUw5NlpZelNKT0NreHpNZ29uREVHWWlzdzdnWVJlcVd2aWoyYUc0Ui1sMTk4SkpvZUFGQ0NLVEtibXluTmJPYXpEdUxBTWNwNWpWbnQ40gGSAkFVX3lxTE5UR1NMcU1qRF9NSzNjUXBRVk9Ba3AzQlNzclQ1TUhCODVDZFZUZ2w0V2R1bUJlRHNqVUVUcGZhLVppRXMtcnhkNkRVLTZPTzlfTE1malQ0SWhqdnZFNmstN0dZWlNpa01oOXVJcDI2NVEtd2N6WTlCb0VRZGNlVlJsT1NFYXZReW5jTjV0U2RkRnUyNU1UUjdNTWd6c2dFek41OEZqQzFtbjRvSlZzMUFkVlZ3MkZFdE9XNGotRHdXc2QyRkNhb3FwWkMybkVHdFdBRzJ5VFlGdFJlWEY3YTR5WkFWekp1S25WYUNvWXl6ai1TTWZQSF8ydG5NOWh1OTVPUkxuamRNLXlPajh5Vm04T0E?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n--taxa-da-internet-novo-imposto-do-governo-lula-deve-encarecer-compras-online-ube",
-   "titulo": "“Taxa da internet”: novo imposto do governo Lula deve encarecer compras online, Uber e delivery",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-11",
-   "hora": "17:15",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpVOEp5dXB1a2RlaW1aT2Q0dVZreFozYzVoaVJ6cDZYS3lBRVY2MzNQZU81ZERPbmNSRFg1bURqTXRmRmtDYWN3eEpiTmZjNWdXV2NBTFo4a3JXREdONnhIaS1qbDVzQkhCN3pCcjNNU2I0RTVqOG5pbjUwdVBZVlVoajQzNGNlY0xoRERLcVcxQWd2?oc=5",
-   "visto_em": "2026-12-12"
   }
  ]
 }
