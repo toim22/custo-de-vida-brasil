@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-15T05:16Z",
+ "atualizado": "2026-12-16T03:46Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "senado-176988",
+   "casa": "Senado",
+   "numero": "PL 5.742/2026",
+   "data": "2026-12-15",
+   "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil.",
+   "autor": "Câmara dos Deputados",
+   "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176988",
+   "visto_em": "2026-12-16",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "camara-2665046",
    "casa": "Câmara",
@@ -237,6 +248,60 @@
  ],
  "noticias": [
   {
+   "id": "n-senado-aprova-isencao-tributaria-para-fifa-realizar-copa-feminina-no-brasil",
+   "titulo": "Senado aprova isenção tributária para Fifa realizar Copa Feminina no Brasil",
+   "fonte": "CNN Brasil",
+   "data": "2026-12-15",
+   "hora": "22:15",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG9aOWhsQ1pDTDFPZkZzajhrUUk2M1pPTHoxUWxoelVTbUZUWDM2cmF5cmI1c0FySTVaVUkta3N2U0VkX3I2ZTVMWTVLNk55S1dYaFNDd0l6RVJQWjVmUlViMXVzSEVVZTZUUkcxTkhBeWU2SDk4dzNKTF93WXh3TFhTMmdtOE9tSEcycnlFaHlubnNhQTdOM18tNzF2LUt4LXY1Z1Yydl93UFVjUGlZY3FTOS0?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027-senado-",
+   "titulo": "Senado aprova isenções tributárias para Copa Feminina de Futebol de 2027 — Senado Notícias",
+   "fonte": "Senado Federal",
+   "data": "2026-12-15",
+   "hora": "21:58",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbUJQa2ZKMm1UQmwtQmhJQTJpbmVXOUEzRjhVUUlKRzlNeGlnbGlwaUxFT3pzT0RZNUtSM2RoWUhRd3ZqQkhSdkJjVTRZckdjdHRPSVVMT0Q2WjNxRFFLc2Y0X1RhVkNyWE52bUt6cmo4ejFxT3BZWXhNajQ2dHRFSlNpYlUxNnpiamRFRU5FaktCOHhzdGNxZGRDOEZRRGdicGsxenktT2oxTkRCLXF3Wkt6OXlUWTdRc0FnSGlhbHE5RnpDNWlVMw?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-cid-gomes-dispara-contra-galipolo-propoe-aumento-de-imposto-e-ataca-bancos",
+   "titulo": "Cid Gomes dispara contra Galípolo, propõe aumento de imposto e ataca bancos",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-15",
+   "hora": "17:08",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVd5ekVwUG9ob0pKbHVqNVVEMnBtMC12QVF6OUxXcTc1eW9ycjcyajNYUDVHby1SMVlsdlVydEpqSWFMRDdKXzZiNC1RcmJ4Q3BRM25qQnMxYUlRTU5Mb0hoelJsY3N3Mng2d2ZCYjBOUEdkcjhaN3ZtUm1VV2hwOEZEWVczajA5eXZYR3lwYnFlSTd3QVJ6QWtBcE9qZWxOb09qZjB4NThsODY0eWQwZkgwV242Qktj?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-banco-do-brasil-bbas3-e-bradesco-bbdc4-podem-receber-presente-inesperado-de-proj",
+   "titulo": "Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos",
+   "fonte": "Seu Dinheiro",
+   "data": "2026-12-15",
+   "hora": "13:33",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbGgxUjNQOEREWDlIQnY2NW0yV2JmOGZnZlk1Q3ZHTFVzY2JGMTZiRlVIMlhTWlVrTC1XOGdSSk84THlWVkJmcEZacEI2WU1TUno5bWM1STRYc1ktVVB3cmxFQ3MwWC1rR2hoZUl4NzIxb010aXZFSmRtTVBDcGZxNzFWSzJpbk1pQS1QdXpwQlR1bkhZdEdjRThKMFcyMHEwckF6eDVuV3Vudm1aMUk1U001Ry1VWDZNUnhvTWtNZVoyamtnbk91akdQOXFHR3lTR3lHYk9lYkZWT0cxc2dFR3A1MmsxTHA5VEVBQ2p5eU9tVU9UZVNJYWJoQ2pMRTEzZDdOeWd5dmZhMGs?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-",
+   "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
+   "fonte": "Agência Gov",
+   "data": "2026-12-15",
+   "hora": "10:55",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0l4Z1JaZUdMXzktVHM0WHMzTjMyaHVfTDRFYjJ1OG1lUmg1cFlmWnVZMHdYb0ptaDlYNW1pQ2otSU5IQjBueWNfeU02Z2tZd0pEMVlxX2NLRFBZamZnLTVlMGlGX01EZExoNk9PaTNabDRjZnVNN2tjck1pQjlyRWR3dm4tVlhSMkxBcU1Qd2F3eFdFZGYwcWZhbVlfR2txdG9Jbzd5dGF6X0tWQjIzb0gxUExyZ1ZOX29FNnRUTG0wNm1ZbGx0clNlU0hIUjBWRWRwSm1ZTWs?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-novo-imposto-pode-tirar-ate-20-do-lucro-do-mercado-livre-diz-btg",
+   "titulo": "Novo imposto pode tirar até 20% do lucro do Mercado Livre, diz BTG",
+   "fonte": "Exame",
+   "data": "2026-12-14",
+   "hora": "11:46",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMG8yQm5udFNXaEUyMS1PR2V2SldtNzJXVHpKOHYtOUlyLUhEck1XNndac2dUUTBNUDhBYmhQcl9Mb2VrZWF3SVZZeDFPZjdnNGMxUTFkYWtqMkx2WlBldTBOYXBlTkt2ZC1td0lDZjlXdDFKMjc2bGdzdUwyZmVGNnE5czlQU1JQakVheXVsN0t4MkpnUWRfNHZUdlFONHI3Ti02dG5uT19rT2poQTd3?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
    "id": "n--brasil-perdeu-a-chance-de-fazer-uma-reforma-tributaria-melhor-diz-latif",
    "titulo": "'Brasil perdeu a chance de fazer uma reforma tributária melhor', diz Latif",
    "fonte": "Band",
@@ -273,6 +338,15 @@
    "visto_em": "2026-12-12"
   },
   {
+   "id": "n-especialistas-veem-risco-de-judicializacao-em-taxa-das-big-techs",
+   "titulo": "Especialistas veem risco de judicialização em taxa das big techs",
+   "fonte": "O GLOBO",
+   "data": "2026-12-12",
+   "hora": "04:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFlwTEFtNDhKUkdFU2ZIbGxzT1Y3Vk1TWVBFWHktQVlJN3hPVjlOUzBhSWJENzNBazNZZGMxVU9YSVFQaVFGZ0wzaEp0R3VTZUJmd0p6MzhpdkFORGZHbG1yN29hQUY5Wmxldm00VjlGYXFVNmlncUFvcVUxM0g1RFgwWmlYLWg5VXVsUDNHQUZrY2lldmI3N3NaMHVtOU1WTlF1RUxtTFBsOEY3cnhPUnc0UmlGWmJjUWxOWUdSS2HSAc8BQVVfeXFMUFhRemFiSTVKWUViZ3VGTjFERTBQYzRJTHNCTFNMdWtOUFJWNnQzSUJNSWlJbDNMczlucE1yN19fMDJHcmJXUE1zdUl6U2Q4VERyaEVCZVVkQ2JzV1Q3RnpyR3RHR3dQSkdyeEo2UzZEekZyMVBMSDd5dm9ESUgwc3kzVlc3WlNwM0RobU9FcGZDTk1ETE03elkxX1pjdFBrZFZ5c2luWEltUHEzRlNwSDV5ODJ0V1Z3cW9NYmVBUnl5QUJIX0RrMXZrUTJUdTVZ?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
    "id": "n-taxacao-das-big-techs-atinge-aplicativos-de-transporte-e-delivery-entenda",
    "titulo": "Taxação das big techs atinge aplicativos de transporte e delivery; entenda",
    "fonte": "Band",
@@ -307,69 +381,6 @@
    "hora": "17:15",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpVOEp5dXB1a2RlaW1aT2Q0dVZreFozYzVoaVJ6cDZYS3lBRVY2MzNQZU81ZERPbmNSRFg1bURqTXRmRmtDYWN3eEpiTmZjNWdXV2NBTFo4a3JXREdONnhIaS1qbDVzQkhCN3pCcjNNU2I0RTVqOG5pbjUwdVBZVlVoajQzNGNlY0xoRERLcVcxQWd2?oc=5",
    "visto_em": "2026-12-12"
-  },
-  {
-   "id": "n-congresso-barra-mais-imposto-para-produtores-rurais-ricos-e-veta-cortes-em-emend",
-   "titulo": "Congresso barra mais imposto para produtores rurais ricos e veta cortes em emendas parlamentares: como fica pacote fiscal de Lula",
-   "fonte": "BBC",
-   "data": "2026-12-11",
-   "hora": "16:31",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kRjFsMXV6NEpzTFNYc255Tlozc2g0M2FybFozTV9kN1JES1loV2Ffdmt6N1oydTYtc20wMUtjMWNwdHFUbVM4b0dfUXFDMUZhWGhZS0lyMHh3cGYycHJNdVJ1b9IBaEFVX3lxTE14OVozT2dwS2xyMTNtTzl2REdBZUxTZThSeXVpaXNESE9CUWdmS0RtNlZ1bXJaaHQyMWE2aXdLVUNMVkxXLWV2UmxxX0Z2S1lUMTZCc0QxdzJPWTV3cVdvOU1OdERELXBm?oc=5",
-   "visto_em": "2026-12-12"
-  },
-  {
-   "id": "n-ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
-   "titulo": "Ajuste fiscal que taxa big techs vai à sanção",
-   "fonte": "Senado Federal",
-   "data": "2026-12-11",
-   "hora": "11:45",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZF9FSEhvLUdOUFZlZVVTSGl1dkcyNWU0QjBLMGVDVlc4N3RRSERrcUZQQ195WVI3czdmaVdLNHFWV0lORjNtVm40MzdDUWZhM1hOVVV2SzNva2k4MHpyR2JZb0ZnYVphSDkyVjRVcXFBcFpVTzA1R0FyRWw5Q0FadDNWbTdreE1VWVJteHFkSVhlWjdvMEtqQ0VkRUE4Uy04TUh1dg?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-entenda-como-vai-funcionar-o-novo-imposto-sobre-big-techs",
-   "titulo": "Entenda como vai funcionar o novo imposto sobre big techs",
-   "fonte": "UOL",
-   "data": "2026-12-11",
-   "hora": "11:12",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGR5NndBTGNrUUlnV3BwZUlkdk9LendMdGk1RGlBMW03MHRqOEdpWER2N1kwNnA3N1FsdGt3TGdDY2x3bkM2SG91Z1pvd2QxTG0yLWZoalVaSm1hY3BHTHg3RXRuM1NQVzhyQXBUTDFtWmtydnEwWXphYk9DQnlFQnYtRWMtN2F1aGlsZHZIeXpteDc2dF9Rb2FFWUVDTFRFZkNsbV9aNG9YVVRGYW1mTUpBRkxnaDJzUks4blE5eHV6TzNTaVBpaHA1RQ?oc=5",
-   "visto_em": "2026-12-13"
-  },
-  {
-   "id": "n-novo-imposto-sobre-big-techs-pode-encarecer-delivery-e-servicos-digitais-alertam",
-   "titulo": "Novo imposto sobre big techs pode encarecer delivery e serviços digitais, alertam empresas",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-11",
-   "hora": "10:56",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFg2aVZKM3Nha0VCTUhTZ0dwbV9ZUlA3dHJzWDY4akhiTzhfYVFmZUJYcjMwQ3o4cUFkc2VWWDItSk9Pdkwwd1I5YU90bmV4S2tmTW9iWEFJZFJMc2ozWEJ3WmVwOXdwMGZKZGpNSVpaMGI1a1lQRUNIVFdueGZNcUZaYzFfVGdRTDVER1ZUbGh0LWJYWTBFOFVWQ2x1QjRBWFBlOUg3MWpDdw?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-fundos-imobiliarios-e-fiagros-terao-rendimentos-tributados-camara-aprova-propost",
-   "titulo": "Fundos imobiliários e Fiagros terão rendimentos tributados? Câmara aprova proposta",
-   "fonte": "Estadão",
-   "data": "2026-12-11",
-   "hora": "09:38",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOV2FCZGZKd3o1bVh2YUxxUmhIdjJZTlE2YWYwSU95cFFDOVh0LV8xTEw5MWxOd1Jndmtic1R3TzBJMnZBQTNTMnlvdEdDRzdadS01N2VZcVc1XzhhMElvT3hrWkNldDVWSDhGVjQzUWY4UkxWWWJEMFdKM3hOVFk0N21lNVd3Y01wM0QtRlkzUUN2X091NnhXaE5QcHVQMS1HUE9oXzFpNUZJSWRxXzJQQzVUQUM1WDNwSGJoMTFURHE2am9heDNrRDVZSm56U2E2V1FLMldB0gHbAUFVX3lxTFBPQXdyT3U2aDJJRnVsZEE3VEtTUW1SM3NtV3o5VnY0LWRjTUNIV19CSThyVEJfZjZ4QVBxbjEzX25Ya1lxTVM4SkRfTzFtRUVwaVlDVjRibVZsaE5XSld5blFidHpGaHA3di1Dd28tbWt1OV96d2djS3NvRlgycjVUZHBZcmhubmFFNXNKQkZzM3VYMFhmVXp0VmVEcGdidDdQZ0JueWxHZU9YenM0RVNXWmxBa3RST0w0cGlPQjBVMl91UUMxS0ZvNkNpNTBycEhzWUFlVWhwanFhSQ?oc=5",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "id": "n-reforma-tributaria-eleva-imposto-da-agua-mineral-a-10-5-em-2027-diz-abinam",
-   "titulo": "Reforma tributária eleva imposto da água mineral a 10,5% em 2027, diz Abinam",
-   "fonte": "Band",
-   "data": "2026-12-11",
-   "hora": "08:43",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUkzdUQzY0Z4aWNpZEFkVU0xQ1l4cV80OTc4UENCM1ZsRWpIcGJkbWh4eFY3RU1lRkI1LUlkVUtOVnRIQkxQU0NzSnpycGx4OEs5bTBMeUt5cS0tb1dRZ0lKOXFQZGxFdFM5S0duNVg3dzVnTEJmWU5Ubm5oSVZhd0JnUjVBN0JGRjduSnc2WXpwSnljczF1T1RlTndFa3ZKZjU1TEVzU1l4Zw?oc=5",
-   "visto_em": "2026-12-11"
-  },
-  {
-   "id": "n-senado-aprova-pacote-que-taxa-big-techs-e-eleva-imposto-de-bancos-senado-noticia",
-   "titulo": "Senado aprova pacote que taxa big techs e eleva imposto de bancos — Senado Notícias",
-   "fonte": "Senado Federal",
-   "data": "2026-12-11",
-   "hora": "08:31",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUlRCLTlIWU5tUGhYVU5oay1mN3U0LWtrZzE4SmhJN3RrZmRkQzJ3MmZCcEFERVM5M3lZdWJ2QWR4aE5IRENORnB4aU4wa2JRM0xDakZlbHhVTUdIdk9kLXU2QWdEU0xWZGpwR2xEc3k3Q3RtMXdFWDJzSmZaUWNRZklfbnNRLVVuczhvN0tBY0loZExqZm5oaVo2SkVLajVjTzBBSkppOUl2OEl4SHF4Vklhc215ZUtN?oc=5",
-   "visto_em": "2026-12-11"
   }
  ]
 }
