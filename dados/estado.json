@@ -1,9 +1,8 @@
 {
  "combustiveis": {
   "nome": "ANP — combustíveis e gás",
-  "ok": false,
-  "tentado_em": "2026-12-17 01:25 UTC",
-  "erro": "ANP inacessível: nenhuma planilha encontrada",
+  "ok": true,
+  "coletado_em": "2026-12-17 01:28 UTC",
   "dado_mais_recente": "2026-12-12"
  },
  "salario": {
@@ -20,48 +19,44 @@
  },
  "ipca": {
   "nome": "IBGE — IPCA",
-  "ok": false,
-  "tentado_em": "2026-12-17 01:25 UTC",
-  "erro": "falha ao baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63/p/last/c315/all: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/7060/n1/all/v/63/p/last/c315/all",
+  "ok": true,
+  "coletado_em": "2026-12-17 01:28 UTC",
   "dado_mais_recente": "2026-11"
  },
  "churrasco": {
   "nome": "Cálculo — itens avulsos e Churrasco pra 6",
   "ok": true,
-  "coletado_em": "2026-12-17 01:25 UTC",
+  "coletado_em": "2026-12-17 01:28 UTC",
   "dado_mais_recente": "2026-11"
  },
  "aluguel": {
   "nome": "IBGE, Banco Central e FipeZap — aluguel",
-  "ok": false,
-  "tentado_em": "2026-12-17 01:25 UTC",
-  "erro": "falha ao baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202301-209912/c315/7448,7169: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202301-209912/c315/7448,7169",
+  "ok": true,
+  "coletado_em": "2026-12-17 01:28 UTC",
   "dado_mais_recente": "2026-11"
  },
  "trabalho": {
   "nome": "IBGE — PNAD Contínua (desemprego real e renda)",
-  "ok": false,
-  "tentado_em": "2026-12-17 01:25 UTC",
-  "erro": "renda: falha ao baixar https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/202301-209912: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/202301-209912",
+  "ok": true,
+  "coletado_em": "2026-12-17 01:28 UTC",
   "dado_mais_recente": "2026-10 / 2026-T3"
  },
  "ipca_luz_agua": {
   "nome": "IBGE — IPCA da energia e da água",
-  "ok": false,
-  "tentado_em": "2026-12-17 01:27 UTC",
-  "erro": "falha ao baixar https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202001-209912/c315/7484,7451: 403 Client Error: Forbidden for url: https://apisidra.ibge.gov.br/values/t/7060/n1/all/n7/all/n6/all/v/63/p/202001-209912/c315/7484,7451",
+  "ok": true,
+  "coletado_em": "2026-12-17 01:29 UTC",
   "dado_mais_recente": null
  },
  "energia": {
   "nome": "ANEEL — conta de luz",
   "ok": true,
-  "coletado_em": "2026-12-17 01:27 UTC",
+  "coletado_em": "2026-12-17 01:29 UTC",
   "dado_mais_recente": "27 estados; bandeira Verde (2026-12); cópia ANEEL de 2026-12-17"
  },
  "agua": {
   "nome": "Cálculo — conta de água",
   "ok": true,
-  "coletado_em": "2026-12-16 18:58 UTC",
+  "coletado_em": "2026-12-17 01:29 UTC",
   "dado_mais_recente": "2026-11"
  },
  "mercado": {

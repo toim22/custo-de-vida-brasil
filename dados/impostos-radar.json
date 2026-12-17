@@ -1,9 +1,7 @@
 {
- "atualizado": "2026-12-17T01:28Z",
+ "atualizado": "2026-12-17T01:29Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
- "falhas": [
-  "Senado"
- ],
+ "falhas": [],
  "projetos": [
   {
    "id": "camara-2666902",
