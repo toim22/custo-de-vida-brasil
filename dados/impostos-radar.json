@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T15:08Z",
+ "atualizado": "2026-12-17T23:40Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -270,6 +270,24 @@
  ],
  "noticias": [
   {
+   "id": "n-banco-do-brasil-bbsa3-ganha-ticket-dourado-por-que-aumento-de-impostos-e-bom-par",
+   "titulo": "Banco do Brasil (BBSA3) ganha 'ticket dourado': por que aumento de impostos é bom para banco?",
+   "fonte": "Seu Dinheiro",
+   "data": "2026-12-17",
+   "hora": "19:30",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEJ1a1FoLXhsdjBRTG1YeE5BMi1jd3lBZTlYbmZmWE1hU2lMcmEzNkduRkNBdUM5Q0hOU3BVSHZ2U0llaXdmRFNhNjZnZmphOHBrU3dVbUlpc1N5V0VNa1gyYXgtcmVCWGJEd1UzdFNFYjRJMXctc0ZpMzMtMDNybGZLZkpsaExuYTJDWTlVcGJoQk9Qem9ad2JZeDlvWEF3QlNvcG5zckYzMHppTnJGU0Q5bEoyQy1uS3hfU3JWYVVRUmFiVkFmYXhR?oc=5",
+   "visto_em": "2026-12-17"
+  },
+  {
+   "id": "n-pt-propoe-taxar-alta-renda-em-ate-20-para-ampliar-o-simples-nacional",
+   "titulo": "PT propõe taxar alta renda em até 20% para ampliar o Simples Nacional",
+   "fonte": "Poder360",
+   "data": "2026-12-17",
+   "hora": "13:24",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObm92QllJaDBKUFZpbEM4SG5ZUkhDTzVfMFFNOGVzSEp0X09HTjIyeEU1NWtQbkg5TzRGSG53aXFfYjM5R2xuQTBremtuMzhFcXFuNWpXRFBONGpaTWRQWkJyOW1MR2phTHBvM19OMU4ycDdOMFhtTTZhY3hpbWxndEZacmJ6eVg4NUR4dGJOdHREM0h0RVpGTEFjZHd1MU8xdXVkLVhJNy1VVUxObXdHemhOUQ?oc=5",
+   "visto_em": "2026-12-17"
+  },
+  {
    "id": "n-reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem",
    "titulo": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
    "fonte": "G1",
@@ -333,6 +351,15 @@
    "visto_em": "2026-12-16"
   },
   {
+   "id": "n-do-ifood-ao-uber-quanto-a-taxa-das-big-techs-pode-pesar-no-bolso-veja-simulacoes",
+   "titulo": "Do iFood ao Uber: quanto a taxa das big techs pode pesar no bolso? Veja simulações",
+   "fonte": "Exame",
+   "data": "2026-12-16",
+   "hora": "11:09",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFdTVDd1TWE0TnBlbUxWSFRIY29DODR5MFlZSDBfSXloME5iODYzM012VERiODRobVFZcUxqamF2SE03SC1YVDUta0t4N2RScWZwaC1ob2JXVEFPTnhKaFFxbFdOUjhUNGY3OG1HQV83UTRHdzVyaklxMDEtVHNDeHcwYmpTcnh2bFhXeWJURlRKUThNcFlDVE5aaWRSWFV6N2lkTFRoZmVKSi1pMVFtQ2c0a1E4MWpWT2poblQyQQ?oc=5",
+   "visto_em": "2026-12-17"
+  },
+  {
    "id": "n-planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs",
    "titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
    "fonte": "CNN Brasil",
@@ -375,33 +402,6 @@
    "data": "2026-12-15",
    "hora": "22:15",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNG9aOWhsQ1pDTDFPZkZzajhrUUk2M1pPTHoxUWxoelVTbUZUWDM2cmF5cmI1c0FySTVaVUkta3N2U0VkX3I2ZTVMWTVLNk55S1dYaFNDd0l6RVJQWjVmUlViMXVzSEVVZTZUUkcxTkhBeWU2SDk4dzNKTF93WXh3TFhTMmdtOE9tSEcycnlFaHlubnNhQTdOM18tNzF2LUt4LXY1Z1Yydl93UFVjUGlZY3FTOS0?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027-senado-",
-   "titulo": "Senado aprova isenções tributárias para Copa Feminina de Futebol de 2027 — Senado Notícias",
-   "fonte": "Senado Federal",
-   "data": "2026-12-15",
-   "hora": "21:58",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbUJQa2ZKMm1UQmwtQmhJQTJpbmVXOUEzRjhVUUlKRzlNeGlnbGlwaUxFT3pzT0RZNUtSM2RoWUhRd3ZqQkhSdkJjVTRZckdjdHRPSVVMT0Q2WjNxRFFLc2Y0X1RhVkNyWE52bUt6cmo4ejFxT3BZWXhNajQ2dHRFSlNpYlUxNnpiamRFRU5FaktCOHhzdGNxZGRDOEZRRGdicGsxenktT2oxTkRCLXF3Wkt6OXlUWTdRc0FnSGlhbHE5RnpDNWlVMw?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-cid-gomes-dispara-contra-galipolo-propoe-aumento-de-imposto-e-ataca-bancos",
-   "titulo": "Cid Gomes dispara contra Galípolo, propõe aumento de imposto e ataca bancos",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-15",
-   "hora": "17:08",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVd5ekVwUG9ob0pKbHVqNVVEMnBtMC12QVF6OUxXcTc1eW9ycjcyajNYUDVHby1SMVlsdlVydEpqSWFMRDdKXzZiNC1RcmJ4Q3BRM25qQnMxYUlRTU5Mb0hoelJsY3N3Mng2d2ZCYjBOUEdkcjhaN3ZtUm1VV2hwOEZEWVczajA5eXZYR3lwYnFlSTd3QVJ6QWtBcE9qZWxOb09qZjB4NThsODY0eWQwZkgwV242Qktj?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-banco-do-brasil-bbas3-e-bradesco-bbdc4-podem-receber-presente-inesperado-de-proj",
-   "titulo": "Banco do Brasil (BBAS3) e Bradesco (BBDC4) podem receber 'presente inesperado' de projeto que eleva imposto para bancos",
-   "fonte": "Seu Dinheiro",
-   "data": "2026-12-15",
-   "hora": "13:33",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbGgxUjNQOEREWDlIQnY2NW0yV2JmOGZnZlk1Q3ZHTFVzY2JGMTZiRlVIMlhTWlVrTC1XOGdSSk84THlWVkJmcEZacEI2WU1TUno5bWM1STRYc1ktVVB3cmxFQ3MwWC1rR2hoZUl4NzIxb010aXZFSmRtTVBDcGZxNzFWSzJpbk1pQS1QdXpwQlR1bkhZdEdjRThKMFcyMHEwckF6eDVuV3Vudm1aMUk1U001Ry1VWDZNUnhvTWtNZVoyamtnbk91akdQOXFHR3lTR3lHYk9lYkZWT0cxc2dFR3A1MmsxTHA5VEVBQ2p5eU9tVU9UZVNJYWJoQ2pMRTEzZDdOeWd5dmZhMGs?oc=5",
    "visto_em": "2026-12-16"
   }
  ]
