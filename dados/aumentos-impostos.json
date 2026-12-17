@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13",
+ "atualizado": "2026-12-17",
  "desde": "2026-10-25",
  "nota": "Só impostos federais. Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
  "itens": [
@@ -189,7 +189,7 @@
    "apelido": null
   },
   {
-   "data": "2026-11-04",
+   "data": "2026-12-16",
    "esfera": "Federal",
    "categoria": "comeca",
    "comeca_em": "2027-02-02",
@@ -200,7 +200,7 @@
    "resumo": "Imposto novo sobre cigarro, cerveja, destilados, vinho e refrigerante.",
    "status": "Começa em 02/02/2027",
    "valores": "Cigarro: 66,7% + R$ 3,50 por maço de 20. Refrigerante e bebidas açucaradas: 2,6%. Cerveja: 4,2%. Vinho: 8% a 16%. Cachaça e rum: 20%. Uísque e outros destilados: 24%.",
-   "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas. O texto da MP foi incluído no PL 6.155/2026, aprovado pelo Congresso em 11/12 e enviado à sanção.",
+   "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas. O texto da MP foi incluído no PL 6.155/2026, que virou a Lei 15.588/2026, sancionada sem vetos em 16/12.",
    "fontes": [
     [
      "Ministério da Fazenda",
@@ -213,12 +213,16 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
     ]
    ],
-   "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
+   "instrumento": "MP 1.399/2026, incluída na Lei 15.588/2026"
   },
   {
-   "data": "2026-11-04",
+   "data": "2026-12-16",
    "esfera": "Federal",
    "categoria": "comeca",
    "comeca_em": "2027-02-02",
@@ -242,12 +246,16 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
     ]
    ],
-   "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
+   "instrumento": "MP 1.399/2026, incluída na Lei 15.588/2026"
   },
   {
-   "data": "2026-11-04",
+   "data": "2026-12-16",
    "esfera": "Federal",
    "categoria": "comeca",
    "comeca_em": "2027-02-02",
@@ -271,98 +279,100 @@
     [
      "Senado Verifica",
      "https://www12.senado.leg.br/verifica/materias-especiais/2026/imposto-seletivo-entenda-o-que-muda-em-2027"
+    ],
+    [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
     ]
    ],
-   "instrumento": "MP 1.399/2026, incluída no PL 6.155/2026"
+   "instrumento": "MP 1.399/2026, incluída na Lei 15.588/2026"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-16",
    "esfera": "Federal",
-   "categoria": "tramite",
-   "etapa": "Aprovado · aguarda sanção",
-   "comeca_em": "2027-04-01",
+   "categoria": "comeca",
+   "comeca_em": "2027-01-01",
    "desenho": "dolar",
    "apelido": "Taxa das big techs",
    "titulo": "Big techs pagam 5% sobre a receita",
    "imposto": "Cide-Digital (novo)",
    "resumo": "Contribuição de 5% sobre o faturamento de grandes empresas digitais no Brasil.",
-   "status": "Aprovado no Congresso · aguarda sanção",
+   "status": "Sancionada · vale para títulos a partir de 2027",
    "valores": "5% sobre a receita bruta no Brasil com publicidade digital, plataformas de intermediação (apps de transporte, delivery, lojas online) e uso de dados de usuários. Vale para grupos com faturamento global acima de € 750 milhões e receita acima de R$ 100 milhões no Brasil. Empresas com muitos empregados com carteira no Brasil podem ter desconto de até 75%. Começa em abril de 2027.",
    "efeito": "É cobrada das grandes empresas, mas empresas e analistas dizem que deve chegar ao preço de corridas por app, delivery, compras online e anúncios. Substitui, na prática, a proposta anterior de 3% (CSSD, PLP 308/2026), que continua parada no Senado.",
    "fontes": [
     [
      "Agência Senado",
-     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+     "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    ],
+    [
+     "CNN Brasil",
+     "https://www.cnnbrasil.com.br/economia/money/macroeconomia/planalto-lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada/"
     ],
     [
      "Agência Câmara",
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    ],
-    [
-     "Metrópoles",
-     "https://www.metropoles.com/brasil/ajuste-fiscal-entenda-o-que-diz-pl-que-taxa-big-techs-aprovado-na-camara"
     ]
    ],
-   "instrumento": "PL 6.155/2026 (antes: PLP 308/2026)"
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 16/12)"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-16",
    "esfera": "Federal",
-   "categoria": "tramite",
-   "etapa": "Aprovado · aguarda sanção",
+   "categoria": "comeca",
    "comeca_em": "2027-04-01",
    "desenho": "banco",
    "titulo": "Bancos: CSLL de 20% para 25%",
    "imposto": "CSLL",
    "resumo": "Contribuição sobre o lucro dos bancos sobe 5 pontos.",
-   "status": "Aprovado no Congresso · aguarda sanção",
+   "status": "Sancionada · começa em abril de 2027",
    "valores": "A CSLL dos bancos sobe de 20% para 25% do lucro a partir de abril de 2027.",
    "efeito": "Bancos costumam repassar custo maior para juros e tarifas. O efeito no seu bolso depende de quanto disso vai para o crédito.",
    "fontes": [
     [
      "Agência Senado",
-     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+     "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    ],
+    [
+     "CNN Brasil",
+     "https://www.cnnbrasil.com.br/economia/money/macroeconomia/planalto-lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada/"
     ],
     [
      "Agência Câmara",
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    ],
-    [
-     "Band",
-     "https://www.band.com.br/politica/camara-aprova-projeto-que-taxa-big-techs-e-bancos-texto-vai-a-sancao"
     ]
    ],
-   "instrumento": "PL 6.155/2026",
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 16/12)",
    "apelido": null
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-16",
    "esfera": "Federal",
-   "categoria": "tramite",
-   "etapa": "Aprovado · aguarda sanção",
+   "categoria": "comeca",
    "desenho": "bolsa",
    "apelido": "Fim da isenção da LCI e LCA",
    "titulo": "IR de 5% em LCI, LCA e fundos imobiliários",
    "imposto": "Imposto de Renda",
    "resumo": "Investimentos hoje isentos passam a pagar 5% de IR na fonte.",
-   "status": "Aprovado no Congresso · aguarda sanção",
+   "status": "Sancionada · vale para títulos a partir de 2027",
    "valores": "5% de imposto de renda na fonte sobre o rendimento de LCI, LCA, LIG e dos certificados de recebíveis (antigos CRI e CRA). Também vale para o que FIIs e Fiagros ganham com esses papéis. Títulos emitidos até 31/12/2026 continuam isentos. O PT tinha proposto 7,5% e uma lista maior (PL 5.853/2026).",
    "efeito": "Quem investe nesses papéis ganha menos. Bancos podem cobrar mais caro no crédito para casa e para o agro, que esses papéis financiam.",
    "fontes": [
     [
+     "Agência Senado",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    ],
+    [
+     "CNN Brasil",
+     "https://www.cnnbrasil.com.br/economia/money/macroeconomia/planalto-lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada/"
+    ],
+    [
      "Agência Câmara",
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    ],
-    [
-     "Agência Senado",
-     "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
-    ],
-    [
-     "Câmara (PL 5.853/2026)",
-     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653945"
     ]
    ],
-   "instrumento": "PL 6.155/2026 (proposta do PT: PL 5.853/2026)"
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 16/12)",
+   "comeca_em": "2027-01-01"
   },
   {
    "data": "2026-11-17",
