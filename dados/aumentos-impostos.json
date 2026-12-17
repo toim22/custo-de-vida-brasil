@@ -200,7 +200,7 @@
    "resumo": "Imposto novo sobre cigarro, cerveja, destilados, vinho e refrigerante.",
    "status": "Começa em 02/02/2027",
    "valores": "Cigarro: 66,7% + R$ 3,50 por maço de 20. Refrigerante e bebidas açucaradas: 2,6%. Cerveja: 4,2%. Vinho: 8% a 16%. Cachaça e rum: 20%. Uísque e outros destilados: 24%.",
-   "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas. O texto da MP foi incluído no PL 6.155/2026, que virou a Lei 15.588/2026, sancionada sem vetos em 16/12.",
+   "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas. O texto da MP foi incluído no PL 6.155/2026, que virou a Lei 15.588/2026, sancionada sem vetos em 15/12.",
    "fontes": [
     [
      "Ministério da Fazenda",
@@ -291,13 +291,13 @@
    "data": "2026-12-16",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-01-01",
+   "comeca_em": "2027-04-01",
    "desenho": "dolar",
    "apelido": "Taxa das big techs",
    "titulo": "Big techs pagam 5% sobre a receita",
    "imposto": "Cide-Digital (novo)",
    "resumo": "Contribuição de 5% sobre o faturamento de grandes empresas digitais no Brasil.",
-   "status": "Sancionada · vale para títulos a partir de 2027",
+   "status": "Sancionada · começa em abril de 2027",
    "valores": "5% sobre a receita bruta no Brasil com publicidade digital, plataformas de intermediação (apps de transporte, delivery, lojas online) e uso de dados de usuários. Vale para grupos com faturamento global acima de € 750 milhões e receita acima de R$ 100 milhões no Brasil. Empresas com muitos empregados com carteira no Brasil podem ter desconto de até 75%. Começa em abril de 2027.",
    "efeito": "É cobrada das grandes empresas, mas empresas e analistas dizem que deve chegar ao preço de corridas por app, delivery, compras online e anúncios. Substitui, na prática, a proposta anterior de 3% (CSSD, PLP 308/2026), que continua parada no Senado.",
    "fontes": [
@@ -314,7 +314,7 @@
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
     ]
    ],
-   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 16/12)"
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 15/12)"
   },
   {
    "data": "2026-12-16",
@@ -342,7 +342,7 @@
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
     ]
    ],
-   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 16/12)",
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 15/12)",
    "apelido": null
   },
   {
@@ -371,7 +371,7 @@
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
     ]
    ],
-   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 16/12)",
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 15/12)",
    "comeca_em": "2027-01-01"
   },
   {
