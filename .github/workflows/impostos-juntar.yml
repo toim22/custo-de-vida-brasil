@@ -1,0 +1,50 @@
+name: Juntar atualização diária dos impostos
+
+# A tarefa agendada que atualiza os cartões de impostos (dados/aumentos-impostos.json)
+# tenta enviar direto para a main. Se a nuvem só deixar enviar para branches "claude/impostos-...",
+# este workflow confere o arquivo, junta na main e apaga a branch.
+# O site é publicado na próxima rodada do workflow "Coletar dados e publicar o site".
+
+on:
+  push:
+    branches: ["claude/impostos-**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Conferir o arquivo da branch
+        run: |
+          git fetch origin "${GITHUB_REF_NAME}"
+          git show "origin/${GITHUB_REF_NAME}:dados/aumentos-impostos.json" > /tmp/impostos.json
+          python3 - <<'EOF'
+          import json
+          d = json.load(open("/tmp/impostos.json", encoding="utf-8"))
+          cats = {c["id"] for c in d["categorias"]}
+          assert d["atualizado"] and d["itens"], "arquivo vazio"
+          for i in d["itens"]:
+              for k in ("data", "esfera", "categoria", "titulo", "imposto", "resumo", "fontes"):
+                  assert i.get(k), f"cartão sem {k}: {i.get('titulo')}"
+              assert i["categoria"] in cats, f"categoria inválida: {i['categoria']}"
+              if i["categoria"] == "comeca":
+                  assert i.get("comeca_em"), f"cartão 'comeca' sem comeca_em: {i['titulo']}"
+          print(len(d["itens"]), "cartões ok")
+          EOF
+      - name: Juntar na main e apagar a branch
+        run: |
+          git config user.name "robo-impostos"
+          git config user.email "robo-impostos@users.noreply.github.com"
+          git merge --no-edit "origin/${GITHUB_REF_NAME}" -m "Impostos: atualização automática $(date -u +%Y-%m-%d)"
+          git push origin main
+          git push origin --delete "${GITHUB_REF_NAME}"
