@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T01:29Z",
+ "atualizado": "2026-12-17T15:08Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -270,6 +270,24 @@
  ],
  "noticias": [
   {
+   "id": "n-reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem",
+   "titulo": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
+   "fonte": "G1",
+   "data": "2026-12-17",
+   "hora": "01:17",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpIVXh0cThmaDhFTkNiUG9JaXRMRzU1YkI2VThlWC1xWTVfYVVnTml0N0JxMXBUdEZ1Q0NvV0MtdjRUQk1LRFcxV0FmWXFsdzlNS0I3b2V2T2VhbE9WZk9YdjVIM3Z3MEc5WTRtWGVFMHVqYUlVY0RRWG9hbW4ybVQ5NjBnb042YjQzYVRqeW1oVlRaZnUzRF9DMTBYOU1ZbFZZNDFHancxZldaNTQ4QXhYaW96MlkxVnR1bWhR0gHMAUFVX3lxTFB5QnJTckYzRjIxeU9TbFZ6S0FlcFJZSTJtWUFka2FFY3cwanhSVTFJUWJuRTNwT1RqMmN4YVFicVZNbnJoRG1ScDhLYXRZUTZzWUlJbG9JOEZJWWVqOHVWUFpNRnhzcU1NYm5abVVmLVJSOWZMSGF3XzNWMFl4WUFRN01xb3lmQTF3TWRYd3l1aGZfX1pzR3FKNDRrOVY4TXFsaDNSNVlsZE9zLVhqWk1SS3hNRzR5WHcwVk5XMTVSek9DQ1lfbXFpU3psUw?oc=5",
+   "visto_em": "2026-12-17"
+  },
+  {
+   "id": "n-senado-aprova-projeto-que-permite-a-produtores-rurais-adiar-pagamento-de-imposto",
+   "titulo": "Senado aprova projeto que permite a produtores rurais adiar pagamento de impostos da reforma tributária",
+   "fonte": "O GLOBO",
+   "data": "2026-12-16",
+   "hora": "23:28",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU82R0VkTFBHVExrcGJReTYzTzV2b2ZJT2NGeEp3aXU4QThSS094aXprQkFsNkZQZWcyYXNMOGtQNmdYOGR5dWNTNGVPM29JNTN1Y29XTTV5VTAtbW81TkJ2UGFqTXkxTHVrM3d1Y3d6eWY4bFVGMldIVFRTR1ZkdUcwTW1sUU5ObE0xTmdZYlBBeUo0N3pUSWV2RTZpUVJiYml6ajk2bGYzTllvNkRadU9HSmh2V2x3ZTRQQklDUEVGQ1BxSG9FeEsyOWRmNzI1MnRIcmo0X3A0NUVSSldSdWxER19jOWcxSjNsV3hMVlNzcWEw0gGDAkFVX3lxTFB0LTBFLURHUHB2ckZnSnE0cTZDNU1fLTU1V1UwaEd1akF1ZlVnbmp6T3pqaXhFeDdzT1dLc242UjZNbTlxVU16SnVLd2VtQWZXcjZCb1dneVFab3ZiRVllcFV1WDU1N3o3NHlpMG55R2JBck5XSkZOWlF0bEtveXMxOHpKUl9DYTBtaHA5UlgxSW9zM1hicDlTSU1HVHV2M1JhYjRhQXVNRGFrUi1uOFFBVzBTQmd0NkEtMWNHRHZ0RkdmUGxrb3JrTG5pVWJ2U2JjVXdKRzlxa1R0V1Vyb2FLN1ZMYkF4a2RfRm1ZSTRxeWV6SURCVUs4eHhfUVNvSVNmbTA?oc=5",
+   "visto_em": "2026-12-17"
+  },
+  {
    "id": "n-google-critica-pressa-do-brasil-em-regular-ia-e-tributar-plataformas-e-mercados-",
    "titulo": "Google critica ‘pressa’ do Brasil em regular IA e tributar plataformas e mercados digitais",
    "fonte": "Estadão",
@@ -324,6 +342,15 @@
    "visto_em": "2026-12-16"
   },
   {
+   "id": "n-governo-sanciona-pl-do-ajuste-fiscal-que-taxa-big-techs",
+   "titulo": "Governo sanciona PL do ajuste fiscal que taxa big techs",
+   "fonte": "Metrópoles",
+   "data": "2026-12-16",
+   "hora": "10:21",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaG44c0RqaEpyVmxKWGJ2RXVKa0Nld0tXRkZRQ1I5VE03SHlZUlFWdm11ZlFRVzBXTDd3MnVMcXJOY2dXVUJTRjZaajBPRElBcldWSkdQS3NqZVNBajV6SHZSX0YyREhMb2pZNjhfSzRIV2VRN0p6MkxjS0lwSnY0SEgzWE9jRGhsOHd3cTA1Tm9nblJlQk9aNQ?oc=5",
+   "visto_em": "2026-12-17"
+  },
+  {
    "id": "n-lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto",
    "titulo": "Lei que eleva imposto sobre bancos e taxa big techs é sancionada, diz Planalto",
    "fonte": "InfoMoney",
@@ -376,33 +403,6 @@
    "hora": "13:33",
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPbGgxUjNQOEREWDlIQnY2NW0yV2JmOGZnZlk1Q3ZHTFVzY2JGMTZiRlVIMlhTWlVrTC1XOGdSSk84THlWVkJmcEZacEI2WU1TUno5bWM1STRYc1ktVVB3cmxFQ3MwWC1rR2hoZUl4NzIxb010aXZFSmRtTVBDcGZxNzFWSzJpbk1pQS1QdXpwQlR1bkhZdEdjRThKMFcyMHEwckF6eDVuV3Vudm1aMUk1U001Ry1VWDZNUnhvTWtNZVoyamtnbk91akdQOXFHR3lTR3lHYk9lYkZWT0cxc2dFR3A1MmsxTHA5VEVBQ2p5eU9tVU9UZVNJYWJoQ2pMRTEzZDdOeWd5dmZhMGs?oc=5",
    "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-toda-agricultura-familiar-vai-estar-isenta-de-impostos-com-a-reforma-tributaria-",
-   "titulo": "Toda agricultura familiar vai estar isenta de impostos com a Reforma Tributária, afirma ministra",
-   "fonte": "Agência Gov",
-   "data": "2026-12-15",
-   "hora": "10:55",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ0l4Z1JaZUdMXzktVHM0WHMzTjMyaHVfTDRFYjJ1OG1lUmg1cFlmWnVZMHdYb0ptaDlYNW1pQ2otSU5IQjBueWNfeU02Z2tZd0pEMVlxX2NLRFBZamZnLTVlMGlGX01EZExoNk9PaTNabDRjZnVNN2tjck1pQjlyRWR3dm4tVlhSMkxBcU1Qd2F3eFdFZGYwcWZhbVlfR2txdG9Jbzd5dGF6X0tWQjIzb0gxUExyZ1ZOX29FNnRUTG0wNm1ZbGx0clNlU0hIUjBWRWRwSm1ZTWs?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-novo-imposto-pode-tirar-ate-20-do-lucro-do-mercado-livre-diz-btg",
-   "titulo": "Novo imposto pode tirar até 20% do lucro do Mercado Livre, diz BTG",
-   "fonte": "Exame",
-   "data": "2026-12-14",
-   "hora": "11:46",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMG8yQm5udFNXaEUyMS1PR2V2SldtNzJXVHpKOHYtOUlyLUhEck1XNndac2dUUTBNUDhBYmhQcl9Mb2VrZWF3SVZZeDFPZjdnNGMxUTFkYWtqMkx2WlBldTBOYXBlTkt2ZC1td0lDZjlXdDFKMjc2bGdzdUwyZmVGNnE5czlQU1JQakVheXVsN0t4MkpnUWRfNHZUdlFONHI3Ti02dG5uT19rT2poQTd3?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n--brasil-perdeu-a-chance-de-fazer-uma-reforma-tributaria-melhor-diz-latif",
-   "titulo": "'Brasil perdeu a chance de fazer uma reforma tributária melhor', diz Latif",
-   "fonte": "Band",
-   "data": "2026-12-14",
-   "hora": "07:00",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGRTVFR3dXBRX0szd3lMLTlkNXhRNmc5T3dUQjExRXZ3c2NoZ3R5ZDFPVk1KaHA5M2MxdVlOazNkTVdBTmZJUTdmWmRGVXZ5WVZMbm9YY2xMNUp5LWkxT0JRTTk0SWd2Qk9lQlRDYjRHVldBT1Z4RndVRmlOaG5qeWhyRm9zRDJYbjIwV0tvT3BsMUJqQlEtMVktaDEwOVlOcExJeTlfMA?oc=5",
-   "visto_em": "2026-12-15"
   }
  ]
 }
