@@ -1,8 +1,32 @@
 {
- "atualizado": "2026-12-16T18:58Z",
+ "atualizado": "2026-12-17T01:28Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
- "falhas": [],
+ "falhas": [
+  "Senado"
+ ],
  "projetos": [
+  {
+   "id": "camara-2666902",
+   "casa": "Câmara",
+   "numero": "PLP 358/2026",
+   "data": "2026-12-16",
+   "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
+   "autor": "Julio Lopes (PP-RJ) e mais 1",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666902",
+   "visto_em": "2026-12-16",
+   "ja_nos_cartoes": false
+  },
+  {
+   "id": "camara-2666899",
+   "casa": "Câmara",
+   "numero": "PL 6.362/2026",
+   "data": "2026-12-16",
+   "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, o Decreto-Lei nº 1.804, de 3 de setembro de 1980, e a Lei nº 9.019, de 30 de março de 1995, para dispor sobre a informação aduaneira e a divulgação de estatísticas das remessas internacionais, a responsabilidade da empresa de comércio eletrônico, a inclusão da migração de consumo para canais irregulares na avaliação do regime de tributação simplificada, a admissão de bens nesse regime, o limite anual de importações por pessoa física e a aplicação de direitos antidumping e compensatórios às remessas internacionais.",
+   "autor": "Julio Lopes (PP-RJ) e mais 1",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666899",
+   "visto_em": "2026-12-16",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "senado-176988",
    "casa": "Senado",
@@ -248,6 +272,42 @@
  ],
  "noticias": [
   {
+   "id": "n-google-critica-pressa-do-brasil-em-regular-ia-e-tributar-plataformas-e-mercados-",
+   "titulo": "Google critica ‘pressa’ do Brasil em regular IA e tributar plataformas e mercados digitais",
+   "fonte": "Estadão",
+   "data": "2026-12-16",
+   "hora": "22:10",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONi1qMjNBV1dYdUg1Qnp4R2hTRTExTEx2c0JpR1hFc1U2dnZvQzRranZoY1hDZEdpdl8xa0dzR3FyWkdtUW9Qc1J0amV6cUtuZFAtSHdiTTlzZFVOeC1ab1JFcGkwaFc5ZFY0SUZSNVlRY1ZVUzdJNlczaE9IRE1hQURwRkRJSDdJYTZPajhsRDhTVWhhREh6YVI2Sjh3UEJLVzFLM2ZaUEFIclVLa29wSEt1V2ZYTWdGcUsxWnZ1N2l6RUY0YmVYSGdPQTEyZEHSAdQBQVVfeXFMTXJfdlZJeTJuNHBjWVo0STNvaUNJQS14S1VfMUlKVTZuVHBLbnR3OVpFWXJmckVlNnVFcnl1NF9SSml2eVk2MEJaZE1ucm1WNlNxSlJNVmx6c2JJTGRRZGhBS0lfUWU1ZFhXMVV0TGk4OGZuQjZ1eC1FZm0tdWxNRkpxMFFFc09JajRScC0wQUhlSEZsbDVBMGZzUDYyWmtWNUpUQVNJVElZLV95ZzV1STNqZmhhNTQ0ejYxbnlVVDVyaXV1cTdzbkFPbjI5Nnd4VlJrQzY?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-camara-muda-texto-apos-pressao-do-governo-e-cita-taxacao-de-big-techs-para-compe",
+   "titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
+   "fonte": "Estadão",
+   "data": "2026-12-16",
+   "hora": "21:42",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZWFJQ05JWXJiTlFoSVJSMnM1bWk2SHlWWC0zU09INlFmZHJncTg3TkthV3JrTVV3dV9ydTdGcjJ3bG1rWWpwbFlBdlhJTVBmV0hCcTBvNVk1UjBOdFZQRUY3S3Z3XzNyZ2xsaHUtcHcweEZEcWN0WG1vQ3I5b3phaFZMQlE1RnJFdWRsLWFieVpDWUdQbC1ROC0ybExNZ3hjRmZXOEFZM0xLckdTTWVKSHctazhsMXBvRnpMZG9sbkUwaTdxbkZ1eHZwRFhiT1XSAdQBQVVfeXFMTm1EYzFZYW5kYUZXbVV3NEJWcHJaMmNrdDRtb0FQNS1oRnVlSWNHOHFzRXFYU2NWX25iRGhyU1lLMDFPWTdWT2h4VVBvU0VvY2VqUHRTbUlURDdZMi11N0NhR1ctazQ5eHVJb3NMVDczUXZiQ3JWTDlTMmdqRUFRcGh3MUloNGlXUFFlNkhFVHdBU2VJWU93YVBaTDJhYUp1d2pHZ2RRVDM0bmNPTnhSOFFwS01Jc0tMMlFFejRUMUJkWVZLcXAwVC05c3VsTEZJNzBrV1k?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
+   "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
+   "fonte": "Estadão",
+   "data": "2026-12-16",
+   "hora": "16:07",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
+   "id": "n-big-techs-quais-empresas-se-enquadram-na-categoria-do-novo-imposto-no-brasil-",
+   "titulo": "Big techs: quais empresas se enquadram na categoria do novo imposto no Brasil?",
+   "fonte": "Estadão",
+   "data": "2026-12-16",
+   "hora": "16:00",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelJYbTBvZlJ6ZktLWHZ0QUxMaGpUdkdCUGhMZHBuUEkyTlpVX3prR1pFZ1gzaEcwQjVPc1FfdS01aXdfbHg1SjJNR3VaQUJPZ0E4RmxndkNnYWpfdWp1a0RVTVdzMjFNalUxVlFrSlpGc2NOZXFMTElIZkJyVXNzNkN5b3FsMl81VVdMRjZkQ2JkNFVHYV9LbW9xUUI3VGNyWTJyLXBuaUtMVWVtcFZjUHJNUlJfQkFTRkszZXB30gHDAUFVX3lxTE1kZGpqN093Yjd3NFlBR1JmdzRGM19GRklTSDZWQ3h4RExYYTh0NlN6d0JrOEpSLWpneW51X3djbDloZnRrcWo2T3hCX2dEUU8zaV8xbVhZOWc5TFpQT2tfZjRHS2dwMGI4QVAtbFpwNGwzejZwaXhoMDc1dE9pUlRpNkpLdG9DOGJrYWRFZTVaMk1vMlhoT1YtVUtaYWJoMDdnckNZLTNYYXFVbjJlSVViUTJFMGQtUFdmb0lYS3hPX2F3WQ?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
    "id": "n-toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
    "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
    "fonte": "Agência Brasil",
@@ -345,42 +405,6 @@
    "hora": "07:00",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGRTVFR3dXBRX0szd3lMLTlkNXhRNmc5T3dUQjExRXZ3c2NoZ3R5ZDFPVk1KaHA5M2MxdVlOazNkTVdBTmZJUTdmWmRGVXZ5WVZMbm9YY2xMNUp5LWkxT0JRTTk0SWd2Qk9lQlRDYjRHVldBT1Z4RndVRmlOaG5qeWhyRm9zRDJYbjIwV0tvT3BsMUJqQlEtMVktaDEwOVlOcExJeTlfMA?oc=5",
    "visto_em": "2026-12-15"
-  },
-  {
-   "id": "n-reforma-tributaria-nova-aliquota-de-cbs-vai-de-3-15-a-10-50-entenda-impacto-por-",
-   "titulo": "Reforma Tributária: nova alíquota de CBS vai de 3,15% a 10,50%, entenda impacto por setor",
-   "fonte": "O GLOBO",
-   "data": "2026-12-14",
-   "hora": "04:00",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRm5McHVTYnc1b1BIVWZDTXFncXVGakhoQ3E5ZEdubGJtMHpfWkwyZmtDMmhiZWFzZ0d4TVU2enAtYXZHSWQ2S3RqenMwekdUUnNjYU9Id09nU2JERnIzTXVveWlzM1hVQkdiM1B5OXp0ajBqV0tTXy10MTJ0MFJZaTNFTWQ5aTNGVzNCb3hJcFRUaE4temFlNHNsd0xJc2JBUFN0OU56dWdqLW9kbFBDYzZnQWPSAcMBQVVfeXFMTkhTTVJqei1EQUdEMnVLS19nM1FKd2xGTi1kcXhPclJRa1hYb2hsN2pOeUtYaERnM1ZIeDlKZkltQkQ3aTJsSkIyU2g0Q2JfSzhqcWt4V1VZLTRiOEpLTDRSTU5OSnFyZG54aDJpZUl5QkI2QmJDU2VCOERCZV9tS0R4am45T2dLbW5tSUpyOWZRYjJlWHlXYVJySm1VakpPX20wWHFCYm9iSmF1OVdPVjd3RHBjZldUTVFoZWRIOUFmemxn?oc=5",
-   "visto_em": "2026-12-15"
-  },
-  {
-   "id": "n-uber-ameaca-aumentar-preco-das-corridas-apos-taxacao-das-big-techs-entenda-o-que",
-   "titulo": "Uber ameaça aumentar preço das corridas após taxação das big techs; entenda o que está em jogo",
-   "fonte": "Revista Fórum",
-   "data": "2026-12-13",
-   "hora": "09:38",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQekVDZE9lUm9rc2VnTWhhcUlLNjVHZ1RjZzY2dWprQ0htazY1WFZwRFV6VWFtbkJFSmhfempOQ2ZPRG15d09EMGhVOG9KOVpWZXZGUVYtMm9oX0JuN2Y3M0pXQ01YZUVNS0lvUFV4b2kyRTY5SHRNekxR?oc=5",
-   "visto_em": "2026-12-13"
-  },
-  {
-   "id": "n-empresas-correm-contra-o-tempo-para-tentar-baixar-aliquota-de-novo-imposto-da-re",
-   "titulo": "Empresas correm contra o tempo para tentar baixar alíquota de novo imposto da reforma tributária",
-   "fonte": "Estadão",
-   "data": "2026-12-12",
-   "hora": "09:09",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkVlQlNsV3o4U1cxVDUyNGc1bEhqX083UXE5WDFQQWJ4d2szTjUwZW9WWFBJYmZyUG93SDZoLUg2YzU4NTh1U2Ewekhtc0kwTGNiUVRNdXhsc2pHQXJfelVGVDlIc1hfOTQ1MnpxejVSUG1jRjZNbWpUb1FTd0x6NTRvdDJhdklDM0dWZWh6NXU?oc=5",
-   "visto_em": "2026-12-12"
-  },
-  {
-   "id": "n-especialistas-veem-risco-de-judicializacao-em-taxa-das-big-techs",
-   "titulo": "Especialistas veem risco de judicialização em taxa das big techs",
-   "fonte": "O GLOBO",
-   "data": "2026-12-12",
-   "hora": "04:00",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeFlwTEFtNDhKUkdFU2ZIbGxzT1Y3Vk1TWVBFWHktQVlJN3hPVjlOUzBhSWJENzNBazNZZGMxVU9YSVFQaVFGZ0wzaEp0R3VTZUJmd0p6MzhpdkFORGZHbG1yN29hQUY5Wmxldm00VjlGYXFVNmlncUFvcVUxM0g1RFgwWmlYLWg5VXVsUDNHQUZrY2lldmI3N3NaMHVtOU1WTlF1RUxtTFBsOEY3cnhPUnc0UmlGWmJjUWxOWUdSS2HSAc8BQVVfeXFMUFhRemFiSTVKWUViZ3VGTjFERTBQYzRJTHNCTFNMdWtOUFJWNnQzSUJNSWlJbDNMczlucE1yN19fMDJHcmJXUE1zdUl6U2Q4VERyaEVCZVVkQ2JzV1Q3RnpyR3RHR3dQSkdyeEo2UzZEekZyMVBMSDd5dm9ESUgwc3kzVlc3WlNwM0RobU9FcGZDTk1ETE03elkxX1pjdFBrZFZ5c2luWEltUHEzRlNwSDV5ODJ0V1Z3cW9NYmVBUnl5QUJIX0RrMXZrUTJUdTVZ?oc=5",
-   "visto_em": "2026-12-16"
   }
  ]
 }
