@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:03Z",
+ "atualizado": "2026-12-18T23:44Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -324,6 +324,15 @@
    "visto_em": "2026-12-16"
   },
   {
+   "id": "n-senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores-sena",
+   "titulo": "Senado estende incentivo tributário a reciclagem, Copa 2027 e outros setores — Senado Notícias",
+   "fonte": "Senado Federal",
+   "data": "2026-12-16",
+   "hora": "21:48",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHZJbm9LZWt1bmFrVnpnU0pKR244V3VjNnpFSmgzWkluMW5hUkxvMlM3UEEyUHlvMDRUNlJhbkQyVHpBQ1hsQ3l0cDVINGlMY0ZSX0x2V0JKckdBMmlKWkVaSHpEZnY5NlRXUXhvalJIakZSUjd2UHM2NXJ5eURsdmoteDh0N3BtOVlGMXdZMk9WZlNRWXhONHlzcWExcFFKRkQtd0NUSFZHcjV1RWU3V09VYXVDRXNFOUtnbFlpYVZoX1NYS280ZW9QU2g?oc=5",
+   "visto_em": "2026-12-18"
+  },
+  {
    "id": "n-camara-muda-texto-apos-pressao-do-governo-e-cita-taxacao-de-big-techs-para-compe",
    "titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
    "fonte": "Estadão",
@@ -394,15 +403,6 @@
    "hora": "10:21",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaG44c0RqaEpyVmxKWGJ2RXVKa0Nld0tXRkZRQ1I5VE03SHlZUlFWdm11ZlFRVzBXTDd3MnVMcXJOY2dXVUJTRjZaajBPRElBcldWSkdQS3NqZVNBajV6SHZSX0YyREhMb2pZNjhfSzRIV2VRN0p6MkxjS0lwSnY0SEgzWE9jRGhsOHd3cTA1Tm9nblJlQk9aNQ?oc=5",
    "visto_em": "2026-12-17"
-  },
-  {
-   "id": "n-lei-que-eleva-imposto-sobre-bancos-e-taxa-big-techs-e-sancionada-diz-planalto",
-   "titulo": "Lei que eleva imposto sobre bancos e taxa big techs é sancionada, diz Planalto",
-   "fonte": "InfoMoney",
-   "data": "2026-12-16",
-   "hora": "10:14",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2FvTHhmb2dGMUlaMkRtTUs1S0RRSGJsLWE1a3hnOUw3YXV4TURkN2dZR3dNNVQ0SENMUWJHVmZwSkthaEx2eEJ1NnZJV3RYUnZTVF9KNW1qYmlZVEYydXo1SHlmSDJ6UlExN1M4eGxZVjVIb1JlUlJtQnNfX2tsUm8xWXFfb2Y2WU9fcnNpbkNMMjgwd2drZC1BMzZIdXVnSkQ3QWhsY1VsV3c1Wi1JclpFckM4TlnSAbwBQVVfeXFMTnFRR2p0N0JfeU9RX04yb1ZlclUyaFNCWjVsaXFrdzVJQWk0bGR2UTE0N3JiX3dYT29RUmJhTnFnQ0w0a2VTYjFKakNHSV96ZDJuXzNBcTFNekQwQkYtRnFTeEJScUlIQ2tOaHVlSGJ3SkpSSUdpaWw4VEFkRXkxZURJSWxRWnJWVE8xQVJLZ1VSWUdaYzZUeWNQWmRvdHJoQ05yVE9mN3VqSFM0MjRTTUtBcV9FaENKWmNtaU8?oc=5",
-   "visto_em": "2026-12-16"
   }
  ]
 }
