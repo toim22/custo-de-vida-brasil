@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:44Z",
+ "atualizado": "2026-12-19T14:14Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -288,6 +288,15 @@
    "visto_em": "2026-12-17"
   },
   {
+   "id": "n-o-que-falta-ser-definido-para-a-reforma-tributaria",
+   "titulo": "O que falta ser definido para a reforma tributária",
+   "fonte": "Exame",
+   "data": "2026-12-17",
+   "hora": "17:14",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGM4TGhLTFpOdzZWdGNwUnNWUEtPSkFuemdNclJhX3dHZXR6RWVQbDVnVWtnSkFTeFI1SmdDV3YydGRpVjZtVmtVMll3Y25PSE16MmdUeFdUTlg2Q0RiWTNLLWtya1VxWVYyOTZXTzh2c09CR0JaOW9jREJJcy04R1F0QzJleE11elE?oc=5",
+   "visto_em": "2026-12-19"
+  },
+  {
    "id": "n-pt-propoe-taxar-alta-renda-em-ate-20-para-ampliar-o-simples-nacional",
    "titulo": "PT propõe taxar alta renda em até 20% para ampliar o Simples Nacional",
    "fonte": "Poder360",
@@ -394,15 +403,6 @@
    "hora": "10:47",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmFsUzNwdU44d1hHaEpxUHZSOENmSEpjVk91S1VUZXZueEJJRklmSlJBUGZYSXo1X1B4U3FRVkIzNDB1cXRzTVlHN2s1MlBEdnBjWU0tcnNTY1NpSFFfc1FyaEZZaklRbTBRWEstOWlJT3ZjcUFXRkxpTDhyNExOV19UUTczaTBSV29sVm9sNWpZUWJuWF9XcXB3NEhESXFQVkRZQ29tRVlLcFpN?oc=5",
    "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-governo-sanciona-pl-do-ajuste-fiscal-que-taxa-big-techs",
-   "titulo": "Governo sanciona PL do ajuste fiscal que taxa big techs",
-   "fonte": "Metrópoles",
-   "data": "2026-12-16",
-   "hora": "10:21",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaG44c0RqaEpyVmxKWGJ2RXVKa0Nld0tXRkZRQ1I5VE03SHlZUlFWdm11ZlFRVzBXTDd3MnVMcXJOY2dXVUJTRjZaajBPRElBcldWSkdQS3NqZVNBajV6SHZSX0YyREhMb2pZNjhfSzRIV2VRN0p6MkxjS0lwSnY0SEgzWE9jRGhsOHd3cTA1Tm9nblJlQk9aNQ?oc=5",
-   "visto_em": "2026-12-17"
   }
  ]
 }
