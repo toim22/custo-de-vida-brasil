@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T14:14Z",
+ "atualizado": "2026-12-19T23:04Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -270,6 +270,15 @@
  ],
  "noticias": [
   {
+   "id": "n-joao-gabriel-archegas-critica-taxacao-das-big-techs-principio-do-poluidor-pagado",
+   "titulo": "João Gabriel Archegas critica taxação das big techs : ‘Princípio do poluidor-pagador’",
+   "fonte": "Revista Oeste",
+   "data": "2026-12-19",
+   "hora": "14:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTU4VDBhTUZxWlRoM01sZVdVYXoyaEhtcDBCRXlDRDRzdDdLbW5rUGdiLUJTUWltVnlaTGo3bktxMWh0OFAyOWdWQ1ltNEFsRWdsaWJJWkdubXFCeExoUWFsb3NDbnB6R2FXenpNcDFfdTVJbWNTV0ZjaGkzakVqcmZDWWp1MkU1UG5pRGllRWl3TmdDamdFaXVrbEF4UGt6QXlMZVFOOU5RTlFBNW5FblJXTDdGYzdLX0lJ?oc=5",
+   "visto_em": "2026-12-19"
+  },
+  {
    "id": "n-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro",
    "titulo": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
    "fonte": "CNN Brasil",
@@ -394,15 +403,6 @@
    "hora": "11:09",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFdTVDd1TWE0TnBlbUxWSFRIY29DODR5MFlZSDBfSXloME5iODYzM012VERiODRobVFZcUxqamF2SE03SC1YVDUta0t4N2RScWZwaC1ob2JXVEFPTnhKaFFxbFdOUjhUNGY3OG1HQV83UTRHdzVyaklxMDEtVHNDeHcwYmpTcnh2bFhXeWJURlRKUThNcFlDVE5aaWRSWFV6N2lkTFRoZmVKSi1pMVFtQ2c0a1E4MWpWT2poblQyQQ?oc=5",
    "visto_em": "2026-12-17"
-  },
-  {
-   "id": "n-planalto-sanciona-projeto-do-pacote-fiscal-sobre-taxacao-de-big-techs",
-   "titulo": "Planalto sanciona projeto do pacote fiscal sobre taxação de big techs",
-   "fonte": "CNN Brasil",
-   "data": "2026-12-16",
-   "hora": "10:47",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmFsUzNwdU44d1hHaEpxUHZSOENmSEpjVk91S1VUZXZueEJJRklmSlJBUGZYSXo1X1B4U3FRVkIzNDB1cXRzTVlHN2s1MlBEdnBjWU0tcnNTY1NpSFFfc1FyaEZZaklRbTBRWEstOWlJT3ZjcUFXRkxpTDhyNExOV19UUTczaTBSV29sVm9sNWpZUWJuWF9XcXB3NEhESXFQVkRZQ29tRVlLcFpN?oc=5",
-   "visto_em": "2026-12-16"
   }
  ]
 }
