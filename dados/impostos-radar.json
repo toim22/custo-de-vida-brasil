@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T14:36Z",
+ "atualizado": "2026-12-20T23:36Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -279,6 +279,15 @@
    "visto_em": "2026-12-20"
   },
   {
+   "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
+   "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
+   "fonte": "Estadão",
+   "data": "2026-12-20",
+   "hora": "01:59",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
    "id": "n-juros-altos-aumento-de-impostos-e-a-perpetuacao-da-pobreza",
    "titulo": "Juros altos, aumento de impostos e a perpetuação da pobreza",
    "fonte": "Gazeta do Povo",
@@ -322,6 +331,24 @@
    "hora": "17:14",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGM4TGhLTFpOdzZWdGNwUnNWUEtPSkFuemdNclJhX3dHZXR6RWVQbDVnVWtnSkFTeFI1SmdDV3YydGRpVjZtVmtVMll3Y25PSE16MmdUeFdUTlg2Q0RiWTNLLWtya1VxWVYyOTZXTzh2c09CR0JaOW9jREJJcy04R1F0QzJleE11elE?oc=5",
    "visto_em": "2026-12-19"
+  },
+  {
+   "id": "n-pt-quer-taxar-grandes-fortunas-para-subir-teto-do-simples-relator-ve-impacto-de-",
+   "titulo": "PT quer taxar grandes fortunas para subir teto do Simples; relator vê impacto de R$ 20 bi em 2029",
+   "fonte": "Estadão",
+   "data": "2026-12-17",
+   "hora": "16:31",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSENxQ3ExM1laSkJvS0wybUkwa2o3ZjV2UlRyYTEwWU5hWFZTU1oyaHRaRHhWY0dPZFNzR3FTVTk5WmowdDM2aEtvOGp6VklxV1JvUld4bEJWZkRib2lFeVVUYVllU0ZnQTJUUENtRFhBdnBJam9LUDl2LXFFUnI0N0tUdGxBR2lGUHJGZFVOM0lTQmFwV2l0bmlSZFk2d3YwUUhzSXpTRzNEZjItYjl0WHNTNVdCbl9SMXFWS2p4QTR3YkF1VHZZNEhYUljSAdIBQVVfeXFMT1A2TmprS3NIN0gwRlZXRHV0U0VsN1A4aGJwMFNYTkxGcTkycnhNMUxuTWZJaVNFWGR6M2JycWgzaGZ5VjdtcXUzanEzYVczSHlHNHdldzBsUTMyZi1Ibnh6eGFwVHZxNFd4WElPMVlUMEE5d1dHUHFucmx2RUZSZjBUSlZtZFBVVEhYSk1fNlhNN1M2Q3JSZUhTeG9qUFVkSndmTi1ESlZTblp4WTVZb0hvZDZfSExoZXhmOWRhM1FIT1A4a0pFbGcxYWE0czk4bk1n?oc=5",
+   "visto_em": "2026-12-20"
+  },
+  {
+   "id": "n-lider-do-pt-quer-tributar-grandes-rendimentos-para-compensar-ampliacao-do-simple",
+   "titulo": "Líder do PT quer tributar grandes rendimentos para compensar ampliação do Simples",
+   "fonte": "Valor Econômico",
+   "data": "2026-12-17",
+   "hora": "16:27",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjJzcFpNVS16UmVwUzl4X1VIV3J0bGdqNGpMUmVHaHZVRm9UWGRocjh0RXlTejd1RGpSLU02ZFM2N1dNWXAxUWp3SnlwdlppLXRpSllJdTFLSWgxdTZRc3p4RDZFNG42dU1lTTZad3ROTlZJOTczU1FTbzgzbUhaLVU0alZ3N3dlanhLakxqTW5OcGxtZGo4bE9jRWFnaFNyem1MN3VkM1A0dE4wN1U3bUdoV1dkRFpQck9HbG5zNF9xN0h5ZThRclRyWWpWeTk3ODFCSk930gHkAUFVX3lxTE5LSmpGQldJUV9yazJhcFU3b0NoZ1R5Sk5NcWJ4WkY0THBncjRmVGlWaGF4eEluSzBJMW5tNnRVb2V3ZG5BNGhnTUJ2NmV4SkFKWUtsSkRpY1Z5T2hiOG9jMjlETlRMYTZocXEtd0tTcWloX29pWE40YWJ3OXhWX1JWT3hETmdQMkJfUGsxLW4xZ2JNTE9NRzVJZ1FUcWNtSmFKTGZlNXJfNTMzUldiT2RVU3lnRnRoeEJiUmVENlZrNTVwcGUyb2pFbkUxZ05vZ01xaEpBektnU3JVMkxTMmc0cWV1Yg?oc=5",
+   "visto_em": "2026-12-20"
   },
   {
    "id": "n-pt-propoe-taxar-alta-renda-em-ate-20-para-ampliar-o-simples-nacional",
@@ -376,33 +403,6 @@
    "hora": "21:42",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZWFJQ05JWXJiTlFoSVJSMnM1bWk2SHlWWC0zU09INlFmZHJncTg3TkthV3JrTVV3dV9ydTdGcjJ3bG1rWWpwbFlBdlhJTVBmV0hCcTBvNVk1UjBOdFZQRUY3S3Z3XzNyZ2xsaHUtcHcweEZEcWN0WG1vQ3I5b3phaFZMQlE1RnJFdWRsLWFieVpDWUdQbC1ROC0ybExNZ3hjRmZXOEFZM0xLckdTTWVKSHctazhsMXBvRnpMZG9sbkUwaTdxbkZ1eHZwRFhiT1XSAdQBQVVfeXFMTm1EYzFZYW5kYUZXbVV3NEJWcHJaMmNrdDRtb0FQNS1oRnVlSWNHOHFzRXFYU2NWX25iRGhyU1lLMDFPWTdWT2h4VVBvU0VvY2VqUHRTbUlURDdZMi11N0NhR1ctazQ5eHVJb3NMVDczUXZiQ3JWTDlTMmdqRUFRcGh3MUloNGlXUFFlNkhFVHdBU2VJWU93YVBaTDJhYUp1d2pHZ2RRVDM0bmNPTnhSOFFwS01Jc0tMMlFFejRUMUJkWVZLcXAwVC05c3VsTEZJNzBrV1k?oc=5",
    "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
-   "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
-   "fonte": "Estadão",
-   "data": "2026-12-16",
-   "hora": "16:07",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-big-techs-quais-empresas-se-enquadram-na-categoria-do-novo-imposto-no-brasil-",
-   "titulo": "Big techs: quais empresas se enquadram na categoria do novo imposto no Brasil?",
-   "fonte": "Estadão",
-   "data": "2026-12-16",
-   "hora": "16:00",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPelJYbTBvZlJ6ZktLWHZ0QUxMaGpUdkdCUGhMZHBuUEkyTlpVX3prR1pFZ1gzaEcwQjVPc1FfdS01aXdfbHg1SjJNR3VaQUJPZ0E4RmxndkNnYWpfdWp1a0RVTVdzMjFNalUxVlFrSlpGc2NOZXFMTElIZkJyVXNzNkN5b3FsMl81VVdMRjZkQ2JkNFVHYV9LbW9xUUI3VGNyWTJyLXBuaUtMVWVtcFZjUHJNUlJfQkFTRkszZXB30gHDAUFVX3lxTE1kZGpqN093Yjd3NFlBR1JmdzRGM19GRklTSDZWQ3h4RExYYTh0NlN6d0JrOEpSLWpneW51X3djbDloZnRrcWo2T3hCX2dEUU8zaV8xbVhZOWc5TFpQT2tfZjRHS2dwMGI4QVAtbFpwNGwzejZwaXhoMDc1dE9pUlRpNkpLdG9DOGJrYWRFZTVaMk1vMlhoT1YtVUtaYWJoMDdnckNZLTNYYXFVbjJlSVViUTJFMGQtUFdmb0lYS3hPX2F3WQ?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-governo-sanciona-lei-que-cria-imposto-sobre-plataformas-digitais-e-aumenta-onera",
-   "titulo": "Governo sanciona lei que cria imposto sobre plataformas digitais e aumenta oneração dos bancos",
-   "fonte": "VEJA",
-   "data": "2026-12-16",
-   "hora": "13:25",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmVFNmJfVnZWTG0yN2NIcy01RWsza0JhV21vT3lkajYxdllDT0tsaEVsSEN2S0ZFeThySEtBMGh5MXFUeUFxcGY2Y0U1VzFtNVBsVzBfNnZNcjBRLXkwWmd2cU5hSksyM2dMNnJqc2lZcy16dUtBYmprVHlLSUpmRFd6Rm16aXRGbUxRQ3R5cVliWC1zQU94NUhsUFd4VWtTcXZUeXgtS0NhMFRZX0JYcmVrOWJtbWxCdjNFMTh2Y2VpeC1tdGQwUWJn?oc=5",
-   "visto_em": "2026-12-18"
   }
  ]
 }
