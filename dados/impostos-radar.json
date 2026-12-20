@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:04Z",
+ "atualizado": "2026-12-20T14:36Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -270,6 +270,24 @@
  ],
  "noticias": [
   {
+   "id": "n-feita-as-pressas-taxacao-das-plataformas-digitais-tem-abrangencia-e-efeito-incer",
+   "titulo": "Feita às pressas, taxação das plataformas digitais tem abrangência e efeito incertos",
+   "fonte": "VEJA",
+   "data": "2026-12-20",
+   "hora": "08:00",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUdKUnRGajYwXzU3cTM1WDB6eThUREloLTNaTkVJUGxXN1RjNUZGREJNODZjV2JFNGFYbnFFRHZYZkR3UERoN1lkUmFEVFBiaXRRRThWam9hdUw5alhNemRTcTlRa3QwOG52UEp3WGtaUFlQT2VmRjdZd2xaa2c0MmhraEFEMGxfSVJ0NW9FdWtJcGRidXRQQUxvSjVVUUkxSi1tSXJudlhhdGZPYzg4ZFRzUXVadw?oc=5",
+   "visto_em": "2026-12-20"
+  },
+  {
+   "id": "n-juros-altos-aumento-de-impostos-e-a-perpetuacao-da-pobreza",
+   "titulo": "Juros altos, aumento de impostos e a perpetuação da pobreza",
+   "fonte": "Gazeta do Povo",
+   "data": "2026-12-19",
+   "hora": "18:00",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUdWNHJfdHZTMEdVSVA5dmZCVmp4eTVtZ2lDcDU3NWtxaG8zcW5JRnRGRmUxekl5TXBwdllMVTlnNFRRbFR4UHNfWG43aUhvTGF5WG5xVkpCak9sRlFwUjRKdGstTW1NTHg2T0JuQmtVcXBlUEJ5SHNFN2F2dTZGRFVWWmNJRDA?oc=5",
+   "visto_em": "2026-12-20"
+  },
+  {
    "id": "n-joao-gabriel-archegas-critica-taxacao-das-big-techs-principio-do-poluidor-pagado",
    "titulo": "João Gabriel Archegas critica taxação das big techs : ‘Princípio do poluidor-pagador’",
    "fonte": "Revista Oeste",
@@ -385,24 +403,6 @@
    "hora": "13:25",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmVFNmJfVnZWTG0yN2NIcy01RWsza0JhV21vT3lkajYxdllDT0tsaEVsSEN2S0ZFeThySEtBMGh5MXFUeUFxcGY2Y0U1VzFtNVBsVzBfNnZNcjBRLXkwWmd2cU5hSksyM2dMNnJqc2lZcy16dUtBYmprVHlLSUpmRFd6Rm16aXRGbUxRQ3R5cVliWC1zQU94NUhsUFd4VWtTcXZUeXgtS0NhMFRZX0JYcmVrOWJtbWxCdjNFMTh2Y2VpeC1tdGQwUWJn?oc=5",
    "visto_em": "2026-12-18"
-  },
-  {
-   "id": "n-toffoli-nega-liminar-para-adiar-implementacao-de-reforma-tributaria",
-   "titulo": "Toffoli nega liminar para adiar implementação de reforma tributária",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-16",
-   "hora": "11:18",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMHVLQWxfenU5c3hCd3RtNkhmQWQ5ckhTalN3MzNFWmZrRXRKQjIyMHZuMEU5RGtTM0hINGVPbE5maEZzbDdRREJPQXNwdFltYk85Y0czRzJpdEFMVmwwV2RqbjJvTWNWSnVDWDBKSHlFRm15eDg2QW1tamtQNHlGTTU2Mkp6akZkT2VjdG5fUVM5Q0h3LVVIaXo2NjI3RU9Ka0lOTE8tM0ZvcGlEeWF1VDlmXy1YMEh3Rlg1RXpYMmhVUQ?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-do-ifood-ao-uber-quanto-a-taxa-das-big-techs-pode-pesar-no-bolso-veja-simulacoes",
-   "titulo": "Do iFood ao Uber: quanto a taxa das big techs pode pesar no bolso? Veja simulações",
-   "fonte": "Exame",
-   "data": "2026-12-16",
-   "hora": "11:09",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFdTVDd1TWE0TnBlbUxWSFRIY29DODR5MFlZSDBfSXloME5iODYzM012VERiODRobVFZcUxqamF2SE03SC1YVDUta0t4N2RScWZwaC1ob2JXVEFPTnhKaFFxbFdOUjhUNGY3OG1HQV83UTRHdzVyaklxMDEtVHNDeHcwYmpTcnh2bFhXeWJURlRKUThNcFlDVE5aaWRSWFV6N2lkTFRoZmVKSi1pMVFtQ2c0a1E4MWpWT2poblQyQQ?oc=5",
-   "visto_em": "2026-12-17"
   }
  ]
 }
