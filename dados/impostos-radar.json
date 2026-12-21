@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:36Z",
+ "atualizado": "2026-12-21T17:57Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -270,6 +270,15 @@
  ],
  "noticias": [
   {
+   "id": "n-reforma-tributaria-por-que-o-pedido-adiamento-foi-necessario-e-como-explicar-a-p",
+   "titulo": "Reforma Tributária: por que o pedido adiamento foi necessário e como explicar a perda de arrecadação",
+   "fonte": "O GLOBO",
+   "data": "2026-12-21",
+   "hora": "09:23",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRHNMMUFUaE1DWERDUlpLQnJrVjEwV015V016M1lWZnB1R253b3VlTnRYTnFvNUl5QUVlRHNFblJqLUxuQjN1NUJWUEFKT1FZWkpTMnY4QVdxUEdFR2NYSW9HQnJ6bElIdlZ0RjQ3dHRGQWhWam1UR3hfbWxRdm9fS1EyYndoWlJsbFppRUFPX1R5REJueG5TVEE1aElaY2NuS1h3QXd1YjZZOEZQSDNXYmpiMmhlR3VMZFFvZUVjdmxTaHNYR2VLZkVZVm1FTERqU2lhbTlVaEM5eldlbk12WHpNVE0xdEM2S19kd1ZxNzNFcllzMHfSAYQCQVVfeXFMTV9hMDY5U0YxWTV5TWlpenpTcjEyUmJDN2tfb0FjUWxQMncxdVZZSmtGcUI2RXF4ektScmllel9ERnM0SGRmMkhPVG0wZUFNRERUaU9jY0RBMWF6d2x3WkFKRW5Kajl2QnQ5XzhnMTRBb0R6RS1FRkVlcUpDSUJFbmV4d1g5Vy1UenFzWFRWa19scFhyUHdqZ3VjbjNMOC0zTllUNlRzM0lTQkhkTnhBV0M3RVczZEFvTlQ1WmVyeTNUcUVocnNGN3FOeHNSdjFRbkR5MkVpM3dRS0lULXhmb2FBemp3T3pnS3h4cnBiNk5PZVp3dWxjbFpuSWU0ellIVXE0aGI?oc=5",
+   "visto_em": "2026-12-21"
+  },
+  {
    "id": "n-feita-as-pressas-taxacao-das-plataformas-digitais-tem-abrangencia-e-efeito-incer",
    "titulo": "Feita às pressas, taxação das plataformas digitais tem abrangência e efeito incertos",
    "fonte": "VEJA",
@@ -297,6 +306,24 @@
    "visto_em": "2026-12-20"
   },
   {
+   "id": "n-governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+   "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19",
+   "hora": "17:26",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSy1KTXUwZFl5S2wySC1WYjBETlNINW9WeUZERGV5NUtPY2VOS29iVWswVWIxWDMxUEt0QVVzeUJNcWVqRkJ3YkIwb3N6OVZxc0gyejlGSXlNbXozNXRpT01nUkVqbkpIQ1N1SjA3b2N0bnNYT3pUbWRhNHh0VFFNSkpxLUw3VWd2UWh5V19ZLWZZdlNlU0Zsa1Q2cEt0SWY5UTgyeWNpR29nV1pmQWEwSXk2UFBZRDdDeS1WN2VB?oc=5",
+   "visto_em": "2026-12-21"
+  },
+  {
+   "id": "n-reforma-tributaria-entenda-o-que-sao-cbs-e-ibs-e-o-que-muda-em-2027",
+   "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+   "fonte": "G1",
+   "data": "2026-12-19",
+   "hora": "16:44",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVlbjBrZEF5MmVMZDB6UFlUblFvbmNtZkRBQXZuT0MzeUpsN3h0VUlwZU5XclZpaUFIQjFjQ291QXBsTUgyNHEzYkpFV0YxUlBYR0NYRVpnVHk1UHB1dFZ4V05nNEtKUW83WXRTdlR2bGNiS3c2dGRuTzY1VlVWX25LcFFQaHVDX3lhREhzQ1Rid3JQRFh4azlHUUxGZ2lVMGdOTWVZZFB2N3NrZERIeWFB0gGyAUFVX3lxTE42VWVuMGtkQXkyZUxkMHpQWVRuUW9uY21mREFBdm5PQzN5Smw3eHRVSXBlTldyVmlpQUhCMWNDb3VBcGxNSDI0cTNiSkVXRjFSUFhHQ1hFWmdUeTVQcHV0VnhXTmc0S0pRbzdZdFN2VHZsY2JLdzZ0ZG5PNjVWVVZfbktwUVBodUNfeWFESHNDVGJ3clBEWHhrOUdRTEZnaVUwZ05NZVlkUHY3c2tkREh5YUE?oc=5",
+   "visto_em": "2026-12-21"
+  },
+  {
    "id": "n-joao-gabriel-archegas-critica-taxacao-das-big-techs-principio-do-poluidor-pagado",
    "titulo": "João Gabriel Archegas critica taxação das big techs : ‘Princípio do poluidor-pagador’",
    "fonte": "Revista Oeste",
@@ -304,6 +331,15 @@
    "hora": "14:00",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTU4VDBhTUZxWlRoM01sZVdVYXoyaEhtcDBCRXlDRDRzdDdLbW5rUGdiLUJTUWltVnlaTGo3bktxMWh0OFAyOWdWQ1ltNEFsRWdsaWJJWkdubXFCeExoUWFsb3NDbnB6R2FXenpNcDFfdTVJbWNTV0ZjaGkzakVqcmZDWWp1MkU1UG5pRGllRWl3TmdDamdFaXVrbEF4UGt6QXlMZVFOOU5RTlFBNW5FblJXTDdGYzdLX0lJ?oc=5",
    "visto_em": "2026-12-19"
+  },
+  {
+   "id": "n-split-payment-entenda-o-que-e-e-se-pix-sera-taxado-na-reforma-tributaria",
+   "titulo": "Split payment: entenda o que é e se Pix será taxado na Reforma Tributária",
+   "fonte": "Band",
+   "data": "2026-12-19",
+   "hora": "11:22",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkN1RzVfRUlaOUk1Wm9MZTRIdHkwb2ptY3BHRlNaOE1TY0ZKOUs2eXBzZ0w5MkZCNEQ5SVJ6SnhEb013WkRyTk9Sc3pkZFg5eGN2SkkyVWg3b0lyazNUTlJLRnhiRWZON0htRXAyOC1FWDFIdWpBeFZmdmJfQjhZWDhqdU5feHJaTWVsOHo3UE9ielNxYlNCZF9xVHZHUzJDSUJ2S0tON28?oc=5",
+   "visto_em": "2026-12-21"
   },
   {
    "id": "n-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro",
@@ -367,42 +403,6 @@
    "hora": "01:17",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpIVXh0cThmaDhFTkNiUG9JaXRMRzU1YkI2VThlWC1xWTVfYVVnTml0N0JxMXBUdEZ1Q0NvV0MtdjRUQk1LRFcxV0FmWXFsdzlNS0I3b2V2T2VhbE9WZk9YdjVIM3Z3MEc5WTRtWGVFMHVqYUlVY0RRWG9hbW4ybVQ5NjBnb042YjQzYVRqeW1oVlRaZnUzRF9DMTBYOU1ZbFZZNDFHancxZldaNTQ4QXhYaW96MlkxVnR1bWhR0gHMAUFVX3lxTFB5QnJTckYzRjIxeU9TbFZ6S0FlcFJZSTJtWUFka2FFY3cwanhSVTFJUWJuRTNwT1RqMmN4YVFicVZNbnJoRG1ScDhLYXRZUTZzWUlJbG9JOEZJWWVqOHVWUFpNRnhzcU1NYm5abVVmLVJSOWZMSGF3XzNWMFl4WUFRN01xb3lmQTF3TWRYd3l1aGZfX1pzR3FKNDRrOVY4TXFsaDNSNVlsZE9zLVhqWk1SS3hNRzR5WHcwVk5XMTVSek9DQ1lfbXFpU3psUw?oc=5",
    "visto_em": "2026-12-17"
-  },
-  {
-   "id": "n-senado-aprova-projeto-que-permite-a-produtores-rurais-adiar-pagamento-de-imposto",
-   "titulo": "Senado aprova projeto que permite a produtores rurais adiar pagamento de impostos da reforma tributária",
-   "fonte": "O GLOBO",
-   "data": "2026-12-16",
-   "hora": "23:28",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWU82R0VkTFBHVExrcGJReTYzTzV2b2ZJT2NGeEp3aXU4QThSS094aXprQkFsNkZQZWcyYXNMOGtQNmdYOGR5dWNTNGVPM29JNTN1Y29XTTV5VTAtbW81TkJ2UGFqTXkxTHVrM3d1Y3d6eWY4bFVGMldIVFRTR1ZkdUcwTW1sUU5ObE0xTmdZYlBBeUo0N3pUSWV2RTZpUVJiYml6ajk2bGYzTllvNkRadU9HSmh2V2x3ZTRQQklDUEVGQ1BxSG9FeEsyOWRmNzI1MnRIcmo0X3A0NUVSSldSdWxER19jOWcxSjNsV3hMVlNzcWEw0gGDAkFVX3lxTFB0LTBFLURHUHB2ckZnSnE0cTZDNU1fLTU1V1UwaEd1akF1ZlVnbmp6T3pqaXhFeDdzT1dLc242UjZNbTlxVU16SnVLd2VtQWZXcjZCb1dneVFab3ZiRVllcFV1WDU1N3o3NHlpMG55R2JBck5XSkZOWlF0bEtveXMxOHpKUl9DYTBtaHA5UlgxSW9zM1hicDlTSU1HVHV2M1JhYjRhQXVNRGFrUi1uOFFBVzBTQmd0NkEtMWNHRHZ0RkdmUGxrb3JrTG5pVWJ2U2JjVXdKRzlxa1R0V1Vyb2FLN1ZMYkF4a2RfRm1ZSTRxeWV6SURCVUs4eHhfUVNvSVNmbTA?oc=5",
-   "visto_em": "2026-12-17"
-  },
-  {
-   "id": "n-google-critica-pressa-do-brasil-em-regular-ia-e-tributar-plataformas-e-mercados-",
-   "titulo": "Google critica ‘pressa’ do Brasil em regular IA e tributar plataformas e mercados digitais",
-   "fonte": "Estadão",
-   "data": "2026-12-16",
-   "hora": "22:10",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONi1qMjNBV1dYdUg1Qnp4R2hTRTExTEx2c0JpR1hFc1U2dnZvQzRranZoY1hDZEdpdl8xa0dzR3FyWkdtUW9Qc1J0amV6cUtuZFAtSHdiTTlzZFVOeC1ab1JFcGkwaFc5ZFY0SUZSNVlRY1ZVUzdJNlczaE9IRE1hQURwRkRJSDdJYTZPajhsRDhTVWhhREh6YVI2Sjh3UEJLVzFLM2ZaUEFIclVLa29wSEt1V2ZYTWdGcUsxWnZ1N2l6RUY0YmVYSGdPQTEyZEHSAdQBQVVfeXFMTXJfdlZJeTJuNHBjWVo0STNvaUNJQS14S1VfMUlKVTZuVHBLbnR3OVpFWXJmckVlNnVFcnl1NF9SSml2eVk2MEJaZE1ucm1WNlNxSlJNVmx6c2JJTGRRZGhBS0lfUWU1ZFhXMVV0TGk4OGZuQjZ1eC1FZm0tdWxNRkpxMFFFc09JajRScC0wQUhlSEZsbDVBMGZzUDYyWmtWNUpUQVNJVElZLV95ZzV1STNqZmhhNTQ0ejYxbnlVVDVyaXV1cTdzbkFPbjI5Nnd4VlJrQzY?oc=5",
-   "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores-sena",
-   "titulo": "Senado estende incentivo tributário a reciclagem, Copa 2027 e outros setores — Senado Notícias",
-   "fonte": "Senado Federal",
-   "data": "2026-12-16",
-   "hora": "21:48",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHZJbm9LZWt1bmFrVnpnU0pKR244V3VjNnpFSmgzWkluMW5hUkxvMlM3UEEyUHlvMDRUNlJhbkQyVHpBQ1hsQ3l0cDVINGlMY0ZSX0x2V0JKckdBMmlKWkVaSHpEZnY5NlRXUXhvalJIakZSUjd2UHM2NXJ5eURsdmoteDh0N3BtOVlGMXdZMk9WZlNRWXhONHlzcWExcFFKRkQtd0NUSFZHcjV1RWU3V09VYXVDRXNFOUtnbFlpYVZoX1NYS280ZW9QU2g?oc=5",
-   "visto_em": "2026-12-18"
-  },
-  {
-   "id": "n-camara-muda-texto-apos-pressao-do-governo-e-cita-taxacao-de-big-techs-para-compe",
-   "titulo": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
-   "fonte": "Estadão",
-   "data": "2026-12-16",
-   "hora": "21:42",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZWFJQ05JWXJiTlFoSVJSMnM1bWk2SHlWWC0zU09INlFmZHJncTg3TkthV3JrTVV3dV9ydTdGcjJ3bG1rWWpwbFlBdlhJTVBmV0hCcTBvNVk1UjBOdFZQRUY3S3Z3XzNyZ2xsaHUtcHcweEZEcWN0WG1vQ3I5b3phaFZMQlE1RnJFdWRsLWFieVpDWUdQbC1ROC0ybExNZ3hjRmZXOEFZM0xLckdTTWVKSHctazhsMXBvRnpMZG9sbkUwaTdxbkZ1eHZwRFhiT1XSAdQBQVVfeXFMTm1EYzFZYW5kYUZXbVV3NEJWcHJaMmNrdDRtb0FQNS1oRnVlSWNHOHFzRXFYU2NWX25iRGhyU1lLMDFPWTdWT2h4VVBvU0VvY2VqUHRTbUlURDdZMi11N0NhR1ctazQ5eHVJb3NMVDczUXZiQ3JWTDlTMmdqRUFRcGh3MUloNGlXUFFlNkhFVHdBU2VJWU93YVBaTDJhYUp1d2pHZ2RRVDM0bmNPTnhSOFFwS01Jc0tMMlFFejRUMUJkWVZLcXAwVC05c3VsTEZJNzBrV1k?oc=5",
-   "visto_em": "2026-12-16"
   }
  ]
 }
