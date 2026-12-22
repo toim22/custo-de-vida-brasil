@@ -1,8 +1,41 @@
 {
- "atualizado": "2026-12-22T02:10Z",
+ "atualizado": "2026-12-22T15:54Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "camara-2668191",
+   "casa": "Câmara",
+   "numero": "PL 6.815/2026",
+   "data": "2026-12-22",
+   "ementa": "Altera a Lei nº 9.250, de 26 de dezembro de 1995, para elevar a alíquota da tributação mínima para as pessoas físicas que auferem renda anual superior a R$ 1.200.000 (um milhão e duzentos mil reais).",
+   "autor": "Afonso Florence (PT-BA) e mais 63",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668191",
+   "visto_em": "2026-12-22",
+   "ja_nos_cartoes": false
+  },
+  {
+   "id": "camara-2668094",
+   "casa": "Câmara",
+   "numero": "PLP 370/2026",
+   "data": "2026-12-21",
+   "ementa": "Dispõe sobre o tratamento e o compartilhamento de informações provenientes de documentos fiscais eletrônicos para fins estatísticos e de pesquisa econômica e altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).",
+   "autor": "Amom Mandel (REPUBLICANOS-AM)",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668094",
+   "visto_em": "2026-12-22",
+   "ja_nos_cartoes": false
+  },
+  {
+   "id": "camara-2668024",
+   "casa": "Câmara",
+   "numero": "PLP 369/2026",
+   "data": "2026-12-21",
+   "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre o fornecimento de informações fiscais destinadas à apuração de índices oficiais de preços ao consumidor.",
+   "autor": "Amom Mandel (REPUBLICANOS-AM)",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668024",
+   "visto_em": "2026-12-22",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "camara-2666902",
    "casa": "Câmara",
@@ -270,6 +303,15 @@
  ],
  "noticias": [
   {
+   "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
+   "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
+   "fonte": "Estadão",
+   "data": "2026-12-22",
+   "hora": "02:23",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
+   "visto_em": "2026-12-16"
+  },
+  {
    "id": "n-stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
    "titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
    "fonte": "SBT News",
@@ -306,13 +348,13 @@
    "visto_em": "2026-12-20"
   },
   {
-   "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
-   "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
-   "fonte": "Estadão",
-   "data": "2026-12-20",
-   "hora": "01:59",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
-   "visto_em": "2026-12-16"
+   "id": "n-setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+   "titulo": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-19",
+   "hora": "18:20",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5",
+   "visto_em": "2026-12-22"
   },
   {
    "id": "n-juros-altos-aumento-de-impostos-e-a-perpetuacao-da-pobreza",
@@ -394,15 +436,6 @@
    "hora": "16:27",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjJzcFpNVS16UmVwUzl4X1VIV3J0bGdqNGpMUmVHaHZVRm9UWGRocjh0RXlTejd1RGpSLU02ZFM2N1dNWXAxUWp3SnlwdlppLXRpSllJdTFLSWgxdTZRc3p4RDZFNG42dU1lTTZad3ROTlZJOTczU1FTbzgzbUhaLVU0alZ3N3dlanhLakxqTW5OcGxtZGo4bE9jRWFnaFNyem1MN3VkM1A0dE4wN1U3bUdoV1dkRFpQck9HbG5zNF9xN0h5ZThRclRyWWpWeTk3ODFCSk930gHkAUFVX3lxTE5LSmpGQldJUV9yazJhcFU3b0NoZ1R5Sk5NcWJ4WkY0THBncjRmVGlWaGF4eEluSzBJMW5tNnRVb2V3ZG5BNGhnTUJ2NmV4SkFKWUtsSkRpY1Z5T2hiOG9jMjlETlRMYTZocXEtd0tTcWloX29pWE40YWJ3OXhWX1JWT3hETmdQMkJfUGsxLW4xZ2JNTE9NRzVJZ1FUcWNtSmFKTGZlNXJfNTMzUldiT2RVU3lnRnRoeEJiUmVENlZrNTVwcGUyb2pFbkUxZ05vZ01xaEpBektnU3JVMkxTMmc0cWV1Yg?oc=5",
    "visto_em": "2026-12-20"
-  },
-  {
-   "id": "n-pt-propoe-taxar-alta-renda-em-ate-20-para-ampliar-o-simples-nacional",
-   "titulo": "PT propõe taxar alta renda em até 20% para ampliar o Simples Nacional",
-   "fonte": "Poder360",
-   "data": "2026-12-17",
-   "hora": "13:24",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObm92QllJaDBKUFZpbEM4SG5ZUkhDTzVfMFFNOGVzSEp0X09HTjIyeEU1NWtQbkg5TzRGSG53aXFfYjM5R2xuQTBremtuMzhFcXFuNWpXRFBONGpaTWRQWkJyOW1MR2phTHBvM19OMU4ycDdOMFhtTTZhY3hpbWxndEZacmJ6eVg4NUR4dGJOdHREM0h0RVpGTEFjZHd1MU8xdXVkLVhJNy1VVUxObXdHemhOUQ?oc=5",
-   "visto_em": "2026-12-17"
   }
  ]
 }
