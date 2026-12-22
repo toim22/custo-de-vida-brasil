@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T17:57Z",
+ "atualizado": "2026-12-22T02:10Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -270,6 +270,24 @@
  ],
  "noticias": [
   {
+   "id": "n-stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
+   "titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
+   "fonte": "SBT News",
+   "data": "2026-12-21",
+   "hora": "14:09",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV25rak5VZVRqajg1bkpTWjZmQjlJTDBkT1pSdGdHV3NPWmFZRmdac0JXWHowUl82TDF4a0l6Mnc5Wk9QRi1jc0RQQlMyS2w3Nk0zUGN0OWdJc210X29OcldsTVhMd2d4ZnAwOG9Ec2pOOUY1cDNKN2lWTEhEd2dudVZjNmd4WUpFdWhWQXh5VDJsZ0NyeTZjVUhpZ0ZUcjg?oc=5",
+   "visto_em": "2026-12-21"
+  },
+  {
+   "id": "n-o-que-falta-definir-para-a-cobranca-da-cbs-e-do-ibs-na-reforma-tributaria-em-202",
+   "titulo": "O que falta definir para a cobrança da CBS e do IBS na reforma tributária em 2027?",
+   "fonte": "ISTOÉ DINHEIRO",
+   "data": "2026-12-21",
+   "hora": "10:37",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QmFVX0JDOTBUTlNrNi1qYUxwTFNuWWFtLXVyOGJvLUJGNVU4ZFlpSkk5SVpUX1BRZ2oxSGN4XzBRU2FEaEVNb292UWhVTlpfOXA2d1ZRNW1UcEloTjgtcVdGMDhtWEY0eFpxOURYaTRVd1RjSjZSQQ?oc=5",
+   "visto_em": "2026-12-21"
+  },
+  {
    "id": "n-reforma-tributaria-por-que-o-pedido-adiamento-foi-necessario-e-como-explicar-a-p",
    "titulo": "Reforma Tributária: por que o pedido adiamento foi necessário e como explicar a perda de arrecadação",
    "fonte": "O GLOBO",
@@ -360,15 +378,6 @@
    "visto_em": "2026-12-17"
   },
   {
-   "id": "n-o-que-falta-ser-definido-para-a-reforma-tributaria",
-   "titulo": "O que falta ser definido para a reforma tributária",
-   "fonte": "Exame",
-   "data": "2026-12-17",
-   "hora": "17:14",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZGM4TGhLTFpOdzZWdGNwUnNWUEtPSkFuemdNclJhX3dHZXR6RWVQbDVnVWtnSkFTeFI1SmdDV3YydGRpVjZtVmtVMll3Y25PSE16MmdUeFdUTlg2Q0RiWTNLLWtya1VxWVYyOTZXTzh2c09CR0JaOW9jREJJcy04R1F0QzJleE11elE?oc=5",
-   "visto_em": "2026-12-19"
-  },
-  {
    "id": "n-pt-quer-taxar-grandes-fortunas-para-subir-teto-do-simples-relator-ve-impacto-de-",
    "titulo": "PT quer taxar grandes fortunas para subir teto do Simples; relator vê impacto de R$ 20 bi em 2029",
    "fonte": "Estadão",
@@ -393,15 +402,6 @@
    "data": "2026-12-17",
    "hora": "13:24",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObm92QllJaDBKUFZpbEM4SG5ZUkhDTzVfMFFNOGVzSEp0X09HTjIyeEU1NWtQbkg5TzRGSG53aXFfYjM5R2xuQTBremtuMzhFcXFuNWpXRFBONGpaTWRQWkJyOW1MR2phTHBvM19OMU4ycDdOMFhtTTZhY3hpbWxndEZacmJ6eVg4NUR4dGJOdHREM0h0RVpGTEFjZHd1MU8xdXVkLVhJNy1VVUxObXdHemhOUQ?oc=5",
-   "visto_em": "2026-12-17"
-  },
-  {
-   "id": "n-reforma-tributaria-senado-aprova-mudancas-para-o-agro-e-reciclagem",
-   "titulo": "Reforma tributária: Senado aprova mudanças para o agro e reciclagem",
-   "fonte": "G1",
-   "data": "2026-12-17",
-   "hora": "01:17",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpIVXh0cThmaDhFTkNiUG9JaXRMRzU1YkI2VThlWC1xWTVfYVVnTml0N0JxMXBUdEZ1Q0NvV0MtdjRUQk1LRFcxV0FmWXFsdzlNS0I3b2V2T2VhbE9WZk9YdjVIM3Z3MEc5WTRtWGVFMHVqYUlVY0RRWG9hbW4ybVQ5NjBnb042YjQzYVRqeW1oVlRaZnUzRF9DMTBYOU1ZbFZZNDFHancxZldaNTQ4QXhYaW96MlkxVnR1bWhR0gHMAUFVX3lxTFB5QnJTckYzRjIxeU9TbFZ6S0FlcFJZSTJtWUFka2FFY3cwanhSVTFJUWJuRTNwT1RqMmN4YVFicVZNbnJoRG1ScDhLYXRZUTZzWUlJbG9JOEZJWWVqOHVWUFpNRnhzcU1NYm5abVVmLVJSOWZMSGF3XzNWMFl4WUFRN01xb3lmQTF3TWRYd3l1aGZfX1pzR3FKNDRrOVY4TXFsaDNSNVlsZE9zLVhqWk1SS3hNRzR5WHcwVk5XMTVSek9DQ1lfbXFpU3psUw?oc=5",
    "visto_em": "2026-12-17"
   }
  ]
