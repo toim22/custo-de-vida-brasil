@@ -1,8 +1,19 @@
 {
- "atualizado": "2026-12-23T00:38Z",
+ "atualizado": "2026-12-23T15:50Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
+  {
+   "id": "camara-2668525",
+   "casa": "Câmara",
+   "numero": "PL 6.916/2026",
+   "data": "2026-12-22",
+   "ementa": "Institui diretrizes para a avaliação periódica de políticas públicas, programas governamentais e benefícios tributários no âmbito do Poder Executivo federal, estabelece mecanismos de revisão de gastos públicos e de transparência dos resultados e dá outras providências.",
+   "autor": "Amom Mandel (REPUBLICANOS-AM)",
+   "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668525",
+   "visto_em": "2026-12-23",
+   "ja_nos_cartoes": false
+  },
   {
    "id": "camara-2668191",
    "casa": "Câmara",
@@ -12,7 +23,7 @@
    "autor": "Afonso Florence (PT-BA) e mais 63",
    "link": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668191",
    "visto_em": "2026-12-22",
-   "ja_nos_cartoes": false
+   "ja_nos_cartoes": true
   },
   {
    "id": "camara-2668094",
@@ -307,7 +318,7 @@
    "titulo": "Projeto que muda legislação tributária de Porto Alegre não aumenta impostos, mas endurece tratamento a grandes devedores",
    "fonte": "GZH",
    "data": "2026-12-22",
-   "hora": "19:42",
+   "hora": "20:14",
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPc0kyQlZEUWpMSll6R1ZKN2RoUXlUdXFsdVpNaGZfdXJQNEhscGQzN2hpWVd2YzJyaTRtaUw1S3huNjZYMGdkNFh5Yl95SmtCVUVfWFo5N2dpMjByelNzVzlhWmRTaHh4MFFKVlllMTM0RE5odEMwbnJRT240OXNlbE9uOExpVDVwdzVOazhuT1Y5ZlQtQUZpTFFUNmlSMHJXdlF4Y3Y2WjhRempyMlpLRGExaWliUTZzT3RzZlRmLU1JNDBuNjBxU3NDa21wWEdrUWVFYlFFVFNHSnBGOXlSOUZoSnVhdDJBQ1lzUnZBRDR5ZWtCNHNEZ215NzlXMnBoZW5Oa2ctZDBFOURUcEZqU1RTdjJkRHZIRlJnR24yUDRZZWh6T0RwUjlTNFhINTNCQU5hQlBR?oc=5",
    "visto_em": "2026-12-22"
   },
