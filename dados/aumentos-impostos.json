@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22",
+ "atualizado": "2026-12-23",
  "desde": "2026-10-25",
  "nota": "Só impostos federais. Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
  "itens": [
@@ -52,16 +52,16 @@
    "apelido": null
   },
   {
-   "data": "2026-12-09",
+   "data": "2026-12-21",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-01-01",
+   "comeca_em": "2027-03-01",
    "desenho": "imposto",
    "titulo": "CBS de 10,5% no lugar do PIS/Cofins",
    "imposto": "CBS (novo, substitui PIS/Cofins)",
-   "resumo": "Novo imposto federal sobre consumo começa com alíquota de referência de 10,5%.",
-   "status": "Começa em 01/01/2027",
-   "valores": "O Senado fixou a alíquota de referência da CBS para 2027 em 10,5% (na prática, 10,4% mais 0,1% de IBS). O TCU tinha calculado 11,3% e o mercado esperava cerca de 9,5%. Itens da Cesta Básica Nacional ficam com alíquota zero; o IPI vai a zero, menos para produtos da Zona Franca de Manaus.",
+   "resumo": "Novo imposto federal sobre consumo começa em março com alíquota de referência de 10,5%.",
+   "status": "Começa em 01/03/2027 (adiado do dia 01/01)",
+   "valores": "O Senado fixou a alíquota de referência da CBS para 2027 em 10,5% (na prática, 10,4% mais 0,1% de IBS). O TCU tinha calculado 11,3% e o mercado esperava cerca de 9,5%. Itens da Cesta Básica Nacional ficam com alíquota zero; o IPI vai a zero, menos para produtos da Zona Franca de Manaus. Início adiado de 01/01 para 01/03/2027: até 28/02 seguem PIS/Cofins e IPI. Em 21/12 o ministro Toffoli (STF) homologou acordo que adia a cobrança para 01/03/2027, com a decisão ainda sujeita a referendo do plenário.",
    "efeito": "A CBS vai entrar no preço de quase tudo que se compra. Produtos que hoje não pagam PIS/Cofins e ficaram fora das listas de desconto, como a água mineral, passam a pagar a alíquota cheia.",
    "fontes": [
     [
@@ -71,23 +71,31 @@
     [
      "Gazeta do Povo",
      "https://www.gazetadopovo.com.br/economia/lula-aumento-carga-tributaria-impostos-2027/"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    ],
+    [
+     "AGU (gov.br)",
+     "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
     ]
    ],
    "instrumento": "PRS 76/2026 (resolução do Senado, vai à promulgação)",
    "apelido": null
   },
   {
-   "data": "2026-12-10",
+   "data": "2026-12-21",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-01-01",
+   "comeca_em": "2027-03-01",
    "desenho": "agua",
    "titulo": "Água mineral sai da cesta e paga 10,5%",
    "imposto": "CBS",
    "resumo": "Água mineral, hoje com imposto federal zero, passa a pagar a CBS cheia.",
-   "status": "Começa em 01/01/2027",
-   "valores": "Hoje a água mineral natural não paga PIS/Cofins nem IPI. Com a reforma, ela ficou fora da Cesta Básica Nacional e das listas de redução, e paga a alíquota cheia da CBS: 10,5% em 2027.",
-   "efeito": "O garrafão e a garrafinha tendem a ficar mais caros a partir de janeiro. Por isso a água mineral saiu da cesta básica do site e entrou nos itens do dia a dia.",
+   "status": "Começa em 01/03/2027 (adiado do dia 01/01)",
+   "valores": "Hoje a água mineral natural não paga PIS/Cofins nem IPI. Com a reforma, ela ficou fora da Cesta Básica Nacional e das listas de redução, e paga a alíquota cheia da CBS: 10,5% em 2027, a partir de 01/03 (antes era 01/01). Em 21/12 o ministro Toffoli (STF) homologou acordo que adia a cobrança para 01/03/2027, com a decisão ainda sujeita a referendo do plenário.",
+   "efeito": "O garrafão e a garrafinha tendem a ficar mais caros a partir de março. Por isso a água mineral saiu da cesta básica do site e entrou nos itens do dia a dia.",
    "fontes": [
     [
      "Abinam",
@@ -100,23 +108,31 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    ],
+    [
+     "AGU (gov.br)",
+     "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
     ]
    ],
    "instrumento": "Reforma tributária (LC 214/2025) com a alíquota fixada pelo PRS 76/2026",
    "apelido": null
   },
   {
-   "data": "2026-11-10",
+   "data": "2026-12-21",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-01-01",
+   "comeca_em": "2027-03-01",
    "desenho": "carteira",
    "apelido": "Taxa das blusinhas",
    "titulo": "Não volta, mas compra de fora paga CBS",
    "imposto": "CBS sobre compras internacionais",
    "resumo": "Compras em sites estrangeiros passam a pagar CBS de 10,5%, além do ICMS.",
-   "status": "Começa em 01/01/2027",
-   "valores": "O Imposto de Importação de 20% em compras até US$ 50 foi zerado em 2026 e o governo diz que ele não volta. Mas, a partir de 2027, essas compras passam a pagar CBS (10,5%, fixada pelo Senado em 9/12), além do ICMS de 17% a 20% que já existe.",
+   "status": "Começa em 01/03/2027 (adiado do dia 01/01)",
+   "valores": "O Imposto de Importação de 20% em compras até US$ 50 foi zerado em 2026 e o governo diz que ele não volta. Mas, a partir de 01/03/2027 (adiado do dia 01/01), essas compras passam a pagar CBS (10,5%, fixada pelo Senado em 9/12), além do ICMS de 17% a 20% que já existe. Em 21/12 o ministro Toffoli (STF) homologou acordo que adia a cobrança para 01/03/2027, com a decisão ainda sujeita a referendo do plenário.",
    "efeito": "Compras em sites como Shein, Shopee e AliExpress devem ficar mais caras em 2027, mas menos do que com a antiga taxa de 20%.",
    "fontes": [
     [
@@ -130,6 +146,10 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
     ]
    ],
    "instrumento": "Reforma tributária (LC 214/2025)"
@@ -189,17 +209,17 @@
    "apelido": null
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-21",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-02-02",
+   "comeca_em": "2027-03-01",
    "desenho": "imposto",
    "apelido": "Imposto do pecado",
    "titulo": "Cigarro e bebidas",
    "imposto": "Imposto Seletivo (novo)",
    "resumo": "Imposto novo sobre cigarro, cerveja, destilados, vinho e refrigerante.",
-   "status": "Começa em 02/02/2027",
-   "valores": "Cigarro: 66,7% + R$ 3,50 por maço de 20. Refrigerante e bebidas açucaradas: 2,6%. Cerveja: 4,2%. Vinho: 8% a 16%. Cachaça e rum: 20%. Uísque e outros destilados: 24%.",
+   "status": "Começa em 01/03/2027 (adiado do dia 02/02)",
+   "valores": "Cigarro: 66,7% + R$ 3,50 por maço de 20. Refrigerante e bebidas açucaradas: 2,6%. Cerveja: 4,2%. Vinho: 8% a 16%. Cachaça e rum: 20%. Uísque e outros destilados: 24%. Início adiado de 02/02 para 01/03/2027 pelo acordo homologado no STF em 21/12 (sujeito a referendo do plenário).",
    "efeito": "Imposto novo que substitui o IPI nesses produtos. O governo diz que em 2027 a carga fica no nível do IPI atual. As alíquotas definitivas, a partir de 2028, ainda vão ser propostas. O texto da MP foi incluído no PL 6.155/2026, que virou a Lei 15.588/2026, sancionada sem vetos em 15/12.",
    "fontes": [
     [
@@ -217,22 +237,30 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    ],
+    [
+     "AGU (gov.br)",
+     "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
     ]
    ],
    "instrumento": "MP 1.399/2026, incluída na Lei 15.588/2026"
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-21",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-02-02",
+   "comeca_em": "2027-03-01",
    "desenho": "carro",
    "apelido": "Imposto do pecado",
    "titulo": "Carros, barcos e aviões",
    "imposto": "Imposto Seletivo (novo)",
    "resumo": "Carro zero passa a pagar Imposto Seletivo no lugar do IPI.",
-   "status": "Começa em 02/02/2027",
-   "valores": "Base de 6,3% para carro de passeio, variando de 2% (híbrido plug-in a gasolina) a 12% (diesel). Gasolina: 6,5%. Zero para PcD/TEA, táxi e carros com selo de versão sustentável.",
+   "status": "Começa em 01/03/2027 (adiado do dia 02/02)",
+   "valores": "Base de 6,3% para carro de passeio, variando de 2% (híbrido plug-in a gasolina) a 12% (diesel). Gasolina: 6,5%. Zero para PcD/TEA, táxi e carros com selo de versão sustentável. Início adiado de 02/02 para 01/03/2027 pelo acordo homologado no STF em 21/12 (sujeito a referendo do plenário).",
    "efeito": "Entra no preço do carro zero no lugar do IPI. Também pega barcos e aviões.",
    "fontes": [
     [
@@ -250,22 +278,30 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    ],
+    [
+     "AGU (gov.br)",
+     "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
     ]
    ],
    "instrumento": "MP 1.399/2026, incluída na Lei 15.588/2026"
   },
   {
-   "data": "2026-12-16",
+   "data": "2026-12-21",
    "esfera": "Federal",
    "categoria": "comeca",
-   "comeca_em": "2027-02-02",
+   "comeca_em": "2027-03-01",
    "desenho": "dinheiro",
    "apelido": "Imposto do pecado",
    "titulo": "Loteria",
    "imposto": "Imposto Seletivo (novo)",
    "resumo": "Aposta na Mega-Sena e demais loterias paga 0,5%.",
-   "status": "Começa em 02/02/2027",
-   "valores": "0,5% sobre Mega-Sena, Lotofácil, Loteca e demais concursos de prognósticos, e também sobre fantasy sports.",
+   "status": "Começa em 01/03/2027 (adiado do dia 02/02)",
+   "valores": "0,5% sobre Mega-Sena, Lotofácil, Loteca e demais concursos de prognósticos, e também sobre fantasy sports. Início adiado de 02/02 para 01/03/2027 pelo acordo homologado no STF em 21/12 (sujeito a referendo do plenário).",
    "efeito": "Tributo que não existia sobre a aposta na loteria.",
    "fontes": [
     [
@@ -283,6 +319,14 @@
     [
      "Agência Senado",
      "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    ],
+    [
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    ],
+    [
+     "AGU (gov.br)",
+     "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1"
     ]
    ],
    "instrumento": "MP 1.399/2026, incluída na Lei 15.588/2026"
@@ -457,6 +501,26 @@
    ],
    "instrumento": "PL 5.855/2026",
    "apelido": null
+  },
+  {
+   "data": "2026-12-22",
+   "esfera": "Federal",
+   "categoria": "proposto",
+   "desenho": "imposto",
+   "apelido": null,
+   "titulo": "Imposto mínimo de quem ganha mais de R$ 1,2 mi",
+   "imposto": "Imposto de Renda da pessoa física (tributação mínima)",
+   "resumo": "Projeto quer aumentar a alíquota mínima de IR de quem tem renda anual acima de R$ 1,2 milhão.",
+   "status": "Protocolado na Câmara em 22/12/2026, sem votação",
+   "valores": "Hoje a alíquota mínima para renda acima de R$ 1,2 milhão por ano é de 10%. A ementa fala em elevar essa alíquota; o novo percentual não foi conferido.",
+   "efeito": "Não muda nada agora. Só atinge quem ganha acima de R$ 100 mil por mês, em média, se o projeto for aprovado e sancionado.",
+   "fontes": [
+    [
+     "Câmara dos Deputados",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668191"
+    ]
+   ],
+   "instrumento": "PL 6.815/2026 (deputado Afonso Florence e outros)"
   }
  ],
  "categorias": [
