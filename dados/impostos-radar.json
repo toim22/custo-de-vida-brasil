@@ -1,7 +1,10 @@
 {
- "atualizado": "2026-12-22T15:54Z",
+ "atualizado": "2026-12-23T00:36Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
- "falhas": [],
+ "falhas": [
+  "Câmara",
+  "Senado"
+ ],
  "projetos": [
   {
    "id": "camara-2668191",
@@ -303,6 +306,15 @@
  ],
  "noticias": [
   {
+   "id": "n-projeto-que-muda-legislacao-tributaria-de-porto-alegre-nao-aumenta-impostos-mas-",
+   "titulo": "Projeto que muda legislação tributária de Porto Alegre não aumenta impostos, mas endurece tratamento a grandes devedores",
+   "fonte": "GZH",
+   "data": "2026-12-22",
+   "hora": "19:42",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPc0kyQlZEUWpMSll6R1ZKN2RoUXlUdXFsdVpNaGZfdXJQNEhscGQzN2hpWVd2YzJyaTRtaUw1S3huNjZYMGdkNFh5Yl95SmtCVUVfWFo5N2dpMjByelNzVzlhWmRTaHh4MFFKVlllMTM0RE5odEMwbnJRT240OXNlbE9uOExpVDVwdzVOazhuT1Y5ZlQtQUZpTFFUNmlSMHJXdlF4Y3Y2WjhRempyMlpLRGExaWliUTZzT3RzZlRmLU1JNDBuNjBxU3NDa21wWEdrUWVFYlFFVFNHSnBGOXlSOUZoSnVhdDJBQ1lzUnZBRDR5ZWtCNHNEZ215NzlXMnBoZW5Oa2ctZDBFOURUcEZqU1RTdjJkRHZIRlJnR24yUDRZZWh6T0RwUjlTNFhINTNCQU5hQlBR?oc=5",
+   "visto_em": "2026-12-22"
+  },
+  {
    "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
    "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
    "fonte": "Estadão",
@@ -337,6 +349,15 @@
    "hora": "09:23",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRHNMMUFUaE1DWERDUlpLQnJrVjEwV015V016M1lWZnB1R253b3VlTnRYTnFvNUl5QUVlRHNFblJqLUxuQjN1NUJWUEFKT1FZWkpTMnY4QVdxUEdFR2NYSW9HQnJ6bElIdlZ0RjQ3dHRGQWhWam1UR3hfbWxRdm9fS1EyYndoWlJsbFppRUFPX1R5REJueG5TVEE1aElaY2NuS1h3QXd1YjZZOEZQSDNXYmpiMmhlR3VMZFFvZUVjdmxTaHNYR2VLZkVZVm1FTERqU2lhbTlVaEM5eldlbk12WHpNVE0xdEM2S19kd1ZxNzNFcllzMHfSAYQCQVVfeXFMTV9hMDY5U0YxWTV5TWlpenpTcjEyUmJDN2tfb0FjUWxQMncxdVZZSmtGcUI2RXF4ektScmllel9ERnM0SGRmMkhPVG0wZUFNRERUaU9jY0RBMWF6d2x3WkFKRW5Kajl2QnQ5XzhnMTRBb0R6RS1FRkVlcUpDSUJFbmV4d1g5Vy1UenFzWFRWa19scFhyUHdqZ3VjbjNMOC0zTllUNlRzM0lTQkhkTnhBV0M3RVczZEFvTlQ1WmVyeTNUcUVocnNGN3FOeHNSdjFRbkR5MkVpM3dRS0lULXhmb2FBemp3T3pnS3h4cnBiNk5PZVp3dWxjbFpuSWU0ellIVXE0aGI?oc=5",
    "visto_em": "2026-12-21"
+  },
+  {
+   "id": "n-bbdc4-itub4-bbas3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho",
+   "titulo": "BBDC4, ITUB4, BBAS3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda",
+   "fonte": "Money Times",
+   "data": "2026-12-21",
+   "hora": "05:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd01EQldhekZ0Rl82TzUyamJfcUxDUk1yRjh4dEl4WEV6aWJmT3hJMVl2SjJadjNLVWZsR1BxWnQtV3NySnZQbDdfM1lzMndvSE94RWxSX056bDhKbE1KYlJMVUcyb05EbUtSV0lYUC1DTTMwWkJlNWxyV1dxX3RxUXV0VTdicTVMR0ZLczZWS0tKdXMyWThSVlotTC1UVmtoSGNBN0ZDbnZFdkZCc082ZGhCX0RKb1YzMGpR?oc=5",
+   "visto_em": "2026-12-22"
   },
   {
    "id": "n-feita-as-pressas-taxacao-das-plataformas-digitais-tem-abrangencia-e-efeito-incer",
@@ -418,24 +439,6 @@
    "hora": "19:30",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEJ1a1FoLXhsdjBRTG1YeE5BMi1jd3lBZTlYbmZmWE1hU2lMcmEzNkduRkNBdUM5Q0hOU3BVSHZ2U0llaXdmRFNhNjZnZmphOHBrU3dVbUlpc1N5V0VNa1gyYXgtcmVCWGJEd1UzdFNFYjRJMXctc0ZpMzMtMDNybGZLZkpsaExuYTJDWTlVcGJoQk9Qem9ad2JZeDlvWEF3QlNvcG5zckYzMHppTnJGU0Q5bEoyQy1uS3hfU3JWYVVRUmFiVkFmYXhR?oc=5",
    "visto_em": "2026-12-17"
-  },
-  {
-   "id": "n-pt-quer-taxar-grandes-fortunas-para-subir-teto-do-simples-relator-ve-impacto-de-",
-   "titulo": "PT quer taxar grandes fortunas para subir teto do Simples; relator vê impacto de R$ 20 bi em 2029",
-   "fonte": "Estadão",
-   "data": "2026-12-17",
-   "hora": "16:31",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSENxQ3ExM1laSkJvS0wybUkwa2o3ZjV2UlRyYTEwWU5hWFZTU1oyaHRaRHhWY0dPZFNzR3FTVTk5WmowdDM2aEtvOGp6VklxV1JvUld4bEJWZkRib2lFeVVUYVllU0ZnQTJUUENtRFhBdnBJam9LUDl2LXFFUnI0N0tUdGxBR2lGUHJGZFVOM0lTQmFwV2l0bmlSZFk2d3YwUUhzSXpTRzNEZjItYjl0WHNTNVdCbl9SMXFWS2p4QTR3YkF1VHZZNEhYUljSAdIBQVVfeXFMT1A2TmprS3NIN0gwRlZXRHV0U0VsN1A4aGJwMFNYTkxGcTkycnhNMUxuTWZJaVNFWGR6M2JycWgzaGZ5VjdtcXUzanEzYVczSHlHNHdldzBsUTMyZi1Ibnh6eGFwVHZxNFd4WElPMVlUMEE5d1dHUHFucmx2RUZSZjBUSlZtZFBVVEhYSk1fNlhNN1M2Q3JSZUhTeG9qUFVkSndmTi1ESlZTblp4WTVZb0hvZDZfSExoZXhmOWRhM1FIT1A4a0pFbGcxYWE0czk4bk1n?oc=5",
-   "visto_em": "2026-12-20"
-  },
-  {
-   "id": "n-lider-do-pt-quer-tributar-grandes-rendimentos-para-compensar-ampliacao-do-simple",
-   "titulo": "Líder do PT quer tributar grandes rendimentos para compensar ampliação do Simples",
-   "fonte": "Valor Econômico",
-   "data": "2026-12-17",
-   "hora": "16:27",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjJzcFpNVS16UmVwUzl4X1VIV3J0bGdqNGpMUmVHaHZVRm9UWGRocjh0RXlTejd1RGpSLU02ZFM2N1dNWXAxUWp3SnlwdlppLXRpSllJdTFLSWgxdTZRc3p4RDZFNG42dU1lTTZad3ROTlZJOTczU1FTbzgzbUhaLVU0alZ3N3dlanhLakxqTW5OcGxtZGo4bE9jRWFnaFNyem1MN3VkM1A0dE4wN1U3bUdoV1dkRFpQck9HbG5zNF9xN0h5ZThRclRyWWpWeTk3ODFCSk930gHkAUFVX3lxTE5LSmpGQldJUV9yazJhcFU3b0NoZ1R5Sk5NcWJ4WkY0THBncjRmVGlWaGF4eEluSzBJMW5tNnRVb2V3ZG5BNGhnTUJ2NmV4SkFKWUtsSkRpY1Z5T2hiOG9jMjlETlRMYTZocXEtd0tTcWloX29pWE40YWJ3OXhWX1JWT3hETmdQMkJfUGsxLW4xZ2JNTE9NRzVJZ1FUcWNtSmFKTGZlNXJfNTMzUldiT2RVU3lnRnRoeEJiUmVENlZrNTVwcGUyb2pFbkUxZ05vZ01xaEpBektnU3JVMkxTMmc0cWV1Yg?oc=5",
-   "visto_em": "2026-12-20"
   }
  ]
 }
