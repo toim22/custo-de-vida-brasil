@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T15:50Z",
+ "atualizado": "2026-12-24T00:25Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -332,6 +332,15 @@
    "visto_em": "2026-12-16"
   },
   {
+   "id": "n-banco-do-brasil-bbas3-ganha-ticket-dourado-por-que-aumento-de-impostos-e-bom-par",
+   "titulo": "Banco do Brasil (BBAS3) ganha 'ticket dourado': por que aumento de impostos é bom para banco?",
+   "fonte": "Seu Dinheiro",
+   "data": "2026-12-21",
+   "hora": "16:19",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEJ1a1FoLXhsdjBRTG1YeE5BMi1jd3lBZTlYbmZmWE1hU2lMcmEzNkduRkNBdUM5Q0hOU3BVSHZ2U0llaXdmRFNhNjZnZmphOHBrU3dVbUlpc1N5V0VNa1gyYXgtcmVCWGJEd1UzdFNFYjRJMXctc0ZpMzMtMDNybGZLZkpsaExuYTJDWTlVcGJoQk9Qem9ad2JZeDlvWEF3QlNvcG5zckYzMHppTnJGU0Q5bEoyQy1uS3hfU3JWYVVRUmFiVkFmYXhR?oc=5",
+   "visto_em": "2026-12-23"
+  },
+  {
    "id": "n-stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
    "titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
    "fonte": "SBT News",
@@ -366,6 +375,15 @@
    "hora": "05:00",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd01EQldhekZ0Rl82TzUyamJfcUxDUk1yRjh4dEl4WEV6aWJmT3hJMVl2SjJadjNLVWZsR1BxWnQtV3NySnZQbDdfM1lzMndvSE94RWxSX056bDhKbE1KYlJMVUcyb05EbUtSV0lYUC1DTTMwWkJlNWxyV1dxX3RxUXV0VTdicTVMR0ZLczZWS0tKdXMyWThSVlotTC1UVmtoSGNBN0ZDbnZFdkZCc082ZGhCX0RKb1YzMGpR?oc=5",
    "visto_em": "2026-12-22"
+  },
+  {
+   "id": "n-governo-estima-impacto-de-ate-r-11-3-bilhoes-ao-adiar-reforma-tributaria",
+   "titulo": "Governo estima impacto de até R$ 11,3 bilhões ao adiar reforma tributária",
+   "fonte": "Metrópoles",
+   "data": "2026-12-20",
+   "hora": "23:47",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHJRV2VYZnRiU3JfclJCMThwZkhpU3p6SVVPUkJuSzdZNHlpWlpCR2FBOUlqSFF3dmEtQ0hmMk5hRUVJMk9VMHBpcGZVZkowMG9NY0poWkt2T2NkUEtKSjV2ZUhKZGViREU1d1BIbDg1SW1DUU9feW9iZ0ZZZ0Z3OE54VzI1T2RCWl9oS1ZSS3VWTVhNVk5mbnFxdXlhSTBIZTlzV08wbUk?oc=5",
+   "visto_em": "2026-12-23"
   },
   {
    "id": "n-feita-as-pressas-taxacao-das-plataformas-digitais-tem-abrangencia-e-efeito-incer",
@@ -429,24 +447,6 @@
    "hora": "11:22",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkN1RzVfRUlaOUk1Wm9MZTRIdHkwb2ptY3BHRlNaOE1TY0ZKOUs2eXBzZ0w5MkZCNEQ5SVJ6SnhEb013WkRyTk9Sc3pkZFg5eGN2SkkyVWg3b0lyazNUTlJLRnhiRWZON0htRXAyOC1FWDFIdWpBeFZmdmJfQjhZWDhqdU5feHJaTWVsOHo3UE9ielNxYlNCZF9xVHZHUzJDSUJ2S0tON28?oc=5",
    "visto_em": "2026-12-21"
-  },
-  {
-   "id": "n-stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1-de-janeiro",
-   "titulo": "STF forma maioria para manter início da reforma tributária em 1° de janeiro",
-   "fonte": "CNN Brasil",
-   "data": "2026-12-18",
-   "hora": "06:50",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlp3dkpyX3hpRXZHQ0pqMzQ5UHdINHlFSHVVN2tHOFZoZmpmNFBOQmJuSy1DZkVFMzlSQm15OGZySHljeGFpbHFsQzBEY2dEU3FCb0k5eHZaY0o1S3ZBb2RGRGFnSlQ2cEx4YnlWbUI3UWlSNHJGODNPSG90NzJWRlJ4bnlvN0JKc2N3cGV4dkRIUEdVcHVxWEp2dlRYZzg1Ym5ZOTY5NkY1bDVYd0w5ZF9Ta1VXV0lsb1EwZS0yR00zMGRXaHR2aXBJc0Jfdw?oc=5",
-   "visto_em": "2026-12-18"
-  },
-  {
-   "id": "n-banco-do-brasil-bbsa3-ganha-ticket-dourado-por-que-aumento-de-impostos-e-bom-par",
-   "titulo": "Banco do Brasil (BBSA3) ganha 'ticket dourado': por que aumento de impostos é bom para banco?",
-   "fonte": "Seu Dinheiro",
-   "data": "2026-12-17",
-   "hora": "19:30",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEJ1a1FoLXhsdjBRTG1YeE5BMi1jd3lBZTlYbmZmWE1hU2lMcmEzNkduRkNBdUM5Q0hOU3BVSHZ2U0llaXdmRFNhNjZnZmphOHBrU3dVbUlpc1N5V0VNa1gyYXgtcmVCWGJEd1UzdFNFYjRJMXctc0ZpMzMtMDNybGZLZkpsaExuYTJDWTlVcGJoQk9Qem9ad2JZeDlvWEF3QlNvcG5zckYzMHppTnJGU0Q5bEoyQy1uS3hfU3JWYVVRUmFiVkFmYXhR?oc=5",
-   "visto_em": "2026-12-17"
   }
  ]
 }
