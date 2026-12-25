@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T15:44Z",
+ "atualizado": "2026-12-25T00:17Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -314,6 +314,15 @@
  ],
  "noticias": [
   {
+   "id": "n-eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy",
+   "titulo": "Eleições e fim da escala 6x1 pesaram para adiar reforma tributária, avalia Appy",
+   "fonte": "CNN Brasil",
+   "data": "2026-12-24",
+   "hora": "15:15",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQjRUREhrWlVXcXpNZlo5UkpVY3RzWkZXZk5LUkJZUERfR2RYV1EzUWZyUDVpOGt6czhHWU9KbzNGVE13dHJ5bHdvdVZodkYwZnQtbko3c3NiblZjSXdpWU5vU1VaUXFGLUtiTGxFZVIzNVZlZktoek01a0lmWkJTazRYZUJmN3Q3WEtsMThUa2NlS3hRV0JSREZoVGFFTVNOSWd5aGh6dzFqWEk4eS1EVDRJSVJsYlAyYTZiY251ZFFvb252cVI5a2dRMTdxQUZDaS1j?oc=5",
+   "visto_em": "2026-12-24"
+  },
+  {
    "id": "n-projeto-que-muda-legislacao-tributaria-de-porto-alegre-nao-aumenta-impostos-mas-",
    "titulo": "Projeto que muda legislação tributária de Porto Alegre não aumenta impostos, mas endurece tratamento a grandes devedores",
    "fonte": "GZH",
@@ -366,6 +375,15 @@
    "hora": "09:23",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRHNMMUFUaE1DWERDUlpLQnJrVjEwV015V016M1lWZnB1R253b3VlTnRYTnFvNUl5QUVlRHNFblJqLUxuQjN1NUJWUEFKT1FZWkpTMnY4QVdxUEdFR2NYSW9HQnJ6bElIdlZ0RjQ3dHRGQWhWam1UR3hfbWxRdm9fS1EyYndoWlJsbFppRUFPX1R5REJueG5TVEE1aElaY2NuS1h3QXd1YjZZOEZQSDNXYmpiMmhlR3VMZFFvZUVjdmxTaHNYR2VLZkVZVm1FTERqU2lhbTlVaEM5eldlbk12WHpNVE0xdEM2S19kd1ZxNzNFcllzMHfSAYQCQVVfeXFMTV9hMDY5U0YxWTV5TWlpenpTcjEyUmJDN2tfb0FjUWxQMncxdVZZSmtGcUI2RXF4ektScmllel9ERnM0SGRmMkhPVG0wZUFNRERUaU9jY0RBMWF6d2x3WkFKRW5Kajl2QnQ5XzhnMTRBb0R6RS1FRkVlcUpDSUJFbmV4d1g5Vy1UenFzWFRWa19scFhyUHdqZ3VjbjNMOC0zTllUNlRzM0lTQkhkTnhBV0M3RVczZEFvTlQ1WmVyeTNUcUVocnNGN3FOeHNSdjFRbkR5MkVpM3dRS0lULXhmb2FBemp3T3pnS3h4cnBiNk5PZVp3dWxjbFpuSWU0ellIVXE0aGI?oc=5",
    "visto_em": "2026-12-21"
+  },
+  {
+   "id": "n-mei-e-simples-nacional-vai-ficar-mais-caro-empreender-com-a-reforma-tributaria-",
+   "titulo": "MEI e Simples Nacional: vai ficar mais caro empreender com a reforma tributária?",
+   "fonte": "Estadão",
+   "data": "2026-12-21",
+   "hora": "05:30",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaHhNWHJtQjYyejhhelJEUGU4MWxNVjVGZWUySXVtdWJxMFh2YzFEVmpWbFFXM2hmZGVzbDlMOFZQcXdTdERJNUdzenBVeVZKY0xmTjA2WGhFWXgxQlJiMzhhbnRleFM3OThpcTNsMWFLTzAzT09WM21mOFJlMEF3MUMyLWtaOUhZNDFTTmdXMWZyemNBOWJ3eGZQeFdhNkhpVTEteGV4VmpDbDkzV2FwamVGQnA0UdIBuwFBVV95cUxNRGRseTl4NUo4VjVoLU02X3QzaEcxTWhaMDlvcHllZGNMakhXNmNqV3hpUlpNVTZpUHkzcnVIVldqc2NrSnczbW1JRXNWY1Z5U3ZPQVJEX3pGanNRRFc5c0lBMFB0SFZNWlE4cTMwRTR0eTRPa1h1aWNsNkwwRzVwWjR1U3pvS01Rd2h1WUJxUEx2Y1hiVjIyR2QzMmNZZmxEbFNqcklEWV9MamRJX1daRE9MTjBRLW1FTWZR?oc=5",
+   "visto_em": "2026-12-24"
   },
   {
    "id": "n-bbdc4-itub4-bbas3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho",
@@ -428,24 +446,6 @@
    "data": "2026-12-19",
    "hora": "16:44",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVlbjBrZEF5MmVMZDB6UFlUblFvbmNtZkRBQXZuT0MzeUpsN3h0VUlwZU5XclZpaUFIQjFjQ291QXBsTUgyNHEzYkpFV0YxUlBYR0NYRVpnVHk1UHB1dFZ4V05nNEtKUW83WXRTdlR2bGNiS3c2dGRuTzY1VlVWX25LcFFQaHVDX3lhREhzQ1Rid3JQRFh4azlHUUxGZ2lVMGdOTWVZZFB2N3NrZERIeWFB0gGyAUFVX3lxTE42VWVuMGtkQXkyZUxkMHpQWVRuUW9uY21mREFBdm5PQzN5Smw3eHRVSXBlTldyVmlpQUhCMWNDb3VBcGxNSDI0cTNiSkVXRjFSUFhHQ1hFWmdUeTVQcHV0VnhXTmc0S0pRbzdZdFN2VHZsY2JLdzZ0ZG5PNjVWVVZfbktwUVBodUNfeWFESHNDVGJ3clBEWHhrOUdRTEZnaVUwZ05NZVlkUHY3c2tkREh5YUE?oc=5",
-   "visto_em": "2026-12-21"
-  },
-  {
-   "id": "n-joao-gabriel-archegas-critica-taxacao-das-big-techs-principio-do-poluidor-pagado",
-   "titulo": "João Gabriel Archegas critica taxação das big techs : ‘Princípio do poluidor-pagador’",
-   "fonte": "Revista Oeste",
-   "data": "2026-12-19",
-   "hora": "14:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTU4VDBhTUZxWlRoM01sZVdVYXoyaEhtcDBCRXlDRDRzdDdLbW5rUGdiLUJTUWltVnlaTGo3bktxMWh0OFAyOWdWQ1ltNEFsRWdsaWJJWkdubXFCeExoUWFsb3NDbnB6R2FXenpNcDFfdTVJbWNTV0ZjaGkzakVqcmZDWWp1MkU1UG5pRGllRWl3TmdDamdFaXVrbEF4UGt6QXlMZVFOOU5RTlFBNW5FblJXTDdGYzdLX0lJ?oc=5",
-   "visto_em": "2026-12-19"
-  },
-  {
-   "id": "n-split-payment-entenda-o-que-e-e-se-pix-sera-taxado-na-reforma-tributaria",
-   "titulo": "Split payment: entenda o que é e se Pix será taxado na Reforma Tributária",
-   "fonte": "Band",
-   "data": "2026-12-19",
-   "hora": "11:22",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkN1RzVfRUlaOUk1Wm9MZTRIdHkwb2ptY3BHRlNaOE1TY0ZKOUs2eXBzZ0w5MkZCNEQ5SVJ6SnhEb013WkRyTk9Sc3pkZFg5eGN2SkkyVWg3b0lyazNUTlJLRnhiRWZON0htRXAyOC1FWDFIdWpBeFZmdmJfQjhZWDhqdU5feHJaTWVsOHo3UE9ielNxYlNCZF9xVHZHUzJDSUJ2S0tON28?oc=5",
    "visto_em": "2026-12-21"
   }
  ]
