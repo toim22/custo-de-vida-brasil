@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T00:04Z",
+ "atualizado": "2026-12-26T14:56Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -323,6 +323,15 @@
    "visto_em": "2026-12-24"
   },
   {
+   "id": "n-governo-prorroga-cobranca-de-imposto-sobre-exportacao-de-petroleo-por-mais-60-di",
+   "titulo": "Governo prorroga cobrança de imposto sobre exportação de petróleo por mais 60 dias",
+   "fonte": "O GLOBO",
+   "data": "2026-12-24",
+   "hora": "12:14",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbktwdWNhdnhIemhaVHVObnQwblRjMzdkb1ZxTGxIZTVjNTI5Ql8zWDVUUWE0WGlYSkFlVGpTMDdtNXItdV9RRVRwWTVpMm1KUWZvOHVLblI0X3Q1c28xc18zSE1sN0tZUG45OWVvazhwcjZYdDVCZ0pEUG80RVBLd3hsUk85SFNXSG5iZkQ1ZXlic2ItWFFUcjdqN2pPZGUyeWZ3bzJBM2Jvck1jSXBUVnhBS3lLdU9qcmNmSVdrQndmdlNMek9mbFFQSjloUFIxM0VvNjV2VjnSAecBQVVfeXFMT3czV3MxNFhVOWRCMHp4YUp0cG4zenVBSWV3SjkyekhGLU9wb1Y0YU1mck1YQjIzWnVmSlpBa2JWWEZiMlllaFRQNU9PRnVPRnN2cFVKWXMteXdZSE9DQXFWS0hIcVk2TkQ4ZUNZMkZSTGZhZFFpN3NCc2RHbnJmdmlBcVlvWUFwM2VCSGduU0dQYWNYYmR0YnpEUmVvVDhseXZMeDZQdUxBWjBUZXZqOWR1Vnk2d0ZsaEZFcXk3VWJyZXNwQ2FtTmNwbFFkYmhHenc3Ni15Z2hmb1JEbm84YUEteHpweXVn?oc=5",
+   "visto_em": "2026-12-26"
+  },
+  {
    "id": "n-projeto-que-muda-legislacao-tributaria-de-porto-alegre-nao-aumenta-impostos-mas-",
    "titulo": "Projeto que muda legislação tributária de Porto Alegre não aumenta impostos, mas endurece tratamento a grandes devedores",
    "fonte": "GZH",
@@ -437,15 +446,6 @@
    "data": "2026-12-19",
    "hora": "17:26",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSy1KTXUwZFl5S2wySC1WYjBETlNINW9WeUZERGV5NUtPY2VOS29iVWswVWIxWDMxUEt0QVVzeUJNcWVqRkJ3YkIwb3N6OVZxc0gyejlGSXlNbXozNXRpT01nUkVqbkpIQ1N1SjA3b2N0bnNYT3pUbWRhNHh0VFFNSkpxLUw3VWd2UWh5V19ZLWZZdlNlU0Zsa1Q2cEt0SWY5UTgyeWNpR29nV1pmQWEwSXk2UFBZRDdDeS1WN2VB?oc=5",
-   "visto_em": "2026-12-21"
-  },
-  {
-   "id": "n-reforma-tributaria-entenda-o-que-sao-cbs-e-ibs-e-o-que-muda-em-2027",
-   "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
-   "fonte": "G1",
-   "data": "2026-12-19",
-   "hora": "16:44",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVlbjBrZEF5MmVMZDB6UFlUblFvbmNtZkRBQXZuT0MzeUpsN3h0VUlwZU5XclZpaUFIQjFjQ291QXBsTUgyNHEzYkpFV0YxUlBYR0NYRVpnVHk1UHB1dFZ4V05nNEtKUW83WXRTdlR2bGNiS3c2dGRuTzY1VlVWX25LcFFQaHVDX3lhREhzQ1Rid3JQRFh4azlHUUxGZ2lVMGdOTWVZZFB2N3NrZERIeWFB0gGyAUFVX3lxTE42VWVuMGtkQXkyZUxkMHpQWVRuUW9uY21mREFBdm5PQzN5Smw3eHRVSXBlTldyVmlpQUhCMWNDb3VBcGxNSDI0cTNiSkVXRjFSUFhHQ1hFWmdUeTVQcHV0VnhXTmc0S0pRbzdZdFN2VHZsY2JLdzZ0ZG5PNjVWVVZfbktwUVBodUNfeWFESHNDVGJ3clBEWHhrOUdRTEZnaVUwZ05NZVlkUHY3c2tkREh5YUE?oc=5",
    "visto_em": "2026-12-21"
   }
  ]
