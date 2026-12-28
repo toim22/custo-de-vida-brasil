@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T23:59Z",
+ "atualizado": "2026-12-28T19:04Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -314,6 +314,15 @@
  ],
  "noticias": [
   {
+   "id": "n-destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+   "titulo": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+   "fonte": "Agência Brasil",
+   "data": "2026-12-28",
+   "hora": "12:27",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSW9PTjdzYUpibzVWMFRXVnU4UkdpT0ZPU0FESTB4Q0d2ZTR2cENxOVBVR2dSangtSUpIbXpsSVd2dVZrNjFHSWw1UlJINEVoOUdSUy1pZ0tOXzZsVDR1bFJrbGVmZ3ZESVR1ZmN6c1Y1aWh4MDBiSExiQWNSWmVzQnU5Tmw4N3ZHT0RybWFsZzVtLVdJbTcxR3FhaFdKT2hVQnkyWHFEeEZjdW9oYlhKSnBXWXFtV1A1R1UtSHZnNlQ?oc=5",
+   "visto_em": "2026-12-28"
+  },
+  {
    "id": "n-eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy",
    "titulo": "Eleições e fim da escala 6x1 pesaram para adiar reforma tributária, avalia Appy",
    "fonte": "CNN Brasil",
@@ -438,15 +447,6 @@
    "hora": "18:00",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUdWNHJfdHZTMEdVSVA5dmZCVmp4eTVtZ2lDcDU3NWtxaG8zcW5JRnRGRmUxekl5TXBwdllMVTlnNFRRbFR4UHNfWG43aUhvTGF5WG5xVkpCak9sRlFwUjRKdGstTW1NTHg2T0JuQmtVcXBlUEJ5SHNFN2F2dTZGRFVWWmNJRDA?oc=5",
    "visto_em": "2026-12-20"
-  },
-  {
-   "id": "n-governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-   "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
-   "fonte": "Agência Brasil",
-   "data": "2026-12-19",
-   "hora": "17:26",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSy1KTXUwZFl5S2wySC1WYjBETlNINW9WeUZERGV5NUtPY2VOS29iVWswVWIxWDMxUEt0QVVzeUJNcWVqRkJ3YkIwb3N6OVZxc0gyejlGSXlNbXozNXRpT01nUkVqbkpIQ1N1SjA3b2N0bnNYT3pUbWRhNHh0VFFNSkpxLUw3VWd2UWh5V19ZLWZZdlNlU0Zsa1Q2cEt0SWY5UTgyeWNpR29nV1pmQWEwSXk2UFBZRDdDeS1WN2VB?oc=5",
-   "visto_em": "2026-12-21"
   }
  ]
 }
