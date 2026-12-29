@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T19:04Z",
+ "atualizado": "2026-12-29T02:59Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -323,6 +323,15 @@
    "visto_em": "2026-12-28"
   },
   {
+   "id": "n-a-corrida-de-r-14-bilhoes-contra-o-novo-imposto-de-lula",
+   "titulo": "A corrida de R$ 14 bilhões contra o novo imposto de Lula",
+   "fonte": "VEJA",
+   "data": "2026-12-28",
+   "hora": "09:01",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQUZIcFNyMFZCa1VMcUxoUFhkTndJbXFIZDlHUDNzTHhhQUJobXM3ZXlSOElPZmY2NzQ0OUdGLVVIbDJ3ZTloTWFrNGp0LVZTdGRMOUhsM09pTHZHX3dDM0R4VkVDa0plRVROX1VuVmNPVVBaU2ZBWUs4WERyNnVlQ2NjV09PcU9WZl9CcUJabGt0d2tJTmc?oc=5",
+   "visto_em": "2026-12-28"
+  },
+  {
    "id": "n-eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy",
    "titulo": "Eleições e fim da escala 6x1 pesaram para adiar reforma tributária, avalia Appy",
    "fonte": "CNN Brasil",
@@ -438,15 +447,6 @@
    "hora": "18:20",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5",
    "visto_em": "2026-12-22"
-  },
-  {
-   "id": "n-juros-altos-aumento-de-impostos-e-a-perpetuacao-da-pobreza",
-   "titulo": "Juros altos, aumento de impostos e a perpetuação da pobreza",
-   "fonte": "Gazeta do Povo",
-   "data": "2026-12-19",
-   "hora": "18:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUdWNHJfdHZTMEdVSVA5dmZCVmp4eTVtZ2lDcDU3NWtxaG8zcW5JRnRGRmUxekl5TXBwdllMVTlnNFRRbFR4UHNfWG43aUhvTGF5WG5xVkpCak9sRlFwUjRKdGstTW1NTHg2T0JuQmtVcXBlUEJ5SHNFN2F2dTZGRFVWWmNJRDA?oc=5",
-   "visto_em": "2026-12-20"
   }
  ]
 }
