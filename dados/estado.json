@@ -31,9 +31,8 @@
  },
  "aluguel": {
   "nome": "IBGE, Banco Central e FipeZap — aluguel",
-  "ok": false,
-  "tentado_em": "2026-12-31 16:26 UTC",
-  "erro": "Banco Central: igpm sem dados: Ipeadata IGP12_IGPMG12: falha ao baixar http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='IGP12_IGPMG12'): HTTPConnectionPool(host='www.ip; Banco Central 189: Expecting value: line 1 column 1 (char 0)",
+  "ok": true,
+  "coletado_em": "2026-12-31 16:28 UTC",
   "dado_mais_recente": "2026-11"
  },
  "trabalho": {
