@@ -40,7 +40,7 @@
 7255	banana-da-terra
 7256	abacaxi
 7257	abacate
-7258	banana - d'agua
+7258	banana - d'agua (nanica)
 7259	banana - maca
 7260	banana - prata
 7262	laranja - baia
@@ -236,7 +236,7 @@
 7648	estacionamento
 7649	pedagio
 7653	pintura de veiculo
-7654	motocicleta
+7654	motocicleta nova
 7656	combustiveis (veiculos)
 7657	gasolina
 7658	etanol

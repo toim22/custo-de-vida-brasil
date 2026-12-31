@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T01:05Z",
+ "atualizado": "2026-12-31T16:28Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -429,24 +429,6 @@
    "hora": "05:00",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd01EQldhekZ0Rl82TzUyamJfcUxDUk1yRjh4dEl4WEV6aWJmT3hJMVl2SjJadjNLVWZsR1BxWnQtV3NySnZQbDdfM1lzMndvSE94RWxSX056bDhKbE1KYlJMVUcyb05EbUtSV0lYUC1DTTMwWkJlNWxyV1dxX3RxUXV0VTdicTVMR0ZLczZWS0tKdXMyWThSVlotTC1UVmtoSGNBN0ZDbnZFdkZCc082ZGhCX0RKb1YzMGpR?oc=5",
    "visto_em": "2026-12-22"
-  },
-  {
-   "id": "n-governo-estima-impacto-de-ate-r-11-3-bilhoes-ao-adiar-reforma-tributaria",
-   "titulo": "Governo estima impacto de até R$ 11,3 bilhões ao adiar reforma tributária",
-   "fonte": "Metrópoles",
-   "data": "2026-12-20",
-   "hora": "23:47",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHJRV2VYZnRiU3JfclJCMThwZkhpU3p6SVVPUkJuSzdZNHlpWlpCR2FBOUlqSFF3dmEtQ0hmMk5hRUVJMk9VMHBpcGZVZkowMG9NY0poWkt2T2NkUEtKSjV2ZUhKZGViREU1d1BIbDg1SW1DUU9feW9iZ0ZZZ0Z3OE54VzI1T2RCWl9oS1ZSS3VWTVhNVk5mbnFxdXlhSTBIZTlzV08wbUk?oc=5",
-   "visto_em": "2026-12-23"
-  },
-  {
-   "id": "n-feita-as-pressas-taxacao-das-plataformas-digitais-tem-abrangencia-e-efeito-incer",
-   "titulo": "Feita às pressas, taxação das plataformas digitais tem abrangência e efeito incertos",
-   "fonte": "VEJA",
-   "data": "2026-12-20",
-   "hora": "08:00",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTUdKUnRGajYwXzU3cTM1WDB6eThUREloLTNaTkVJUGxXN1RjNUZGREJNODZjV2JFNGFYbnFFRHZYZkR3UERoN1lkUmFEVFBiaXRRRThWam9hdUw5alhNemRTcTlRa3QwOG52UEp3WGtaUFlQT2VmRjdZd2xaa2c0MmhraEFEMGxfSVJ0NW9FdWtJcGRidXRQQUxvSjVVUUkxSi1tSXJudlhhdGZPYzg4ZFRzUXVadw?oc=5",
-   "visto_em": "2026-12-20"
   }
  ]
 }
