@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31",
+ "atualizado": "2027-01-01",
  "desde": "2026-10-25",
  "nota": "Só impostos federais. Lista feita à mão a partir de atos oficiais, notícias e checagens. Entra o que foi publicado, votado ou formalmente proposto depois do 2º turno (25/10/2026). Boato e \"o governo estuda\" ficam de fora.",
  "itens": [
@@ -155,40 +155,38 @@
    "instrumento": "Reforma tributária (LC 214/2025)"
   },
   {
-   "data": "2026-12-10",
+   "data": "2026-12-31",
    "esfera": "Federal",
-   "categoria": "comeca",
-   "comeca_em": "2027-01-01",
+   "categoria": "vigor",
    "desenho": "bomba",
    "titulo": "Gasolina: impostos federais voltam",
    "imposto": "PIS/Cofins e Cide",
-   "resumo": "Fim do desconto de R$ 0,89 por litro de gasolina, se não for prorrogado de novo.",
-   "status": "Volta em 01/01/2027",
-   "valores": "Desde 9/10/2026 a gasolina e o etanol estão sem PIS/Cofins e Cide. Um decreto de 10/12 prorrogou o desconto só até 31/12/2026. Gasolina: R$ 0,79 de PIS/Cofins + R$ 0,10 de Cide por litro (R$ 0,89). Etanol: R$ 0,19 por litro.",
-   "efeito": "Se o desconto acabar, o litro da gasolina comum (que leva etanol na mistura) pode subir cerca de R$ 0,62 na bomba. Num tanque médio de 49 litros, perto de R$ 30.",
+   "resumo": "O desconto federal na gasolina caiu de R$ 0,89 para R$ 0,79 por litro em janeiro: R$ 0,10 voltam a ser cobrados.",
+   "status": "Desconto menor em vigor até 31/1/2027",
+   "valores": "Desde 9/10/2026 a gasolina e o etanol estavam sem PIS/Cofins e Cide. Um novo decreto prorrogou a desoneração até 31/1/2027, mas o desconto da gasolina caiu de R$ 0,89 para R$ 0,79 por litro (volta R$ 0,10 por litro a partir de 1/1). Etanol hidratado continua com PIS/Cofins zerado até 31/1.",
+   "efeito": "A volta de R$ 0,10 por litro pode pesar na bomba, mas o repasse não é automático nem centavo por centavo. Em fevereiro o desconto pode acabar ou mudar de novo.",
    "fontes": [
     [
-     "Repórter PB",
-     "https://www.reporterpb.com.br/noticia/gerais/2026/12/11/decreto-mantem-zerados-pis-cofins-e-cide-da-gasolina-e-do-etanol-ate-o-fim-de-2026/195682.html"
+     "Agência Brasil",
+     "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
     ],
     [
-     "Retributária",
-     "https://retributaria.com/governo-zera-tributos-federais-gasolina/"
+     "CNN Brasil",
+     "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro/"
     ]
    ],
-   "instrumento": "Decreto de 10/12/2026 (prorroga a MP 1.395/2026)",
+   "instrumento": "Decreto de dezembro de 2026 (prorroga a desoneração até 31/1/2027)",
    "apelido": null
   },
   {
    "data": "2026-11-24",
    "esfera": "Federal",
-   "categoria": "comeca",
-   "comeca_em": "2027-01-01",
+   "categoria": "vigor",
    "desenho": "imposto",
    "titulo": "Lucro presumido: aumento dobra",
    "imposto": "IRPJ e CSLL",
    "resumo": "Empresas médias no lucro presumido pagam mais IR (jan) e CSLL (mar).",
-   "status": "Começa em 01/01/2027",
+   "status": "IR em vigor desde 1/1/2027; CSLL começa em 1/3/2027",
    "valores": "Acréscimo sobre a base de cálculo sobe de 10% para 20% na parte do faturamento acima de R$ 5 milhões por ano. Serviços: base de 35,2% para 38,4%. Vale a partir de 1/1/2027 para o IRPJ e de 1/3/2027 para a CSLL.",
    "efeito": "Atinge empresas médias (R$ 5 mi a R$ 78 mi por ano). Custo maior tende a chegar ao preço de serviços como clínicas, escolas e escritórios. A lei também amplia o corte de benefícios fiscais, mas mantém o da cesta básica.",
    "fontes": [
@@ -392,13 +390,13 @@
   {
    "data": "2026-12-16",
    "esfera": "Federal",
-   "categoria": "comeca",
+   "categoria": "vigor",
    "desenho": "bolsa",
    "apelido": "Fim da isenção da LCI e LCA",
    "titulo": "IR de 5% em LCI, LCA e fundos imobiliários",
    "imposto": "Imposto de Renda",
    "resumo": "Investimentos hoje isentos passam a pagar 5% de IR na fonte.",
-   "status": "Sancionada · vale para títulos a partir de 2027",
+   "status": "Em vigor desde 1/1/2027 · vale para títulos novos",
    "valores": "5% de imposto de renda na fonte sobre o rendimento de LCI, LCA, LIG e dos certificados de recebíveis (antigos CRI e CRA). Também vale para o que FIIs e Fiagros ganham com esses papéis. Títulos emitidos até 31/12/2026 continuam isentos. O PT tinha proposto 7,5% e uma lista maior (PL 5.853/2026).",
    "efeito": "Quem investe nesses papéis ganha menos. Bancos podem cobrar mais caro no crédito para casa e para o agro, que esses papéis financiam.",
    "fontes": [
@@ -415,8 +413,7 @@
      "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
     ]
    ],
-   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 15/12)",
-   "comeca_em": "2027-01-01"
+   "instrumento": "Lei 15.588/2026 (PL 6.155/2026, sancionada sem vetos em 15/12)"
   },
   {
    "data": "2026-11-17",
