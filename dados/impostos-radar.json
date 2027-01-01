@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T01:26Z",
+ "atualizado": "2027-01-01T16:44Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -375,60 +375,6 @@
    "hora": "02:23",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
    "visto_em": "2026-12-16"
-  },
-  {
-   "id": "n-banco-do-brasil-bbas3-ganha-ticket-dourado-por-que-aumento-de-impostos-e-bom-par",
-   "titulo": "Banco do Brasil (BBAS3) ganha 'ticket dourado': por que aumento de impostos é bom para banco?",
-   "fonte": "Seu Dinheiro",
-   "data": "2026-12-21",
-   "hora": "16:19",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEJ1a1FoLXhsdjBRTG1YeE5BMi1jd3lBZTlYbmZmWE1hU2lMcmEzNkduRkNBdUM5Q0hOU3BVSHZ2U0llaXdmRFNhNjZnZmphOHBrU3dVbUlpc1N5V0VNa1gyYXgtcmVCWGJEd1UzdFNFYjRJMXctc0ZpMzMtMDNybGZLZkpsaExuYTJDWTlVcGJoQk9Qem9ad2JZeDlvWEF3QlNvcG5zckYzMHppTnJGU0Q5bEoyQy1uS3hfU3JWYVVRUmFiVkFmYXhR?oc=5",
-   "visto_em": "2026-12-23"
-  },
-  {
-   "id": "n-stf-toffoli-oficializa-adiamento-da-reforma-tributaria",
-   "titulo": "STF: Toffoli oficializa adiamento da reforma tributária",
-   "fonte": "SBT News",
-   "data": "2026-12-21",
-   "hora": "14:09",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV25rak5VZVRqajg1bkpTWjZmQjlJTDBkT1pSdGdHV3NPWmFZRmdac0JXWHowUl82TDF4a0l6Mnc5Wk9QRi1jc0RQQlMyS2w3Nk0zUGN0OWdJc210X29OcldsTVhMd2d4ZnAwOG9Ec2pOOUY1cDNKN2lWTEhEd2dudVZjNmd4WUpFdWhWQXh5VDJsZ0NyeTZjVUhpZ0ZUcjg?oc=5",
-   "visto_em": "2026-12-21"
-  },
-  {
-   "id": "n-o-que-falta-definir-para-a-cobranca-da-cbs-e-do-ibs-na-reforma-tributaria-em-202",
-   "titulo": "O que falta definir para a cobrança da CBS e do IBS na reforma tributária em 2027?",
-   "fonte": "ISTOÉ DINHEIRO",
-   "data": "2026-12-21",
-   "hora": "10:37",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QmFVX0JDOTBUTlNrNi1qYUxwTFNuWWFtLXVyOGJvLUJGNVU4ZFlpSkk5SVpUX1BRZ2oxSGN4XzBRU2FEaEVNb292UWhVTlpfOXA2d1ZRNW1UcEloTjgtcVdGMDhtWEY0eFpxOURYaTRVd1RjSjZSQQ?oc=5",
-   "visto_em": "2026-12-21"
-  },
-  {
-   "id": "n-reforma-tributaria-por-que-o-pedido-adiamento-foi-necessario-e-como-explicar-a-p",
-   "titulo": "Reforma Tributária: por que o pedido adiamento foi necessário e como explicar a perda de arrecadação",
-   "fonte": "O GLOBO",
-   "data": "2026-12-21",
-   "hora": "09:23",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRHNMMUFUaE1DWERDUlpLQnJrVjEwV015V016M1lWZnB1R253b3VlTnRYTnFvNUl5QUVlRHNFblJqLUxuQjN1NUJWUEFKT1FZWkpTMnY4QVdxUEdFR2NYSW9HQnJ6bElIdlZ0RjQ3dHRGQWhWam1UR3hfbWxRdm9fS1EyYndoWlJsbFppRUFPX1R5REJueG5TVEE1aElaY2NuS1h3QXd1YjZZOEZQSDNXYmpiMmhlR3VMZFFvZUVjdmxTaHNYR2VLZkVZVm1FTERqU2lhbTlVaEM5eldlbk12WHpNVE0xdEM2S19kd1ZxNzNFcllzMHfSAYQCQVVfeXFMTV9hMDY5U0YxWTV5TWlpenpTcjEyUmJDN2tfb0FjUWxQMncxdVZZSmtGcUI2RXF4ektScmllel9ERnM0SGRmMkhPVG0wZUFNRERUaU9jY0RBMWF6d2x3WkFKRW5Kajl2QnQ5XzhnMTRBb0R6RS1FRkVlcUpDSUJFbmV4d1g5Vy1UenFzWFRWa19scFhyUHdqZ3VjbjNMOC0zTllUNlRzM0lTQkhkTnhBV0M3RVczZEFvTlQ1WmVyeTNUcUVocnNGN3FOeHNSdjFRbkR5MkVpM3dRS0lULXhmb2FBemp3T3pnS3h4cnBiNk5PZVp3dWxjbFpuSWU0ellIVXE0aGI?oc=5",
-   "visto_em": "2026-12-21"
-  },
-  {
-   "id": "n-mei-e-simples-nacional-vai-ficar-mais-caro-empreender-com-a-reforma-tributaria-",
-   "titulo": "MEI e Simples Nacional: vai ficar mais caro empreender com a reforma tributária?",
-   "fonte": "Estadão",
-   "data": "2026-12-21",
-   "hora": "05:30",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaHhNWHJtQjYyejhhelJEUGU4MWxNVjVGZWUySXVtdWJxMFh2YzFEVmpWbFFXM2hmZGVzbDlMOFZQcXdTdERJNUdzenBVeVZKY0xmTjA2WGhFWXgxQlJiMzhhbnRleFM3OThpcTNsMWFLTzAzT09WM21mOFJlMEF3MUMyLWtaOUhZNDFTTmdXMWZyemNBOWJ3eGZQeFdhNkhpVTEteGV4VmpDbDkzV2FwamVGQnA0UdIBuwFBVV95cUxNRGRseTl4NUo4VjVoLU02X3QzaEcxTWhaMDlvcHllZGNMakhXNmNqV3hpUlpNVTZpUHkzcnVIVldqc2NrSnczbW1JRXNWY1Z5U3ZPQVJEX3pGanNRRFc5c0lBMFB0SFZNWlE4cTMwRTR0eTRPa1h1aWNsNkwwRzVwWjR1U3pvS01Rd2h1WUJxUEx2Y1hiVjIyR2QzMmNZZmxEbFNqcklEWV9MamRJX1daRE9MTjBRLW1FTWZR?oc=5",
-   "visto_em": "2026-12-24"
-  },
-  {
-   "id": "n-bbdc4-itub4-bbas3-bpac11-bancos-aprofundam-perdas-com-mais-impostos-pelo-caminho",
-   "titulo": "BBDC4, ITUB4, BBAS3, BPAC11: bancos aprofundam perdas com mais impostos pelo caminho; entenda",
-   "fonte": "Money Times",
-   "data": "2026-12-21",
-   "hora": "05:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd01EQldhekZ0Rl82TzUyamJfcUxDUk1yRjh4dEl4WEV6aWJmT3hJMVl2SjJadjNLVWZsR1BxWnQtV3NySnZQbDdfM1lzMndvSE94RWxSX056bDhKbE1KYlJMVUcyb05EbUtSV0lYUC1DTTMwWkJlNWxyV1dxX3RxUXV0VTdicTVMR0ZLczZWS0tKdXMyWThSVlotTC1UVmtoSGNBN0ZDbnZFdkZCc082ZGhCX0RKb1YzMGpR?oc=5",
-   "visto_em": "2026-12-22"
   }
  ]
 }
