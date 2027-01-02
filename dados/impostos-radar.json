@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T01:14Z",
+ "atualizado": "2027-01-02T15:22Z",
  "nota": "Achados automáticos, ainda não conferidos. Projetos vêm das APIs da Câmara e do Senado (filtro pelo resumo oficial). Notícias vêm do Google Notícias, só de veículos conhecidos. Um item só vira cartão depois de conferido.",
  "falhas": [],
  "projetos": [
@@ -357,24 +357,6 @@
    "hora": "12:14",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbktwdWNhdnhIemhaVHVObnQwblRjMzdkb1ZxTGxIZTVjNTI5Ql8zWDVUUWE0WGlYSkFlVGpTMDdtNXItdV9RRVRwWTVpMm1KUWZvOHVLblI0X3Q1c28xc18zSE1sN0tZUG45OWVvazhwcjZYdDVCZ0pEUG80RVBLd3hsUk85SFNXSG5iZkQ1ZXlic2ItWFFUcjdqN2pPZGUyeWZ3bzJBM2Jvck1jSXBUVnhBS3lLdU9qcmNmSVdrQndmdlNMek9mbFFQSjloUFIxM0VvNjV2VjnSAecBQVVfeXFMT3czV3MxNFhVOWRCMHp4YUp0cG4zenVBSWV3SjkyekhGLU9wb1Y0YU1mck1YQjIzWnVmSlpBa2JWWEZiMlllaFRQNU9PRnVPRnN2cFVKWXMteXdZSE9DQXFWS0hIcVk2TkQ4ZUNZMkZSTGZhZFFpN3NCc2RHbnJmdmlBcVlvWUFwM2VCSGduU0dQYWNYYmR0YnpEUmVvVDhseXZMeDZQdUxBWjBUZXZqOWR1Vnk2d0ZsaEZFcXk3VWJyZXNwQ2FtTmNwbFFkYmhHenc3Ni15Z2hmb1JEbm84YUEteHpweXVn?oc=5",
    "visto_em": "2026-12-26"
-  },
-  {
-   "id": "n-projeto-que-muda-legislacao-tributaria-de-porto-alegre-nao-aumenta-impostos-mas-",
-   "titulo": "Projeto que muda legislação tributária de Porto Alegre não aumenta impostos, mas endurece tratamento a grandes devedores",
-   "fonte": "GZH",
-   "data": "2026-12-22",
-   "hora": "20:14",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPc0kyQlZEUWpMSll6R1ZKN2RoUXlUdXFsdVpNaGZfdXJQNEhscGQzN2hpWVd2YzJyaTRtaUw1S3huNjZYMGdkNFh5Yl95SmtCVUVfWFo5N2dpMjByelNzVzlhWmRTaHh4MFFKVlllMTM0RE5odEMwbnJRT240OXNlbE9uOExpVDVwdzVOazhuT1Y5ZlQtQUZpTFFUNmlSMHJXdlF4Y3Y2WjhRempyMlpLRGExaWliUTZzT3RzZlRmLU1JNDBuNjBxU3NDa21wWEdrUWVFYlFFVFNHSnBGOXlSOUZoSnVhdDJBQ1lzUnZBRDR5ZWtCNHNEZ215NzlXMnBoZW5Oa2ctZDBFOURUcEZqU1RTdjJkRHZIRlJnR24yUDRZZWh6T0RwUjlTNFhINTNCQU5hQlBR?oc=5",
-   "visto_em": "2026-12-22"
-  },
-  {
-   "id": "n-novo-imposto-para-big-techs-saiba-quem-sera-taxado-no-brasil",
-   "titulo": "Novo imposto para big techs: saiba quem será taxado no Brasil",
-   "fonte": "Estadão",
-   "data": "2026-12-22",
-   "hora": "02:23",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNVJqRnRLbVlWZGRCaFo5Z1Iza1lLSy1wVFlNSGlBWXdQWWZTdGs5Rm1CdkcxWkZfeDNqY2dsSklncHNGdV8wdXQzdWZjaWRoQXZXb0FMZGNhUFcwdWh2eUpPLUNIUGF2c29jNTh1Z2V5Z3dXV1ItMXAzTWVsdDVRM0RLeTVTQlM5SnkxNFNZTGc4M01xOFJ4NndNWElZaWhLczFBTnBvVU51bDNuSUJPelpXSEUwOHk5WDhPZ2xvbmVYNzVTcld3aA?oc=5",
-   "visto_em": "2026-12-16"
   }
  ]
 }
